@@ -895,7 +895,7 @@ def main():
                     else:
                         prev = next((o for o in reversed(out) if o.strip() and "<!--" not in o), "")
                         flush()
-                        cur = ["cont" if prev.startswith(("{eq", "{center}")) or
+                        cur = ["cont" if prev.startswith(("{eq", "{center}", "| ")) or
                                (first_on_page and prev and not prev.startswith(("#", "{", "|"))) else "body", t]
                 else:
                     flush()

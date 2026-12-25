@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a build: structure, links, footnotes, figures, page markers, and leftovers from the OCR.
 
-    python3 scripts/check_epub.py                     # checks build/The Function of Reason.epub
+    python3 scripts/check_epub.py                     # checks build/Scientific Thought.epub
     python3 scripts/check_epub.py --show split_para   # lists the cases of one check
 
 Exits with 1 if anything structural is wrong or any leftover count is above zero.
@@ -17,7 +17,7 @@ from xml.dom import minidom
 
 from PIL import Image
 
-DEFAULT = Path(__file__).resolve().parent.parent / "build" / "The Function of Reason.epub"
+DEFAULT = Path(__file__).resolve().parent.parent / "build" / "Scientific Thought.epub"
 
 
 def plain(s):
@@ -105,7 +105,7 @@ def main():
         # a paragraph that ends mid-sentence, followed by one starting in lower case: split at a page end
         "split_para": [f"{a[:80]} … | {b[:60]}" for (fa, ca, a), (fb, cb, b) in zip(paras, paras[1:])
                        if fa == fb and "figure" not in ca + cb and "scene-break" not in ca + cb and "display" not in ca
-                       and "line" not in ca + cb and "after-table" not in cb and "idx-" not in ca + cb
+                       and "line" not in ca + cb and "after-table" not in cb and "cont" not in cb and "idx-" not in ca + cb
                        and re.search(r"[a-z,]$", a) and b[:1].islower()],
         "unused_images": unused_images,
         # KOReader shows a grey-scale or progressive JPEG as a blank box: baseline RGB only

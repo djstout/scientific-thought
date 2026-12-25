@@ -852,3 +852,20 @@
 <!-- Page 492:26-28 -->
 {eq} \frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = 4\pi\rho,
 {join} where $\rho$ is the density of the “filling” of the region.
+
+<!-- Page 14:9-99 -->
+| “Excudent alii spirantia mollius aera,
+| Credo equidem; vivos ducent de marmore vultus;”
+{join} but I hope that I may at least have smolten some of the
+{join} metal and hewn some of the stone which others will
+{join} use in their constructions.
+{para} I must end by thanking Dr R. S. Paton of Perth
+{join} for kindly reading the proofs and helping me with the
+{join} index; Mr E. Harrison, of Trinity College, Cambridge,
+{join} for his gallant efforts to involve my dedication in “the
+{join} decent obscurity of a learned language”; and the
+{join} printers for the care which they have taken in printing
+{join} what must have been a rather troublesome piece of
+{join} work.
+{signature} C. D. BROAD.
+{dateline} LONDON, *Sept.* 1922.

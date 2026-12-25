@@ -1083,3 +1083,30 @@ span.sqrt > span.radicand { display: inline-block; border-top: 0.06em solid curr
 span.big { font-size: 160%; vertical-align: -0.12em; line-height: 0.8; font-weight: 300; }
 span.mtext { font-style: normal; }
 span.bar { text-decoration: overline; }
+
+/* Scientific Thought: the dedication, reading lists, centred lines, quoted verse, the Preface's date */
+div.inscription { margin: 3em 0 1.5em; }
+div.inscription p.inscription {
+  text-align: center;
+  text-indent: 0;
+  margin: 0.35em 0;
+  font-size: 0.85em;
+  letter-spacing: 0.12em;
+}
+div.inscription p.inscription.name { font-size: 1.25em; letter-spacing: 0.04em; }
+p.epigraph-gap { height: 0.8em; margin: 0; }
+div.reading-list { margin: 0.6em 0 1em 1em; font-size: 0.9em; }
+div.reading-list p.reading { text-indent: -1.5em; margin: 0.15em 0 0.15em 1.5em; }
+div.reading-list p.reading.ditto { margin-left: 1.5em; }
+span.ditto-mark { display: inline-block; width: 4em; text-align: center; }
+p.centered { text-align: center; text-indent: 0; margin: 0.3em 0; }
+blockquote.verse { margin: 0.8em 2em; }
+blockquote.verse p.verse-line { text-indent: 0; margin: 0; font-size: 0.92em; }
+blockquote.verse p.verse-line + p.verse-line { padding-left: 1em; }
+div.dateline p { text-indent: 0; margin: 0.2em 0 1em; font-size: 0.9em; }
+span.sqrt.tall > span.radix { font-size: 210%; vertical-align: middle; line-height: 1; font-weight: 300; }
+span.sqrt.tall > span.radicand { margin-left: -0.05em; }
+span.math span.radicand { text-align: left; text-align-last: left; line-height: 1.15; }
+span.math span.frac, span.math span.frac > span { text-align: center; text-align-last: center; }
+/* an inline-block takes the paragraph's first-line indent: none within mathematics */
+span.math, span.math span, p.equation span { text-indent: 0; hyphens: manual; -webkit-hyphens: manual; }

@@ -55,7 +55,14 @@ def column_lines(words):
             lines[-1]["words"].append((b, w))
         else:
             lines.append({"mid": mid, "words": [(b, w)]})
-    return [" ".join(w for _, w in sorted(l["words"], key=lambda t: t[0][0])) for l in lines]
+    if not lines:
+        return []
+    left = min(min(b[0] for b, _ in l["words"]) for l in lines)
+    out = []
+    for l in lines:          # the indent, in steps of about an em (30 px): an entry 0, its sub-entry or run-on 1, 2
+        x = min(b[0] for b, _ in l["words"])
+        out.append(f"[{round((x - left) / 30)}] " + " ".join(w for _, w in sorted(l["words"], key=lambda t: t[0][0])))
+    return out
 
 
 def k(w):
@@ -70,7 +77,9 @@ def main():
         g = gutter(words)
         cols = [[t for t in words if (t[0][0] + t[0][2]) / 2 < g], [t for t in words if (t[0][0] + t[0][2]) / 2 >= g]]
         lines = column_lines(cols[0]) + column_lines(cols[1])
-        voted = pages[pdf].split()
+        voted = pages.get(pdf, "").split()      # the index pages have no vote here: the hOCR alone
+        ind = [l.split(" ", 1)[0] for l in lines]
+        lines = [l.split(" ", 1)[1] if " " in l else "" for l in lines]
         ia = [(i, w) for i, l in enumerate(lines) for w in l.split()]
         sm = difflib.SequenceMatcher(None, [k(w) for _, w in ia], [k(w) for w in voted], autojunk=False)
         new = [[] for _ in lines]
@@ -82,7 +91,7 @@ def main():
                 for a in range(a1, a2):
                     new[ia[a][0]].append(ia[a][1])
         out.append(f"<!-- Page {pdf} -->\n")
-        out += [" ".join(ws) for ws in new if ws]
+        out += [ind[i] + " " + " ".join(ws) for i, ws in enumerate(new) if ws]
         out.append("")
     (ROOT / "proofreading" / "index-draft.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 

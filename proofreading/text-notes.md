@@ -37,11 +37,12 @@ I have tried in Part II to focus before my mind what seems to me to be the most 
 <!-- Page 14 -->
 
 I cannot claim to have put forward any new and startling theory of the universe. If I have any kind of philosophical merit, it is neither the constructive fertility of an Alexander, nor the penetrating critical acumen of a Moore; still less is it that extraordinary combination of both with technical mathematical skill which characterises Whitehead and Russell. I can at most claim the humbler (yet useful) power of stating difficult things clearly and not too superficially.
-“Excudent alii spirantia mollius aera,
-Credo equidem; vivos ducent de marmore vultus;” but I hope that I may at least have smolten some of the metal and hewn some of the stone which others will use in their constructions.
+| “Excudent alii spirantia mollius aera,
+| Credo equidem; vivos ducent de marmore vultus;”
++ but I hope that I may at least have smolten some of the metal and hewn some of the stone which others will use in their constructions.
 I must end by thanking Dr R. S. Paton of Perth for kindly reading the proofs and helping me with the index; Mr E. Harrison, of Trinity College, Cambridge, for his gallant efforts to involve my dedication in “the decent obscurity of a learned language”; and the printers for the care which they have taken in printing what must have been a rather troublesome piece of work.
-C. D. BROAD.
-London, Sept. 1922.
+{signature} C. D. BROAD.
+{dateline} LONDON, *Sept.* 1922.
 
 <!-- Page 15 -->
 

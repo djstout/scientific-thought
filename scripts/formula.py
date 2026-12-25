@@ -24,7 +24,7 @@ GREEK = {"alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "epsilon": "
          "rho": "ρ", "sigma": "σ", "tau": "τ", "phi": "φ", "chi": "χ", "psi": "ψ", "omega": "ω",
          "Delta": "Δ", "Phi": "Φ", "Psi": "Ψ", "Omega": "Ω", "Sigma": "Σ", "Lambda": "Λ", "Theta": "Θ"}
 SYMBOLS = {"partial": "∂", "div": "÷", "cdot": "·", "pm": "±", "prime": "′", "infty": "∞", "times": "×",
-           "ldots": "…", "quad": "\u2003", "qquad": "\u2003\u2003", "therefore": "∴", "sin": "sin", "cos": "cos", "log": "log", ",": "\u2009", "{": "{", "}": "}", "|": "|"}
+           "ldots": "…", "quad": "\u2003", "qquad": "\u2003\u2003", "therefore": "∴", "sin": "sin", "cos": "cos", "log": "log", ",": "\u202f", "{": "{", "}": "}", "|": "|"}
 OPS = {"=": "=", "+": "+", "-": "−", "÷": "÷", "<": "&lt;", ">": "&gt;", "±": "±"}
 
 
@@ -135,7 +135,7 @@ def to_html(nodes):
         elif k == "op":
             prev = next((m for m in reversed(nodes[:i]) if m[0] != "space"), None)
             unary = n[1] == "-" and (prev is None or prev[0] == "op" or (prev[0] == "big" and prev[2] == "left"))
-            out.append(OPS[n[1]] if unary else f"\u2009{OPS[n[1]]}\u2009")
+            out.append(OPS[n[1]] if unary else f"\u202f{OPS[n[1]]}\u202f")
         elif k == "text":
             t = re.sub(r"\\emph\{([^}]*)\}", r"<i>\1</i>", _html.escape(n[1], quote=False))
             out.append(f'<span class="mtext">{t}</span>')
@@ -149,7 +149,8 @@ def to_html(nodes):
             out.append(f'<span class="frac"><span class="num">{to_html(n[1])}</span>'
                        f'<span class="den">{to_html(n[2])}</span></span>')
         elif k == "sqrt":
-            out.append(f'<span class="sqrt"><span class="radix">√</span><span class="radicand">{to_html(n[1])}</span></span>')
+            tall = " tall" if any(m[0] == "frac" for m in n[1]) else ""     # a fraction under the root: a taller sign
+            out.append(f'<span class="sqrt{tall}"><span class="radix">√</span><span class="radicand">{to_html(n[1])}</span></span>')
         elif k in ("sub", "sup"):
             out.append(to_html([n[1]]) + f"<{k}>{to_html(n[2])}</{k}>")
     return "".join(out)
