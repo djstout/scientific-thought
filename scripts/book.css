@@ -1082,3 +1082,4 @@ span.sqrt > span.radix { font-size: 120%; vertical-align: -0.05em; }
 span.sqrt > span.radicand { display: inline-block; border-top: 0.06em solid currentColor; padding: 0.05em 0.1em 0; vertical-align: middle; }
 span.big { font-size: 160%; vertical-align: -0.12em; line-height: 0.8; font-weight: 300; }
 span.mtext { font-style: normal; }
+span.bar { text-decoration: overline; }

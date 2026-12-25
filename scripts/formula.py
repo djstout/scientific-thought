@@ -9,7 +9,8 @@ The notation (each equation is written from the scan, in proofreading/hand.md or
   \\frac{num}{den}               a fraction, set with a rule;  \\sqrt{x}  a square root with its vinculum
   \\left( … \\right)  \\{ \\}       large brackets and braces (taller than a fraction)
   \\text{and}                    words in roman;  \\partial ∂  \\div ÷  \\cdot ·  \\pm ±  \\quad a wide space
-  \\alpha … \\omega, \\theta …     Greek letters;  \\prime ′
+  \\alpha … \\omega, \\theta …     Greek letters;  \\prime or ' ′
+  \\mathrm{F}_1  roman letters;  \\bar{d}  a letter with a bar over it ("not-d", p. 500);  \\qquad two wide spaces
 A lowercase Latin letter is a variable and set in italic, as the book prints it; capitals, figures and Greek are roman.
 A hyphen between terms is a minus. The XHTML needs book.css (span.frac, span.sqrt, span.big). Every equation also
 gets a plain reading for the alt text and for check_epub: fractions as a/(b), roots as √(x).
@@ -23,7 +24,7 @@ GREEK = {"alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "epsilon": "
          "rho": "ρ", "sigma": "σ", "tau": "τ", "phi": "φ", "chi": "χ", "psi": "ψ", "omega": "ω",
          "Delta": "Δ", "Phi": "Φ", "Psi": "Ψ", "Omega": "Ω", "Sigma": "Σ", "Lambda": "Λ", "Theta": "Θ"}
 SYMBOLS = {"partial": "∂", "div": "÷", "cdot": "·", "pm": "±", "prime": "′", "infty": "∞", "times": "×",
-           "ldots": "…", "quad": "\u2003", "therefore": "∴", "sin": "sin", "cos": "cos", "log": "log", ",": "\u2009", "{": "{", "}": "}", "|": "|"}
+           "ldots": "…", "quad": "\u2003", "qquad": "\u2003\u2003", "therefore": "∴", "sin": "sin", "cos": "cos", "log": "log", ",": "\u2009", "{": "{", "}": "}", "|": "|"}
 OPS = {"=": "=", "+": "+", "-": "−", "÷": "÷", "<": "&lt;", ">": "&gt;", "±": "±"}
 
 
@@ -61,10 +62,19 @@ class Parser:
             if name == "text":
                 self.skip()
                 assert self.peek() == "{"
-                j = self.s.index("}", self.i)
+                depth, j = 0, self.i
+                while True:                     # to the matching brace: \text{\emph{i.e.}} holds a group
+                    depth += {"{": 1, "}": -1}.get(self.s[j], 0)
+                    if depth == 0:
+                        break
+                    j += 1
                 t = self.s[self.i + 1:j]
                 self.i = j + 1
                 return [("text", t)]
+            if name == "mathrm":
+                return [("rm", self.group())]
+            if name == "bar":
+                return [("bar", self.group())]
             if name in ("left", "right"):
                 self.skip()
                 d = self.peek()
@@ -88,6 +98,8 @@ class Parser:
             return [("op", c)]
         if c.isalpha() and c.islower() and c.isascii():
             return [("var", c)]
+        if c == "'":
+            return [("char", "′")]
         return [("char", c)]
 
     def seq(self, end=""):
@@ -125,7 +137,12 @@ def to_html(nodes):
             unary = n[1] == "-" and (prev is None or prev[0] == "op" or (prev[0] == "big" and prev[2] == "left"))
             out.append(OPS[n[1]] if unary else f"\u2009{OPS[n[1]]}\u2009")
         elif k == "text":
-            out.append(f'<span class="mtext">{_html.escape(n[1], quote=False)}</span>')
+            t = re.sub(r"\\emph\{([^}]*)\}", r"<i>\1</i>", _html.escape(n[1], quote=False))
+            out.append(f'<span class="mtext">{t}</span>')
+        elif k == "rm":
+            out.append("".join(to_html([("char", m[1]) if m[0] == "var" else m]) for m in n[1]))
+        elif k == "bar":
+            out.append(f'<span class="bar">{to_html(n[1])}</span>')
         elif k == "big":
             out.append(f'<span class="big">{_html.escape(n[1], quote=False)}</span>')
         elif k == "frac":
@@ -149,7 +166,11 @@ def to_plain(nodes):
         elif k == "op":
             out.append(f" {'−' if n[1] == '-' else n[1]} ")
         elif k == "text":
-            out.append(f" {n[1]} ")
+            out.append(" " + re.sub(r"\\emph\{([^}]*)\}", r"\1", n[1]) + " ")
+        elif k == "rm":
+            out.append(to_plain(n[1]))
+        elif k == "bar":
+            out.append(to_plain(n[1]) + "\u0304")
         elif k == "big":
             out.append(n[1])
         elif k == "frac":

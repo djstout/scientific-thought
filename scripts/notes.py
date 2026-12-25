@@ -27,7 +27,8 @@ PUNCT_SYMBOL = r"[!?]"     # a figure read as ! or ?: only after a stop or a clo
 # Marks settled on the scan, where the search finds the wrong ones or none: PDF page -> [(text as read, text with ⟨⟩
 # where the mark stands)], one for each note on the page, in order. The readings often take a superior figure for a
 # closing quotation mark, or drop it.
-MARKS = {}
+MARKS = {83: [("Johnson *", "Johnson⟨⟩")], 100: [("$p_1$.*", "$p_1$.⟨⟩")],
+         495: [("Relativity*.[*]", "Relativity*.⟨⟩")]}   # 495: the mark stands in the reading list
 # Quotation marks and the like, read on the scan, in the text with its marks: (as read, as printed); each once.
 FIXES = []
 
@@ -192,7 +193,7 @@ def main():
         # a mark settled in MARKS may stand in a heading (Appendix X's title)
         body_idx = [j for j, l in enumerate(page_lines)
                     if l and (not l.startswith(("<!--", "[^", "{")) or l.startswith("{html}")
-                              or (page in MARKS and l.startswith("{signature}")))   # a mark after a signature
+                              or (page in MARKS and l.startswith(("{signature}", "{reading"))))   # a mark after a signature
                     and (page in MARKS or not l.startswith("#"))]
         joined = "\n".join(page_lines[j] for j in body_idx)
         if page in MARKS:
@@ -255,13 +256,7 @@ def main():
     # a gathering's signature (VOL. I. 2 M) at a page's foot that the layout took for text
     text = re.sub(r"(?m)^(?:> )?(?:VOL|vol|Vol)\.?\.? ?[iIl1nu]{1,2}\.? ?[0-9]? ?[A-Za-z0-9]{0,2}\n", "", text)
     text = re.sub(r":-(?=\]?$)", ":—", text, flags=re.M)               # the book's colon and dash
-    text = text.replace("1 : 000 $ 000", "1:000$000")                     # Brazilian reis, as printed
-    text = re.sub(r"\$ (?=\d)", "$", text)                                # dollars
     text = "\n".join(stray_openers(l) for l in text.split("\n"))
-    # the book's own asterisks (the Glossary's mark of a word Myers coined; a row of stars) are set as ∗, so that
-    # the asterisks of the italics are not confused with them
-    text = re.sub(r"(?<![\w*])\* (?=[A-Za-z])", "∗", text)
-    text = re.sub(r"(?m)^(?:\* ){5}\*", "∗ ∗ ∗ ∗ ∗ ∗", text)
     OUT.write_text(printed_style(text), encoding="utf-8")
     REPORT.write_text("# Notes to check on the scan\n\n| PDF | chapter | notes | problem |\n|---|---|---|---|\n"
                       + "\n".join(report) + "\n", encoding="utf-8")

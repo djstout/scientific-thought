@@ -295,6 +295,16 @@ def main():
     marks = read_marks()
     pages = page_text.load()
     src = SOURCE.read_text(encoding="utf-8")
+    # the mathematics ($…$ and the displayed equations) is set by formula.py, which italicises its own letters: it is
+    # held out of the search as a run of private-use characters, and put back at the end
+    held = []
+
+    def hold(m):
+        held.append(m.group())
+        return "".join(chr(0xE000 + int(d)) for d in str(len(held) - 1)).join("\uE100\uE101")
+    # and so are the italics already set by hand (proofreading/hand.md): the search would set them a second time
+    src = re.sub(r"\*[^*\n]+\*", lambda m: "*" + "".join(hold(x) for x in [re.match(".*", m.group()[1:-1])]) + "*", src)
+    src = re.sub(r"(?m)^\{eq[^}]*\} .*$|\$[^$\n]+\$", hold, src)
     parts = re.split(r"(<!-- Page \d+ -->)", src)
     found_by = {int(re.search(r"\d+", parts[k]).group()): None for k in range(1, len(parts), 2)}
     for pdf in found_by:
@@ -430,6 +440,8 @@ def main():
     text = re.sub(r"<i>[^<]*</i>", lambda m: m.group(0).replace("*", ""), text)
     text = text.replace("MITCHAM, SURREY, “10th", "MITCHAM, SURREY, 10th")    # a speck read as a mark
     text = text.replace("Hollandsch voor” to wit “?’", "Hollandsch voor “*to wit*”?’")   # nested quotes the pairing turns
+    text = re.sub("\uE100([\uE000-\uE009]+)\uE101",
+                  lambda m: held[int("".join(str(ord(c) - 0xE000) for c in m.group(1)))], text)
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "
                     "row `drop`, add a missed phrase as `keep`.\n\n| PDF | phrase | found | mark |\n|---|---|---|---|\n"

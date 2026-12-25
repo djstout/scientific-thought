@@ -13,3 +13,4 @@ Each checked on the scan; page numbers are the printed pages.
 | 181 | m₁, (in the first of equations (3)) | m₁,ᵤ |
 | 198 | F_r = −∂V/∂ν | F_r = −∂V/∂r |
 | 295 | s = φ(r, t_f) (the scanned copy drops the subscript) | s_f = φ(r, t_f) |
+| 75 | about the numbers 2 and 2 | about the numbers 3 and 2 |

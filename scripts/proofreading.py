@@ -10,6 +10,18 @@ misprints (listed in proofreading/book-errors.md and in the note on the text).
 """
 
 PROOFREADING = [
+    (137, 'the mirror M, was in the', 'the mirror $M_1$ was in the'),
+    (102, 'between A and B at t, (the moment when we begin to\nmeasure) nor the distance between A and B at ¢, (the', 'between A and B at $t_1$ (the moment when we begin to\nmeasure) nor the distance between A and B at $t_2$ (the'),
+    (87, 'Dr M ‘Taggart *', 'Dr M‘Taggart *'),
+    (89, 'to M ‘Taggart’s', 'to M‘Taggart’s'),
+    (87, 'Let us take M’Taggart’s', 'Let us take M‘Taggart’s'),
+    (100, 'certain point Pi of Absolute\nSpace; (2) Cambridge is at a certain point /, of\nAbsolute Space; and (3) Pz is 6o miles N. N. E. of py *', 'certain point $p_1$ of Absolute\nSpace; (2) Cambridge is at a certain point $p_2$ of\nAbsolute Space; and (3) $p_2$ is 60 miles N.N.E. of $p_1$.*'),
+    (330, '—— ——* optically occupied', 'optically occupied'),
+    (212, 'lengths to be r, x and y respectively they\nwould find that 7 is not equal to x * + y *, as it would be', 'lengths to be $r$, $x$ and $y$ respectively they\nwould find that $r^2$ is not equal to $x^2 + y^2$, as it would be'),
+    (212, 'of the form dx * + dy. But', 'of the form $dx^2 + dy^2$. But'),
+    (214, 'simple form dx * + dy. Let', 'simple form $dx^2 + dy^2$. Let'),
+    (83, 'about the numbers 2 and 2.', 'about the numbers 3 and 2.'),
+    (82, '{ a) Suppose', '(a) Suppose'),
     (300, 'of diameter, oó.', "of diameter, $\\sigma\\sigma'$."),
     (300, 'front of SS ‘and', 'front of SS′ and'),
     (300, 'diameter SS’, the', 'diameter SS′, the'),
