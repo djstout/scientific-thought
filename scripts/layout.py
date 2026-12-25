@@ -179,7 +179,34 @@ STRUCTURE = [
                   "{epiverse} Irruat, et frustra ferro diverberet umbras.”",
                   "{epicite} (VIRGIL, *Æneid*, VI.)"]),
 ]
-FIGURE_PLACES = []
+FIGURE_PLACES = [    # (pdf, line, lines taken, blocks): each figure where it stands on the page; it waits for its paragraph's end
+    (52, 24, 0, ["{figure 1}"]),
+    (53, 14, 0, ["{figure 2}"]),
+    (55, 26, 0, ["{figure 3}"]),
+    (57, 4, 0, ["{figure 4}"]),
+    (63, 15, 26, ["{figure 5}"]),
+    (128, 13, 0, ["{figure 6}"]),
+    (129, 7, 0, ["{figure 7}"]),
+    (141, 9, 0, ["{figure 8}"]),
+    (212, 19, 0, ["{figure 9}"]),
+    (300, 4, 0, ["{figure 10}"]),
+    (325, 30, 0, ["{figure 11}"]),
+    (330, 8, 0, ["{figure 12}"]),
+    (331, 3, 0, ["{figure 13}"]),
+    (357, 0, 0, ["{figure 14}"]),
+    (386, 28, 0, ["{figure 15}"]),
+    (386, 31, 0, ["{figure 16}"]),
+    (389, 8, 0, ["{figure 17}"]),
+    (404, 13, 0, ["{figure 18}"]),
+    (436, 7, 0, ["{figure 19}"]),
+    (436, 14, 0, ["{figure 20}"]),
+    (469, 17, 0, ["{figure 21}"]),
+    (474, 27, 0, ["{figure 22}"]),
+    (484, 6, 0, ["{figure 23}"]),
+    (485, 0, 0, ["{figure 24}"]),
+    (487, 11, 0, ["{figure 25}"]),
+    (488, 0, 0, ["{figure 26}"]),
+]
 STRUCTURE += FIGURE_PLACES
 # the first word of each part, in a large initial and small capitals, which the readings break up
 LINE_STARTS = {}

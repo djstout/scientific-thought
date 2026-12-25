@@ -10,6 +10,10 @@ misprints (listed in proofreading/book-errors.md and in the note on the text).
 """
 
 PROOFREADING = [
+    (300, 'of diameter, oó.', "of diameter, $\\sigma\\sigma'$."),
+    (300, 'front of SS ‘and', 'front of SS′ and'),
+    (300, 'diameter SS’, the', 'diameter SS′, the'),
+    (300, 'diameter oó. Hence', "diameter $\\sigma\\sigma'$. Hence"),
     (508, 'Hence both abcd and abcd will', 'Hence both *abcd* and $abc\\bar{d}$ will'),
     (508, 'the case abcd, d cannot', 'the case $abc\\bar{d}$, *d* cannot'),
     (508, 'Here “2” simply', 'Here “$\\bar{d}$” simply'),
