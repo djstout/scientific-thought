@@ -35,7 +35,7 @@ rebuilds the first edition from a scan, so you can read it comfortably on a phon
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: every page number in the index is a link. |
-| [**PDF**](https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.pdf) | For a computer, or for printing: 533 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.pdf) | For a computer, or for printing: 535 pages at 6 × 9 inches, with every link working. |
 | [**MOBI**](https://github.com/djstout/scientific-thought/releases/latest/download/Scientific.Thought.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
