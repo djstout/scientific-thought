@@ -1,0 +1,38 @@
+SPACE-TIME
+46I
+apart from all wilder alternatives, be either Euclidean
+or elliptic or hyperbolic. According to which of these
+alternatives is realised, the geometry of its momentary
+spaces will be Euclidean or elliptic or hyperbolic. On
+either of the two latter alternatives the successive
+momentary spaces will not be parallel to each other.
+In elliptic geometry (which is analogous to the geometry
+of the surface of a sphere) there are no parallels, for all
+co-planar straight lines intersect each other twice. In
+hyperbolic geometry there are parallels and there are
+non-intersecting co-planar straight lines which are not
+parallel. And the common normals to a given straight
+line are not parallel to each other, though they do not
+intersect each other. It is only on the Euclidean alterna-
+tive that the momentary spaces will be parallel. The
+three alternatives may be very roughly illustrated in two
+dimensions and on a Euclidean plane by the three
+diagrams below.
+→t'
+*-t
+s,l
+52
+5, 52
+i) Euclidean Case (ii) EllipticCase (iii) Hyperbolic Case
+(It must, of course, be remembered that what appears in
+these diagrams as lines normal to the time-axis represent
+three-dimensional spaces in the four-dimensional sense-
+history. Also that the curves in diagrams (ii) and (iii)
+are attempts at representing non-Euclidean straight lines
+on a Euclidean plane.)
+We may perhaps dismiss the elliptic alternative at
+once. If the geo-chronometry of a sense-history were of
+this type, its time-axis, like all other straight lines in this
+geometry, would be a closed curve, like a great circle
+on a sphere. Whilst I see no theoretical impossibility
+in the time of Nature being of this kind, I think that

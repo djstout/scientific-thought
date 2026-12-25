@@ -1,0 +1,40 @@
+146
+SCIENTIFIC THOUGHT
+to each other. If the two platforms be in uniform
+rectilinear relative motion, the two methods do not
+lead to the same measure of the time-lapse between
+the same pair of events. The two measures are then
+connected with each other and with the measured
+relative velocity by the formula (7). It is important
+to notice that the indirect measure of time-lapse is
+essentially bound up with distance. For the two events
+which happen in the same place with respect to the
+one platform happen in different places with respect
+to the other. The greater the relative velocity of
+the two platforms the greater the spatial separation
+of the two events will be, and the greater will be
+the discrepancy between the two measures of the time-
+lapse.
+This connexion between the spatial and temporal
+separations of a pair of events comes out still more
+clearly when we consider a more general case, which
+must anyhow be treated for the sake of completeness.
+We have assumed so far that the two events whose
+temporal separation was to be measured happened at
+the same point on one of the platforms. Let us now
+suppose that a certain event happens at B on Pz when
+the clock there reads t2p• Let a second event happen
+at C on Pz when the clock there marks tzo-
+Then the time-lapse as measured on p2 is trc-tap- But
+and
+t10 = kzi t20 +-
+V21X20
+2
+Whence 40-4, = 7igi (420-(zn) =2(120 - Xgi))
+Now
+Whence
+x2B=k12(21n+012/1)
+Xzc=k12(xg +012(1c).
+X20-X2B=R12{(110-X1B)+212(410-(1B)}
+=K21í(X20-XQB) - V2(410-t2B)).
+(8).

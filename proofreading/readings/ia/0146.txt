@@ -1,0 +1,39 @@
+138 SCIENTIFIC" THOUGHT
+now contain only clock-readings ; measured distances ;
+relative velocities of one platform to another ; and
+the velocity of light with respect to the two platforms,
+which the Michelson-Morley experiment shows to have
+the same value for all platforms, even though they be
+in motion relatively to each other, provided the motion
+be rectilinear and uniform. The equations now tell
+us what co-ordinates and dates observers on one plat-
+form will ascribe to an event, provided we know what
+co-ordinates and dates the observers on any other
+platform ascribe to the same event, and also know the
+measured velocity of the one platform with respect to
+the other. The only trace of "absoluteness" that is
+left is the proviso that the platforms must be moving
+in straight lines, and with uniform velocities in the ether.
+This must be left till we come to the General Theory
+of Relativity in Chapter VI.
+In the meanwhile the reader may be inclined to raise
+a purely logical question, which ought to be settled
+before we go anv further. He may say : "You have
+just been deducing certain transformation equations
+from the assumption of absolute motion through the
+stagnant ether, and in this connexion you have
+assumed a real physical contraction in moving bodies
+and a real physical slowing down of moving clocks.
+It is true that you have at last deduced a set of equations
+which are entirely in terms of measured distances,
+clock-readings, and measured relative velocities. But
+even these were deduced from the assumption of two
+platforms moving with different absolute velocities
+through the stagnant ether. Would it not be a gross
+inconsistency if you were finally to make these equations
+the basis of a purely Relational Theory of Space, Time,
+and Motion? Would you not obviously be using your
+conclusions to prove something which directly con-
+tradicts the premises from which you derived those
+conclusions? And is this not plainly inconsistent?"
+This objection is invalid, as I shall now show. To

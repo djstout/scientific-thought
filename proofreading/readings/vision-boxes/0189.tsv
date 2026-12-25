@@ -1,0 +1,49 @@
+0.1609 0.0348 0.8713 0.0510	GENERAL THEORY OF RELATIVITY I8I
+0.0668 0.0698 0.8738 0.0872	the form of the law would not be the same for both sets
+0.0668 0.0930 0.8738 0.1135	of observers, if, in the one case, the coefficients were
+0.0668 0.1134 0.8738 0.1352	constants, and, in the other, were functions of the
+0.0668 0.1365 0.3787 0.1556	velocity of the body.
+0.1163 0.1569 0.8738 0.1789	Now it is easy to see that anything of the kind is
+0.0644 0.1802 0.8738 0.1991	inconsistent with the kinematics of the Special Theory
+0.0668 0.2020 0.8762 0.2210	of Relativity. If the reader will look back to equa-
+0.0668 0.2238 0.6188 0.2443	tion (3) in Chapter IV he will see that
+0.3762 0.2660 0.4356 0.2863	U2=
+0.4493 0.2532 0.5758 0.2842	V1 -VEI,
+0.4307 0.2863 0.4950 0.3023	I -
+0.4876 0.2747 0.5644 0.2965	U,U21
+0.0668 0.3240 0.8738 0.3489	with similar equations, mutatis mutandis, for uz, W, and
+0.0668 0.3473 0.8762 0.3677	Wz• It is quite obvious that, if these values be substi-
+0.0668 0.3692 0.8762 0.3897	tuted in equation (2), we shall reach a result which is
+0.0644 0.3909 0.8762 0.4114	inconsistent with equation (I), on the assumption that
+0.0644 0.4128 0.8762 0.4331	the masses are independent of the velocities. It follows
+0.0644 0.4359 0.8787 0.4550	that the traditional view that mass is independent of
+0.0668 0.4578 0.8762 0.4767	velocity cannot be reconciled with the Physical Principle
+0.0644 0.4796 0.8762 0.5000	that genuine laws of nature have the same form for
+0.0668 0.5015 0.8762 0.5175	all observers who are in uniform rectilinear relative
+0.0668 0.5233 0.8738 0.5437	motion, and with the kinematics of the Special Theory
+0.0668 0.5450 0.8738 0.5654	of Relativity. It is not difficult to see what modification
+0.0644 0.5669 0.8762 0.5887	is needed. Let us denote by M,u the mass which has
+0.0642 0.5874 0.8740 0.6112	to be assigned to a body moving with a measured
+0.0668 0.6119 0.8762 0.6337	velocity U, relatively to the Newtonian frame Pr• Let
+0.0668 0.6365 0.1609 0.6541	us put
+0.0693 0.6715 0.1559 0.6919	M1,0=
+0.2871 0.6715 0.5520 0.6920	= K1,uMo, -M1w=
+0.6856 0.6700 0.8441 0.6920	= K1, w Mo;
+0.0668 0.7326 0.1213 0.7471	and
+0.1980 0.7616 0.2376 0.7762	mo
+0.0668 0.7718 0.1114 0.7878	m1.
+0.1312 0.7718 0.1559 0.7820	=
+0.2568 0.7670 0.3961 0.7880	==k1,„mo,
+0.5916 0.7602 0.6337 0.7747	mo
+0.4604 0.7703 0.5470 0.7878	M1,г0=
+0.2376 0.7849 0.2673 0.7994	И1
+0.1955 0.7950 0.2327 0.8052	I -
+0.2450 0.8009 0.2698 0.8154	2
+0.6521 0.7652 0.7976 0.7897	2 =k1,0mg,
+0.5792 0.7936 0.6287 0.8052	I-
+0.6262 0.7834 0.6658 0.7994	че1
+0.6361 0.7994 0.6634 0.8154	2
+0.8218 0.7674 0.8663 0.7863	(3)
+0.0668 0.8299 0.8762 0.8517	where M, and mo are independent of the velocity. Let
+0.0668 0.8517 0.5396 0.8706	us then see whether the equation
+0.2302 0.8823 0.7104 0.9055	MyuU,+my,u=My,wW1+m1w,

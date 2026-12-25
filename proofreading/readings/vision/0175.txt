@@ -1,0 +1,40 @@
+TRADITIONAL KINETICS
+I67
+so on. Again, whenmotion is producedby impact or
+impeded by friction, it is vital to know the elasticities
+of the bodies and the state of their surfaces. Now,
+when we reflect on the special laws of nature which
+involve these special properties that vary from one bit
+of matter to another, we notice that force simply acts
+as a kind of middle term between the special laws of
+nature and the general laws of motion ; and that, except
+for convenience of expression, it might be dropped.
+You may regard the laws of motion as being expressed
+by equations, with force on one side and rate of change
+of momentum on the other. You may regard the special
+laws of nature as being expressed by equations, with
+forces on one side and the special configurations, electric
+charges, magnetic properties, etc., of the bodies that you
+are dealing with, on the other. Thus you might just
+as well express the facts by a single set of equations,
+directly connecting the configurations, charges, etc.,
+with the rate of change of momentum, and drop the
+mention of force altogether. In practice this is what we
+generally do when we get the final equations for solving
+any particular problem. To take a very simple case,
+the final set of differential equations for the motion of
+a particle in a central orbit contains nothing that stands
+for force. They connect the rate of change of momentum
+of the particle directly with the mass and distance of
+the attracting central body, and with the gravitational
+constant.
+Why then do we trouble to keep the concept of force,
+and why were the laws of Mechanics stated in terms of
+it? The main advantage of keeping it is when we want
+to make general statements. We want to be able to
+state and discuss the general laws of motion, without
+reference to any particular cause which produces or
+modifies motion. It is then convenient to lump to-
+gether every such cause under the common name of
+force. Again, we want to be able to state the special
+laws of nature (e.g., those of electricity or magnetism),

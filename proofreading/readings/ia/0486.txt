@@ -1,0 +1,39 @@
+478 SCIENTIFIC THOUGHT
+along this straight line in the timeless space with a
+uniform velocity. As we saw in the last section, the
+greater the velocity of this particle the greater will be
+the angle between/ and /'. Now we know that, if the
+angle between p and t' exceed a certain size,/ will not
+be a permissible time-axis. This would imply that there
+is no frame in whose timeless space the particle, whose
+history is the line/, rests. This would be contrary to
+the complete relativity of physical rest and motion.
+There is thus a certain maximum possible relative
+velocity, whose magnitude is determined by the size
+of the angle in Space-Time within which all permis-
+sible time-directions lie. If a straight world-line make
+a greater angle than this with any permissible time-
+direction, it cannot be the history of an actual particle
+or physical process. Such a world-line will, of course,
+cut each momentary space of any one frame at a point ;
+but you cannot take these successive momentary points
+as sections of the history of any one object, though of
+course each may be a section of the history of a different
+object. Now this notion of a certain maximum relative
+velocity is characteristic of the Special Theory of Rela-
+tivity, which, on empirical grounds, identifies this
+velocity with that of light in vacuo.
+(5) We cannot, so far as I can see, determine any-
+thing about the actual magnitude of the angle of the
+four-dimensional cone in physical Space-Time, within
+which all permissible time-directions lie. The tangent
+of its half-angle will indeed be the velocity of light.
+But we must beware of supposing that, because c, the
+velocity of light in centimetres per second, is a very
+large number, therefore the half-angle of the funda-
+mental cone must be very nearly a right angle, and
+therefore that there is a very wide range of possible
+time-directions. For the numerical value of the velocity
+of light obviously depends entirely on the units that
+we choose for measuring distance and duration. The
+largeness of c may simply mean that the centimetre

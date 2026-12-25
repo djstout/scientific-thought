@@ -1,0 +1,43 @@
+0.1337 0.0451 0.1807 0.0610	I88
+0.3490 0.0436 0.7277 0.0596	SCIENTIFIC THOUGHT
+0.1337 0.0799 0.9381 0.1017	velocity "zy. It follows immediately from the transfor-
+0.1337 0.1017 0.6584 0.1221	mation equations of Chapter IV that
+0.4010 0.1323 0.6757 0.1541	dx_=kąı(dx,-v„dt,)
+0.2599 0.1744 0.3168 0.1890	and
+0.4057 0.1636 0.6958 0.1983	đt, - ka(đt, - " x.).
+0.1384 0.2102 0.2601 0.2259	Whence
+0.1163 0.2454 0.3317 0.2676	dx=-cdt== kzi
+0.3218 0.2398 0.4728 0.2674	idx1-
+0.5248 0.2398 0.6881 0.2689	-ơdt(1-
+0.7599 0.2442 0.9455 0.2647	= dx,2-cdt,?,
+0.5396 0.2907 0.5520 0.2994	I
+0.2621 0.2975 0.3369 0.3145	since
+0.4183 0.2965 0.4381 0.3125	k
+0.6187 0.2961 0.8120 0.3173	by definition.
+0.5619 0.3140 0.5990 0.3299	V21
+0.5149 0.3241 0.5619 0.3372	I-
+0.1881 0.3619 0.9431 0.3852	Now dy,'= dy? and dz*= dzż, since there is no relative
+0.1386 0.3865 0.8020 0.4056	motion in these directions. Therefore finally,
+0.2005 0.4142 0.9356 0.4404	dx? +dy,? +dz?-cdt? = dx.? + dy= + dz*-cdt}. (8)
+0.1881 0.4506 0.9431 0.4710	Here then we have a magnitude, connected with a
+0.1382 0.4682 0.9433 0.4943	pair of events, which has the same numerical measure
+0.1361 0.4955 0.9431 0.5147	with respect to all Newtonian frames. We will take
+0.1361 0.5174 0.9431 0.5364	this magnitude with its sign reversed, for reasons which
+0.1386 0.5378 0.9431 0.5581	will appear later. We will call it the square of the
+0.1411 0.5609 0.9431 0.5800	Spatio-Temporal Separation of the two events, and will
+0.1385 0.5813 0.9432 0.6036	denote it by do. The square of the spatial separation
+0.1361 0.6032 0.9431 0.6266	is, of course, dx?+dy?+dz? in the one system and
+0.1386 0.6265 0.5718 0.6483	dx?+dy?+dz? in the other.
+0.5792 0.6265 0.9431 0.6454	The temporal separation
+0.1384 0.6453 0.9457 0.6704	is dt, in one system and dt_ in the other. It is clear
+0.1384 0.6672 0.9432 0.6914	that the spatio-temporal separation has a claim to
+0.1411 0.6919 0.9455 0.7122	represent something intrinsic to the pair of events,
+0.1385 0.7118 0.9457 0.7341	and neutral as between different frames of reference,
+0.1410 0.7332 0.9457 0.7564	which claim cannot be made for either the spatial or
+0.1411 0.7586 0.9455 0.7777	the temporal separation. It is, at any rate, invariant
+0.1409 0.7756 0.9458 0.8016	and neutral as between all Newtonian frames, whilst
+0.1408 0.7968 0.9434 0.8239	the other two are not invariant or neutral, even with
+0.1411 0.8227 0.3614 0.8416	this restriction.
+0.1931 0.8459 0.9455 0.8648	It will be noticed that, if the two events be the
+0.1436 0.8677 0.9480 0.8866	successive occupations of two adjacent places by some-
+0.1436 0.8895 0.9455 0.9099	thing that travels with velocity u, with respect to one

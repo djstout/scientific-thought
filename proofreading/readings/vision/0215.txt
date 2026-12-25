@@ -1,0 +1,40 @@
+GENERAL THEORY OF RELATIVITY 207
+assumption and would have to be "cooked" in two
+different ways: (a) They would be systematically
+wrong on account of the fact that no system of co-
+ordinates on the surface of a sphere can really give
+an expression for the separation, which shall involve
+only constant coefficients. This systematic error they
+will have to correct by ascribing contracting and ex-
+panding forces on their rods to the sphere itself. (b)
+Apart from these systematic errors, there will be special
+discrepancies when they measure near one of the fires,
+owing to the physical expansion of their rods in such
+a neighbourhood. Now we should say that it was
+not unreasonable of the observers to ascribe the special
+discrepancies in their measurements near the fires to
+forces acting there on their rods, for there is something
+visible and tangible there (viz., the fire) to account for
+these assumed forces. But we should think it very
+foolish of them to ascribe the systematic discrepancy
+between measurement and theory, which they find
+everywhere on the sphere, to forces bound up with
+the sphere and varying in a systematic way from place
+to place on its surface.
+We should advise them,
+instead of sticking obstinately to their view that the
+separation of adjacent points on the sphere must take
+the form with constant coefficients, and then invoking
+forces to account for the discrepancies between this fact
+and their observations, to see whether they could not
+account much more simply for the facts by supposing
+that the surface on which they live is intrinsically of
+such a character that no set of axes, in which the ex-
+pression for the separation of two adjacent points takes
+this specially simple form, can exist upon it. In the
+same way, when you find that there is a certain kind
+of force, viz., gravitation, which acts always and every-
+where on all particles, when referred to Newtonian
+frames, it becomes reasonable to suppose that this
+"force" is merely an expression of the inappropriate-
+ness of a Newtonian frame to the intrinsic structure

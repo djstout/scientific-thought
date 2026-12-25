@@ -1,0 +1,36 @@
+FIRST THEORY OF RELATIVITY 147
+Whence tlc-tx = £21{(72 - t2B) + -^r{x10-x1B)
+,-2 Vl l\n))
+k 2V
+Whence k^{tx - tllt) = k21(t2 -t2R)+^L^{xlc-x\B),
+V2Xt
+°r *X -tlB=T-{t2C-t2B) + -2{X10-X1B). (9)
+k21
+Thus the time-lapse between two remote events has
+a different measure according to whether it is deter-
+mined by clocks which are at rest relatively to the
+events, or by clocks which are in uniform rectilinear
+motion relatively to ^em. The discrepancy between
+the two measures depends on the spatial separation
+between the two events, in the direction of relative
+motion of the two platforms. Equation (8) expresses the
+relation in terms of the spatial separation, as measured
+by observers who are at rest relatively to the two events ;
+equation (9) expresses it in terms of the spatial separa-
+tion as measured by observers who are in uniform
+rectilinear motion relatively to the two events. In par-
+ticular, let us suppose that the two events are contem-
+porary as judged by the clocks of their own platform.
+This means that tilB = t.1 . Then they will not be contem-
+porary as judged by the clocks on the other platform,
+for txc— tXB will be equal to z(x\c~ x\b)- Thus the tem-
+poral separation with respect to p will increase with
+the spatial separation.
+The upshot of the whole matter is to show how
+inextricably our measurements of distance and of time-
+lapse are bound up with each other. It is now quite
+evident that any attempt to measure lengths of bodies
+which are moving relatively to us involves judgments
+of simultaneity. On the other hand, a pair of events
+which are simultaneous with respect to a certain plat-
+form,  and are separated in space with respect to that

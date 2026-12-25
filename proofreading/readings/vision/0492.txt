@@ -1,0 +1,35 @@
+484
+SCIENTIFIC THOUGHT
+the same as that of any other, no matter where that
+region be situated within the whole. It is only on these
+three hypotheses that this is true. Obviously then, the
+next step would be to suppose that the geo-chronometry
+of physical Space-Time is not Euclidean, but is, never-
+theless, homaloidal. We might then suppose that the
+histories of actual particles and processes in gravi-
+tational fields are straight world-lines, though these
+are not Euclidean, but hyperbolic or elliptic, straight
+lines. If this view of the structure of physical Space-
+Time would account for all gravitational phenomena,
+without our having to introduce gravitation ad hoc as
+a special but universal force, it would obviously be
+reasonable to adopt it.
+Now we can deal with gravitational fields on such
+a hypothesis, so long as we confine ourselves to
+regions of physical Space-Time which are not occupied
+by physical events. For here we are concerned with
+regions for which the analogy to Laplace's equation
+holds. This analogy, as we saw in Part I, is the
+vanishing of the Modified Riemann-Christoffel Tensor
+throughout the region. But, when we are concerned
+with regions occupied by physical events, we require
+an analogy, not to Laplace's, but to Poisson's equation
+2о+ Đ B80 - 47р.
+where p is the density of the "filling" of the region.
+Now the analogy to this is not the vanishing of the
+Modified Tensor, but the equating of it to another
+tensor, which expresses the "filling " of the region under
+discussion. And we must remember that, under the
+heading of "occupied regions" of physical Space-Time
+we have to include not merely those which contain
+matter in the ordinary sense of the word, but also those

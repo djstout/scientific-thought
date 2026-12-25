@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 215
+essentially unintelligible to all but profound mathe-
+maticians, and that therefore it is useless to try to
+understand it. The other, and much more serious
+danger, is to suppose that it can be made intelligible
+in popular expositions of a few pages to men who have
+never had occasion to consider the subjects with which
+it deals. Like every other conceptual scheme it grew
+up, by a kind of inner necessity, against a whole
+background, of interconnected concepts, principles, and
+experimental facts. Presented in the absence of this
+background it is and must be as unintelligible as the
+orthodox doctrine of the Trinity is to persons who know
+nothing of the theological controversies which preceded
+the formulation of the Athanasian Creed. In the course
+of my exposition I have constantly enlivened the dis-
+cussion by geometrical anecdotes about men living on
+spheres, and dynamical parables about persons with an
+unintelligible fondness for rotating wheels as axes of
+reference. I think this course was inevitable, in order
+to illustrate the conceptions which I was expounding.
+But it has the grave disadvantage of breaking the train
+of argument and obscuring that distinction between
+inference and illustration which it is so important to
+keep clear. I shall therefore end by summarising the
+whole matter in a connected form.
+Summary of Arguments and Conclusions of Part I.
+(1) Nature is a sum total of interconnected events;
+and every actual event lasts for some time, has some
+extension, and is in spatio-temporal relations to the
+other events in Nature. (2) But the extensions,
+durations, and spatio-temporal relations of events are
+of such a kind that we can apply the Principle of
+Extensive Abstraction to them, and thus define
+"instantaneous point-events" and their exact spatio-
+temporal relations. We can then give a clear meaning
+to the statement that the actual extended and enduring
+events of Nature are "composed of" instantaneous
+point-events, and that the crude relations of such actual

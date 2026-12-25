@@ -1,0 +1,38 @@
+0.1708 0.0334 0.8837 0.0539	GENERAL THEORY OF RELATIVITY I9I
+0.0792 0.0682 0.8837 0.0887	is an intrinsic relation between them, and is wholly
+0.0767 0.0901 0.8837 0.1091	independent of the system of co-ordinates to which we
+0.0817 0.1119 0.8837 0.1323	refer the points. Let us first suppose that they are
+0.0792 0.1336 0.8861 0.1541	referred to a set of rectangular Cartesian co-ordinates
+0.0817 0.1555 0.8837 0.1789	C. Let their x-co-ordinates in this system be x, and
+0.0792 0.1773 0.8861 0.1977	xy+dx, respectively, with similar expressions for their
+0.0743 0.1990 0.8861 0.2195	y- and z-co-ordinates. Then the expression for the
+0.0792 0.2209 0.5594 0.2414	square of their distance apart is
+0.3688 0.2455 0.5991 0.2691	dx3+dy,=+dz?.
+0.0814 0.2674 0.8865 0.2940	Now refer them to another set of rectangular Cartesians
+0.0817 0.2936 0.8861 0.3141	Cz. This might consist of the original ones twisted as
+0.0792 0.3154 0.8861 0.3372	a rigid body about their origin. The three edges of a
+0.0790 0.3365 0.8864 0.3578	biscuit box with one corner fixed would be an example.
+0.0817 0.3603 0.8861 0.3808	Let the co-ordinates of the points with respect to this
+0.0792 0.3823 0.8886 0.4027	system be xz and x2+dxz, etc., respectively. The ex-
+0.0791 0.4022 0.8863 0.4266	pression for the square of the distance apart of the two
+0.0817 0.4273 0.5446 0.4448	points in the new co-ordinates is
+0.3762 0.4506 0.6015 0.4724	dx=+dy2+dz?
+0.0814 0.4731 0.8889 0.4982	It is of the same form and the same magnitude as
+0.0817 0.4984 0.8911 0.5204	before. This is exactly analogous to the invariance of
+0.0792 0.5217 0.8886 0.5408	the expression for the spatio-temporal separation of two
+0.0815 0.5415 0.7179 0.5648	events with respect to two Newtonian frames.
+0.1287 0.5654 0.8886 0.5858	Suppose now that, instead of referring the two points
+0.0817 0.5871 0.8886 0.6076	to Cartesian co-ordinates, we were to refer them to polars.
+0.0842 0.6090 0.8886 0.6308	Call this system P3. Let the co-ordinates of the two
+0.0817 0.6307 0.8886 0.6541	points be respectively r, 03,$3 and r3 + dr,03+ d0g,Ф3 + dị3,
+0.0792 0.6526 0.8911 0.6730	in this system. The distance apart will now be ex-
+0.0817 0.6759 0.4134 0.6948	pressed by the formula
+0.2995 0.6991 0.6708 0.7224	dr°+v3ď0„?+r?sin?0„ďф„?.
+0.0842 0.7267 0.8911 0.7471	It will be noticed that this expression has one important
+0.0817 0.7484 0.8911 0.7689	analogy to, and one important difference from, the ex-
+0.0842 0.7703 0.8886 0.7892	pression in terms of Cartesians. It resembles the latter
+0.0815 0.7907 0.8888 0.8142	in that it is still a homogeneous function of the second
+0.0840 0.8121 0.8862 0.8344	degree in terms of the three differentials. It differs in
+0.0842 0.8371 0.8911 0.8576	that these differentials no longer all have constant co-
+0.0842 0.8575 0.8911 0.8766	efficients. Their coefficients now contain functions
+0.0842 0.8807 0.5272 0.8983	of the co-ordinates themselves.

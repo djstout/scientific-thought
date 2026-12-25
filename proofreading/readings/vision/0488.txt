@@ -1,0 +1,37 @@
+480
+SCIENTIFIC THOUGHT
+separated in space, are much nearer together in date
+than X' and u, which are not spatially separated in all
+timeless spaces.
+(7) Almost exactly similar remarks apply, mutatis
+mutandis, to temporal separation. This is sometimes
+intrinsic and sometimes not. The diagram below will
+explain how this happens.
+12
+m,
+-t,
+2 and u are two momentary point-events, which are
+simultaneous in the frame F1, and occupy the two points
+4 and m, respectively in the timeless space of this
+frame. v is a third point-event, which differs both in
+place and in date from both 2 and u in the frame F,.
+Join Au and uv by straight world-lines. Draw the
+straight world-lines n, and na, normal to dv and uv
+respectively. If both na and ną be permissible time-
+directions, lv and uv will both represent momentary
+spaces, one in the frame corresponding to nz, and the
+other in the frame corresponding to ng. If so, 1 and
+v will be contemporary in one of these frames, and u
+and v will be contemporary in the other. Their tem-
+poral separation is therefore non-intrinsic. But it may
+happen that, whilst n, falls inside the fundamental cone,
+and
+• is therefore a permissible time-direction, n falls
+outside it, and therefore is not a permissible time-
+direction. If so, Av will be a momentary space, and
+uv will not. It will follow that u and v are intrinsically
+separated in time, i.e., that there is no frame in which
+they are simultaneous. Here, again, the difference
+depends on the fact that 2 and v are further apart in
+the timeless space of F, than are u and v. Hence, two
+point-events, which are successive in a certain frame,

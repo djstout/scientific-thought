@@ -1,0 +1,39 @@
+222 SCIENTIFIC THOUGHT
+up these conditions constitute the equations of motion of
+a particle, at least under the action of non-Newtonian
+forces. On comparing them with the traditional
+Newtonian equations, we see that the g*s which
+characterise any non - Newtonian frame are of the
+nature of potentials of the non-Newtonian forces intro-
+duced by that frame. (26) We now make two assump-
+tions, which are only justified in so far as they work.
+(«) We assume that it is a universal law of Nature
+that a particle moves in such a way that the total
+separation of remote events in its history is stationary,
+as compared with that of all other possible ways of
+moving. This is to hold equally whether it be subject
+only to non-Newtonian or also to Newtonian forces.
+In that case the equations deduced for the non-
+Newtonian case become the equations of motion, (b)
+We assume that in those regions of Nature, regarded
+as a sum total of events, in which Newtonian forces
+show themselves, the structure of Nature is not such
+that the separation can be reduced to the form with
+constant coefficients. If that be so, the course with
+the maximum total spatio-temporal separation is not
+a Euclidean straight line traversed with a constant
+velocity, as judged by a Newtonian clock. We treat
+the traditional potentials of the Newtonian forces in
+any field as first approximations to a set of g's, which
+satisfy the general equations of motion thus deduced.
+And we treat the result as the true law of the field.
+(27) Continuous manifolds of several dimensions,
+such as Nature has proved itself to be, can be of various
+intrinsically different kinds. As we might put it, they
+can be "plane-like," "sphere-like," "egg-like," and
+so on. Whatever intrinsic spatio-temporal structure
+Nature may have, there will be an infinite number of
+different possible frames to be found for placing and
+dating the events of Nature. Nevertheless, the intrinsic
+structure of Nature will impose certain conditions on
+all possible natural frames of reference. These re-

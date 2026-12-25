@@ -1,0 +1,41 @@
+I82
+SCIENTIFIC THOUGHT
+expresses a possible law of nature, consistent with the
+Physical Principle of Relativity and the kinematics of
+the Special Theory. If it does, we ought to find that
+the measured velocities Uz, etc., which the observers on
+Pz ascribe to the bodies under experiment, are inter-
+connected by the equation
+M„,vU,+m„=M„wWz+m„w„
+(5)
+By using the transformation equation for relative
+velocities, and doing a little tedious but quite straight-
+forward algebra, the reader will be able to see for him-
+self that this is so, on one condition. The condition is
+that the total mass of the system in the direction of
+motion is unaltered by the collision, ie., that
+Myu+myyu= Myw+myw•
+(6)
+On the traditional view this is of course a merely
+analytical proposition, since it is part of that view that
+the mass of each body is an absolute constant. On the
+present view of mass, it is an additional assumption.
+The law, obtained by combining (4) and (6) with the
+definitions embodied in (3), is then a permissible law
+of nature, whilst the traditional law embodied in (I) is
+not. The assumption (6) is, to a very high degree of
+approximation, equivalent to the assumption that the
+total kinetic energy of the system is unaltered by the
+collision. For
+M.
+I M.U,2
+Myu=N
+1_UP= Mo+
+very nearly.
+Whence (6) practically reduces to
+[M.U+"mai - }M,W, +"m20.
+(7)
+Thus the attempt to express the laws of Mechanics in
+a form which is consistent with the kinematics of the
+Special Theory of Relativity leads to a connexion
+between the three principles of the Conservation of

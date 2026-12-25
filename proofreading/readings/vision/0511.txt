@@ -1,0 +1,39 @@
+CONDITIONS AND STATUS OF SENSA 503
+follow that the same factor cannot be both independently
+and dependently necessary to produce a certain event.
+For the dependently necessary condition will precede
+that one of the independently necessary conditions
+which it produces. Consequently it could not itself be
+an independently necessary condition, if these have all
+to be simultaneous with each other.
+But I cannot accept the premise of this argument.
+(I) It does not seem to me to have the slightest trace
+of self-evidence. I think there is something to be said
+for the proposition that cause and effect must be
+continuous with each other in time, and that the
+complete cause must itself be a continuous process in
+time. This, however, is quite compatible with a and
+b being successive, and yet both of them being inde-
+pendently necessary conditions of x. Suppose that the
+end of b is simultaneous with the beginning of x, and
+that the end of a is separated by a lapse of time from the
+beginning of b. Then the principle of the temporal
+continuity of causation would only show that the com-
+plete cause of x consists, not merely of a and b, but also
+of some process which bridges the gap between the
+-wo. It has no tendency to show that b is the complete
+cause of x, and that a is only dependently necessary.
+(2) Apart from the lack of self-evidence in the
+principle that all the independently necessary conditions
+of an event must be simultaneous, there is a serious
+positive objection to it. We have seen that no two
+events are intrinsically simultaneous, unless they also
+have no spatial separation. Events which are separated
+in the timeless space of one permissible frame, and
+are simultaneous with respect to that frame, will be
+temporally separated with respect to any other frame
+which moves in the timeless space of the first. Thus
+the principle would presumably have to be stated in
+the much milder form that the independently necessary
+conditions of an event must not be intrinsically separated
+in time, ie., that there is at least one permissible frame

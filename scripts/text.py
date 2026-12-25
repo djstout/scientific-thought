@@ -191,7 +191,7 @@ def contents_line(t):
 def load():
     pages = {int(n): x for n, x in re.findall(r"<!-- Page (\d+) -->\n\n(.*?)\n\n---\n",
                                                RECONCILED.read_text(encoding="utf-8"), re.S)}
-    pages = {p: abbreviations(blanks(apostrophes(numbers(figures(x.translate(CYRILLIC)), p)))) for p, x in pages.items()}
+    pages = {p: abbreviations(blanks(apostrophes(numbers(x.translate(CYRILLIC), p)))) for p, x in pages.items()}   # no figures(): the book's 2l, dx2, r3 are mathematics
     for p, old, new in PROOFREADING + CORRECTIONS_1927:
         n = pages.get(p, "").count(old)
         if n != 1:

@@ -1,0 +1,39 @@
+CONDITIONS AND STATUS OF SENSA 50I
+It is clear from this that we use the word " necessary"
+in two different senses. In one of them, nothing can
+be necessary to produce an event unless it be contained
+in the smallest set of conditions which will jointly
+suffice to produce the event. In the other, many factors
+which are not contained in the smallest set of conditions
+which will jointly suffice to produce an event are yet
+said to be necessary for its production. We must, in
+fact,distinguish between independently and dependently
+necessary conditions. If a certain brain-event be really
+sufficient to produce the sensation of the sound of a
+certain bell, then the striking of the bell, the disturbance
+of the air, and so on, are only dependently necessary
+to the production of this sensation. That is, they are
+necessary to produce the sensation only in so far as
+they are necessary to produce the whole, or some part
+of, that brain-event which is sufficient to produce the
+sensation. We may say in general that a is a depend-
+ently necessary condition of the event x, if a be necessary
+to produce the whole, or some part of, the conditions
+which are independently necessary and jointly sufficient
+to produce x.
+Now a very important question at once arises.
+Can a certain event a be both dependently and independ-
+ently necessary to produce x? I think that this would
+commonly be denied; but we shall see in a moment
+that it can only be denied on the basis of certain
+assumptions about causation, which have very little
+plausibility when they are explicitly stated. What
+would it mean to say that a is both dependently and
+independently necessary to produce x? It would mean
+that a, b, and c (say) were all needed to produce x, and
+that they are all that is needed, but that a plays two
+parts. It produces b (say). And it co-operates with b and
+c to produce x. Supposing it to be possible that a should
+play both parts, and supposing it to be certain that a is
+dependently necessary, then it would always be impossible
+to know that a is not also independently necessary to

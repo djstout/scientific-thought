@@ -1,0 +1,40 @@
+0.2548 0.0612 0.6513 0.0857	TRADITIONAL KINETICS
+0.7855 0.0741 0.8313 0.0901	I57
+0.0645 0.0957 0.8319 0.1267	time-lapse between corresponding stages in it is always
+0.0645 0.1174 0.8319 0.1475	the same? If you determine this indirectly by mechanical
+0.0645 0.1387 0.8320 0.1692	arguments the first law of motion becomes a tautology,
+0.0620 0.1597 0.8295 0.1910	for you will first use arguments based on the law to
+0.0651 0.1830 0.8289 0.2064	prove that such and such a process is isochronous and
+0.0622 0.2031 0.8294 0.2327	will then use this process to give a meaning to the
+0.0624 0.2249 0.8293 0.2515	uniformity of motion, which the first law is about.
+0.0621 0.2461 0.8246 0.2759	This fallacy is not, of course, commonly committed in
+0.0596 0.2674 0.8270 0.2980	so glaring a form. But, in a rather subtler form, some-
+0.0573 0.2887 0.8245 0.3187	thing very like it is committed. Our common standard
+0.0572 0.3087 0.8272 0.3426	of isochrony is the successive swings of a pendulum.
+0.0573 0.3313 0.8246 0.3596	Suppose then we define uniform motion with respect
+0.0549 0.3521 0.8246 0.3815	to a certain set of axes, as motion that covers equal
+0.0549 0.3743 0.8222 0.4034	distances with respect to these axes during successive
+0.0549 0.3963 0.8198 0.4255	swings of a pendulum. So far no fallacy has been
+0.0526 0.4176 0.8245 0.4463	committed. But if we verify the first law experiment-
+0.0525 0.4387 0.8197 0.4685	ally on this definition of uniformity, and then later on
+0.0525 0.4554 0.8175 0.4897	use the first law as the basis of an argument to explain
+0.0503 0.4832 0.8196 0.5087	that the pendulum does not take quite equal times for
+0.0502 0.5032 0.8173 0.5319	successive swings, and to correct its errors, we do
+0.0503 0.5255 0.8196 0.5505	commit a fallacy. If uniformity of motion in the first
+0.0454 0.5458 0.8150 0.5746	law just means uniformity as compared with a pendulum,
+0.0458 0.5711 0.8145 0.5917	anyone who afterwards says that pendula do not move
+0.0455 0.5879 0.8171 0.6163	quite isochronously cannot continue to use "uniformity"
+0.0434 0.6105 0.8145 0.6323	in the original sense in which it was used in formulat-
+0.0428 0.6307 0.8125 0.6609	ing the first law. And then two difficulties will arise.
+0.0430 0.6540 0.8124 0.6801	(1) We must ask him what process he is now taking
+0.0431 0.6751 0.8147 0.7010	as his standard, since it is admitted that uniformity, if
+0.0406 0.6958 0.8100 0.7227	it is to be observable and measurable, must involve
+0.0407 0.7185 0.8100 0.7436	a comparison with some standard physical process.
+0.0383 0.7397 0.8075 0.7643	(2) We may remind him that, if the first law has been
+0.0406 0.7597 0.8076 0.7870	verified when uniformity is interpreted by reference to
+0.0383 0.7828 0.8075 0.8068	a pendulum, no argument resting on the law can fairly
+0.0386 0.8052 0.8072 0.8256	be used to prove that pendulums do not in that sense
+0.0360 0.8265 0.8074 0.8503	move isochronously. Whilst (3), if the law be not
+0.0359 0.8466 0.8027 0.8722	accurately true, when uniformity is defined in this way,
+0.0311 0.8677 0.8026 0.8927	it ought not to be used to prove anything until either
+0.0311 0.8906 0.8002 0.9145	(a) it has been modified so as to be accurately true on

@@ -1,0 +1,40 @@
+0.2748 0.0392 0.6955 0.0568	TRADITIONAL KINETICS
+0.8342 0.0436 0.8812 0.0596	175
+0.0792 0.0756 0.8837 0.0960	non-Newtonian clock, we could equally preserve the
+0.0766 0.0974 0.8862 0.1186	form of the first two laws by introducing suitable non-
+0.0792 0.1192 0.8812 0.1397	Newtonian forces. Suppose a particle were moving
+0.0765 0.1383 0.8839 0.1633	with a uniform rectilinear velocity with respect to a
+0.0792 0.1642 0.8812 0.1831	Newtonian frame. Suppose that we then substituted
+0.0767 0.1859 0.8837 0.2050	for a pendulum clock a water-tank with a hole in it as
+0.0767 0.2063 0.8812 0.2267	our time-measurer, and judged equal times as those in
+0.0743 0.2296 0.8837 0.2500	which equal masses of water flowed from the tank. Let
+0.0767 0.2515 0.8837 0.2718	us keep the Newtonian spatial axes this time. As the
+0.0743 0.2733 0.8837 0.2908	head of water in the tank decreases the water flows out
+0.0767 0.2950 0.8837 0.3154	more slowly, as judged by a Newtonian clock. It follows
+0.0743 0.3169 0.8837 0.3372	that, at the latter part of the experiment, the particle will
+0.0767 0.3386 0.8837 0.3591	move further while a pound of water flows out of the
+0.0743 0.3603 0.8861 0.3823	tank than it did at the beginning. Hence, with respect
+0.0743 0.3836 0.8837 0.4041	to our new non-Newtonian clock, the particle will be
+0.0743 0.4055 0.8886 0.4260	moving with an accelerated rectilinear motion. If we
+0.0743 0.4288 0.8837 0.4477	want to keep the form of the first two laws we shall
+0.0718 0.4506 0.8837 0.4710	therefore have to introduce a non-Newtonian force, acting
+0.0739 0.4690 0.6587 0.4920	in the direction of motion of the particle.
+0.1238 0.4942 0.8837 0.5147	It should now be evident that, so far as concerns the
+0.0743 0.5159 0.8861 0.5364	first two laws of motion, their form can be kept, irre-
+0.0743 0.5378 0.8837 0.5581	spective of the frame of reference chosen, provided we
+0.0743 0.5596 0.8837 0.5800	admitthe (at any rate partial) relativity of forces to
+0.0743 0.5828 0.8861 0.6004	frames of reference. It remains to consider more care-
+0.0743 0.6046 0.8837 0.6250	fully the nature of the non-Newtonian forces that would
+0.0767 0.6265 0.8886 0.6425	have to be introduced with non-Newtonian frames of
+0.0743 0.6483 0.8861 0.6672	reference. In particular we want to know whether the
+0.0743 0.6700 0.8837 0.6891	third law can be kept too when we give up the restriction
+0.0743 0.6919 0.8861 0.7122	to Newtonian frames. One thing we notice at once.
+0.0765 0.7107 0.8889 0.7341	That is that the non-Newtonian attractionsand repulsions,
+0.0767 0.7353 0.8837 0.7558	which were introduced by the adoption of non-Newtonian
+0.0743 0.7573 0.8861 0.7777	frames of reference, are all proportional to the inertial
+0.0767 0.7805 0.8837 0.8010	masses of the particles on which they act. Again, they
+0.0767 0.8023 0.8886 0.8227	act on every particle under consideration, regardless of
+0.0767 0.8240 0.8837 0.8445	its physical or chemical peculiarities, of the medium in
+0.0767 0.8459 0.8837 0.8664	which it may happen to be, and so on. Now this reminds
+0.0767 0.8677 0.8837 0.8881	us irresistibly of gravitational attractions; and suggests,
+0.0767 0.8881 0.8837 0.9114	as it did to Einstein, that the law of gravitation may

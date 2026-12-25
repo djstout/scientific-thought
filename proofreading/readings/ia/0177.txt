@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 169
+is the mass which is involved in the second law of
+motion. At present we shall deal with inertial mass,
+a factor which occurs equally in every kind of motion,
+whether produced by impact, gravitation, electric or
+magnetic attraction, or any other cause. We will start,
+as we did in treating force, with the crude data of
+sensation, and consider what feature it is in these which
+forms the basis of the scientific concept of inertial mass.
+If we take two bodies which are geometrically exactly
+alike, say a sphere of wood and an equal sphere of
+platinum, we may find that we have to exert ourselves
+to a markedly different extent to make them move with
+the same velocity relative to the same axes and the
+same time-measurer. We have already seen that, with
+a single body, e.g., the wooden sphere, we have to exert
+ourselves more the faster we wish to make it move. We
+see then that the effort that we feel ourselves exerting
+when we try to make a body move depends on two
+factors. One of these is the velocity which we give to
+the body. The other is a factor which apparently depends
+simply on the material of the body itself. It is the latter
+which gives us the primary meaning of inertial mass.
+As usual, the crude data of sense only allow of a very
+crude measure of magnitude. We therefore need some
+method of measuring mass which shall agree pro tanto in
+its results with the rough judgments based on our ex-
+periences of effort, but shall be capable of much greater
+accuracy.
+Experiments on the impact of bodies give us a means
+of accurately measuring inertial mass in favourable
+cases. When two bodies Bx and B2 hit each other, it
+is found that we can ascribe a numerical coefficient mvl
+to Bx and a coefficient m21 to B2, such that, if ux and u2
+be their respective velocities before and vA and v2 their
+respective velocities after the collision
+m12u1 + m21u2 = ?n12v1 + in2Xv2.
+What we have learnt at this stage is that (1) the two
+M

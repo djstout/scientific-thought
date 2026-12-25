@@ -1,0 +1,40 @@
+FIRST THEORY OF RELATIVITY
+149
+the following : The separation between Grantham and
+York is gross and unmistakable. But the separation
+in time between my mouthful and my neighbour's, as
+judged by clocks on the earth, is proportional to the
+ratio of the velocity of the train to the square of the
+velocity of light (see equations 8 and 9). Now the
+velocity of light is enormous as compared with that of
+the trains on even so efficient a railway as the Great
+Northern, and so the temporal separation is negligible
+and can only be detected indirectly through the negative
+results of such delicate experiments as the Michelson-
+Morley.
+We see then that, in the long run, the Theory of
+Relativity is more whole-heartedly relational than the
+traditional Relational Theory of Motion which we
+discussed in the last chapter. For, according to it,
+not only is the spatial separation of successive events
+relative to the system of co-ordinates chosen, but also
+the temporal separation of two events in different places
+is relative to the system of co-ordinates and the clocks
+associated with them.
+The Restricted Physical Principle of Relativity. I will
+end this chapter by trying to state this physical principle
+clearly, and then to explain it. It may be stated as
+follows: The laws of any physical phenomenon have
+the same mathematical form, whether they have been
+discovered and verified by observers who were at rest
+relatively to this phenomenon or by observers who
+were moving relatively to it with a uniform rectilinear
+velocity. Let us now tryto see exactlywhat this means.
+The law of any phenomenon, when expressed in
+mathematical form, is a differential equation connecting
+some measured quantity which is observed in a certain
+place at a certain time with some other measured
+quantity which is observed in some other (or it may be
+the same) place at some other (or it may be the same)
+time. The law will also involve the distance between
+the two places and the time-lapse between the two

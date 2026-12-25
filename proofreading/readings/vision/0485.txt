@@ -1,0 +1,36 @@
+SPACE-TIME
+477
+place in the timeless space of F2, unless they happen to
+be also contemporary in Fr The diagram below will
+show this.
+- l½
+F2
+.Ttz
+>t,
+The two events are on a certain line 4, parallel to t1,
+since they are in the same place in the timeless space
+of F. Since they are not to be contemporary in F,, they
+must be in different momentary spaces Sr and Sí of F,.
+The two events will be represented by the two points
+› and X', in which the line 4 cuts these two momentary
+spaces respectively. In F, the two events 1 and X' are
+necessarily on two different lines, l and lz, parallel to
+tz, the time-direction of F• They are therefore at
+different places in the timeless space of Fz• Moreover,
+their temporal separation is different in the two frames.
+In F, it is represented by the line 11', in F, by the shorter
+line between the two dotted normals to tz, which represent
+the momentary spaces of F2, in which the two events are
+respectively situated.
+(4) We have still to consider some implications of
+the fact that not all straight world-lines are permissible
+time-axes, but only those whose directions lie within a
+certain limited range in physical Space-Time. Take
+any straight world-line t, which is a permissible time-
+axis, and consider any other non-parallel straight world-
+line p. There will be one and only one plane in Space-
+Time which is parallel to t and contains p. In this
+plane take a line t', parallel to t. Then p and t will
+cut each other at an angle. This plane will be a straight
+line in the timeless space of the frame of which t is the
+time-axis. The line p will represent a particle moving

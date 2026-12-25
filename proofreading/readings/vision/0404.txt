@@ -1,0 +1,40 @@
+396
+SCIENTIFIC THOUGHT
+up the history of the persistent optical object; and (2)
+the series of successive sensa which together make up
+a single flash. It is obvious that an early sensum
+belonging to a later flash and a late sensum belonging
+to an earlier flash may be simultaneous with each other.
+The former will be optically present at the centre from
+a near place, and the latter will be optically present at
+the centre from a more remote place. Thus the centre
+is optically occupied by sensa from different distances at
+the same moment. Imagine for simplicity a visible
+object of very small spatial dimensions, which we can
+treat as a point. Suppose it lasted for a time T, and
+that a time thas now elapsed since it began to exist.
+Then the places from which sensa are
+present at this point at the moment tare
+all the points contained in the volume
+between a pair of spheres with the
+point as centre and ct and c (t+T) as
+radii. (Here c is the velocity of light.)
+The diagram will make this plain.
+At this moment sensa from the first flash in the
+history of the object will be present at P from places on
+the outer sphere, and sensa from the last flash in its
+history will be present at P from places on the inner
+sphere. Sensa of intermediate flashes will be present
+at P from places in the volume contained between the
+two spherical surfaces. Thus the thickness of this solid
+shell of places, from which sensa are contemporaneously
+present at P, is characteristic of the duration of the
+optical object. From places within the smaller sphere
+there are no longer any sensa present at P, and from
+places outside the larger sphere there are not yet any
+sensa present at P. The "shell" will continually
+spread out from the centre, but it will always remain of
+the same "thickness," and this thickness is character-
+istic of the duration of the optical object.
+So far, we have confined our attention to the places
+from which sensa are present at a given place at a given

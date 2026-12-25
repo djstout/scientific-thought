@@ -1,0 +1,38 @@
+GENERAL THEORY OF RELATIVITY 189
+frame and u2 with respect to the other, the spatio-
+temporal separation takes the form
+do* = {<*- u*)dt* = (c-2 - tt*)dt2\
+If what is travelling be light, or any other electro-
+magnetic disturbance, ?/x = u2 — c. Whence da* = o.
+That is, the spatio-temporal separation between two
+events which are the successive arrivals of a wave of
+light at two adjacent positions is o, although of course
+both the spatial and the temporal separations of the
+two events are finite. This explains why we took the
+expression with its sign reversed. We want the square
+of the separation to be always positive for the successive
+events that constitute any real motion. With the present
+choice of sign this will be so, unless the moving thing
+travels faster than light. With the other choice of
+sign the square of the separation would always be
+negative for anything that travelled more slowly than
+light. Now we know nothing that travels faster and
+innumerable things that travel more slowly than light.
+Hence our convention as to sign is justified.
+This concept of spatio-temporal separation is funda-
+mental to the General Theory of Relativity. We take
+it as a hypothesis that this separation is an intrinsic
+relation between a pair of events, which has nothing to
+do with frames of reference, though, of course, we shall
+always meet with it and measure it in terms of the
+particular frame that we happen to use in order to place
+and date the events of nature. If it be asked what
+ground there is for this hypothesis, I think we must
+begin by distinguishing between what suggests it and
+what justifies it. What suggests it is the in variance of
+this measured magnitude as between all Newtonian
+frames. But, if it is to be justified, this must be done
+in the usual way by working out the consequences of
+the hypothesis and seeing whether they accord with
+experimental facts.
+We have seen what form the spatio-temporal separa-

@@ -1,0 +1,40 @@
+326 SCIENTIFIC THOUGHT
+»
+triadic relation, this involves certain dyadic relations
+between them by pairs; but the assertion of the triadic
+relation is not analysable into the conjoint assertion of
+these dyadic relations. The latter are derived from the
+former, and the former is not built up out of the latter.
+Contrast the relation of " uncle " with that of " giving."
+Both involve three terms. For to say that x is uncle of
+.; means that x is brother of some third person j, who is
+a parent of s. This does not make the avuncular
+relation triadic ; for it is completely analysable into the
+conjoint assertion of these two dyadic relations, and
+they are not merely derived from it.
+Now we are very liable to ignore the fact that a
+relation is polyadic and to treat it as dyadic. This
+happens if two of the terms mainly interest us and the
+rest are uninteresting or generally constant. When
+this condition ceases to be fulfilled we are liable to find
+apparent contradictions, which can only be avoided by
+recognising the polyadicity of the relation. When we
+say that A is to the right of B, we often ignore the fact
+that we are really asserting a triadic relation between
+A, B, and our own hands. Eventually we meet some-
+one as sane as ourselves, who insists that A is to the
+left of B. This is a contradiction, until we take into
+account the neglected third term, which is different in
+the two cases, and see that both parties may be right
+when their full meanings are made explicit.
+If we accept the view that the relation of optical
+occupation between visual sensa and places in the move-
+ment-continuum is triadic, there is no difficulty in the
+fact that a place may be at once optically filled with
+sensa of a certain kind and optically occupied from
+many places with sensa of quite a different kind, which
+have no connexion with the physical filling of this place.
+P is optically filled with sensa of the kind k if there is a
+closed surface in the movement-continuum such that it
+contains P, and such that P is optically occupied by
+sensa of the kind k from all places between the outside

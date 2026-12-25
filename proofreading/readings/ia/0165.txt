@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 157
+time-lapse between corresponding stages in it is always
+the same ? If you determine this indirectly by mechanical
+arguments the first law of motion becomes a tautology,
+for you will first use arguments based on the law to
+prove that such and such a process is isochronous and
+will then use this process to give a meaning to the
+uniformity of motion, which the first law is about.
+This fallacy is not, of course, commonly committed in
+so glaring a form. But, in a rather subtler form, some-
+thing very like it is committed. Our common standard
+of isochrony is the successive swings of a pendulum.
+Suppose then we define uniform motion with respect
+to a certain set of axes, as motion that covers equal
+distances with respect to these axes during successive
+swings of a pendulum. So far no fallacy has been
+committed. But if we verify the first law experiment-
+ally on this definition of uniformity, and then later on
+use the first law as the basis of an argument to explain
+that the pendulum does not take quite equal times for
+successive swings, and to correct its errors, we do
+commit a fallacy. If uniformity of motion in the first
+law just means uniformity as compared with a pendulum,
+anyone who afterwards says that pendula do not move
+quite isochronously cannot continue to use "uniformity"
+in the original sense in which it was used in formulat-
+ing the first law. And then two difficulties will arise.
+(1) We must ask him what process he is now taking
+as his standard, since it is admitted that uniformity, if
+it is to be observable and measurable, must involve
+a comparison with some standard physical process.
+(2) We may remind him that, if the first law has been
+verified when uniformity is interpreted by reference to
+a pendulum, no argument resting on the law can fairly
+be used to prove that pendulums do not in that sense
+move isochronously. Whilst (3), if the law be not
+accurately true, when uniformity is defined in this way,
+it ought not to be used to prove anything until either
+(a) it has been modified so as to be accurately true on

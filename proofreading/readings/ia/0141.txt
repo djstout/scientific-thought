@@ -1,0 +1,34 @@
+FIRST THEORY OF RELATIVITY 133
+assuming- that the clocks have been set by light signals
+according to the conventions laid down on p. 129. We
+want one more equation before we can get any further.
+Suppose that when the standard clock on the platform
+marked O it was opposite to a point a in Absolute Space.
+When the clock B marks tB let that clock be opposite to
+a point (3 of Absolute Space. The co-ordinate of /3, in
+the direction of motion of the platform and relative to
+the platform, will of course simply be x„ the distance as
+measured along the platform in
+this direction from the standard a. — 5ji  ,s
+clock to the clock B. How | xB \
+will this be related to X/3, the !' " — 1 — * /i =
+physical distance in Absolute A  g— ^-* fB= fB
+Space between the point /Sand
+the point a, which the standard clock was opposite to
+at the beginning? The diagram above will illustrate
+the problem.
+We have two factors to consider. (1) Owing to the
+Lorentz-Fitzgerald Contraction the measured length xB
+only represents a physical length xB/k. (2) The plat-
+form has moved through the ether for the physical
+time-lapse that corresponds to the local time tB. If this
+lapse be / the platform has moved a physical distance vt.
+(VX \
+tR-\ — 2"BJ. Hence
+= k\XB\ ,2
+1 v\ \
+= k{xB + vtB). (2)
+This is the other fundamental equation of the subject,
+for it connects the physical distance of two points in
+Absolute Space with the measured magnitude of their
+co-ordinates relative to a moving platform. The k factor

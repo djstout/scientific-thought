@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 211
+Now the Modified Riemann-Christoffel Tensor is
+an expression involving second order differential co-
+efficients of the g's for a frame, with respect to the co-
+ordinates and dates of an event as referred to this frame.
+So far there is a formal analogy between it and the
+left-hand side of Laplace's Equation, if the g's be re-
+garded as analogous to Laplace's V. The right-hand
+side is o in both cases. Now Laplace's V is a potential,
+and we have already seen the close analogy between
+the g's of a frame and the potentials of the forces which
+act on particles when referred to that frame. The
+only question that remains then, is the following: Can
+we find a set of ten functions g^v of the Newtonian
+co-ordinates and clock-readings, which (a) when sub-
+stituted in the expression for the Modified Tensor
+make it equal to o, and {b) differ so little from the
+gravitational potentials of the ordinary Newtonian
+theory that the difference could only have been detected
+by very special methods, and when there was a very
+special reason for looking for it? If so, we may
+reasonably suppose that gravitation is an expression
+of the fact that Nature has a kind of intrinsic structure
+formally analogous to that of the sphere, and that
+the formula obtained by equating the Modified Tensor
+to o is the true form of the law of gravitation. The
+answer to this question is in the affirmative ; and so
+we may take it that the vanishing of the Modified
+Tensor is the true form of the law of gravitation for
+a region empty of matter.
+There is one point which must be mentioned here.
+We are accustomed to think of the traditional law of
+gravitation in the form that two particles attract each
+other with a force proportional to their masses and
+inversely proportional to the square of the distance
+between them. And we are wont to regard Laplace's
+differential equation as a rather recondite mathematical
+deduction from this. In the Relativity theory of gravi-
+tation   the order is reversed. The law obtained by

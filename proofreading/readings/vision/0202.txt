@@ -1,0 +1,38 @@
+I94
+SCIENTIFIC THOUGHT
+may be of two intrinsically different kinds, so nature,
+as a sum total of events, might theoretically be of one
+kind or another. It might have such an intrinsic
+structure that it was always possible to find a frame,
+viz., a Newtonian one, with respect to which the spatio-
+temporal separation of any pair of events takes the form
+čdt—dxz—djz—dz.
+On the other hand nature might, like the sphere
+in geometry, have such an intrinsic structure that no
+possible frame could be found with respect to which
+the spatio-temporal separation involved only constant co-
+efficients. Now the most general homogeneous quadratic
+expression for the spatio-temporal separation of a pair
+of adjacent events in terms of any frame is obviously of
+the form
++81nd0,dt+gzd0,d0z+gz,d0„dt+g3qd0„dt,
+(9)
+where 01, z, and Og are the spatial parameters, and t is
+the temporal parameter, which one of the events has in
+respect to the spatial axes and the clocks of this frame.
+Theg's are any functions whatever of these four
+variables. Now, if it is to be possible to find a frame
+with respect to which the spatio-temporal separation
+takes the Newtonian form, these g's cannot be just any
+functions. The reducibility to the Newtonian form
+imposes certain very general conditions on the g's.
+It can be shown that it is possible to find a frame,
+with respect to which the spatio-temporal separation
+assumes the form with constant coefficients, if and only
+if the g's are of such a kind that a certain very com-
+plicated function of them, called the Riemann-Christoffel
+Tensor, vanishes. To say that the Riemann-Christoffel
+Tensor vanishes would therefore be equivalent to saying
+that nature, as a system of interconnected events, has
+a certain kind of intrinsic structure, which is formally
+analogous to that of the plane in Euclidean space and

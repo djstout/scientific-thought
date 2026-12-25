@@ -1,0 +1,38 @@
+FIRST THEORY OF RELATIVITY 127
+beam of light from source to mirror and back again to
+2/
+2/
+source is , units of length. It is clear then that
+c2
+a clock at the source, which marked zero when the
+flash started ought to mark . .^-c seconds when the
+flash returns to the source, if it is set in such a way
+that it accurately measures seconds of physical time-
+lapse. Now the distance travelled by the light relatively
+to the platform is 2/ units of length. Therefore the
+measured velocity of the light relatively to the platform
+will be 2l^r ,= =* or ,  9 units of length per
+<? e*
+second, assuming that the clock at the source is going
+at such a rate that a second, as measured by it, really
+does represent a physical time-lapse of one second.
+The relative velocity of light would therefore vary with
+the velocity of the platform. But this is exactly what
+we do not find, although we might have expected to
+do so. We actually find that the measured velocity
+of the light does not depend on the velocity of the
+source, the observer, or his instruments. It is therefore
+evident that some further explanation beside the Lorentz-
+Fitzgerald Contraction is needed to account for the facts.
+It is evident that this further assumption must be con-
+cerned with our clocks, since we have already dealt with
+our measuring rods. Suppose that, when one second
+of physical time has elapsed, the clock at the source only
+indicates * \ — — seconds, i.e. that it is a little slow.
+cz
+2/
+Then when . seconds have really elapsed the
+2/
+clock at the source will only indicate . 2x /  j
+CsJ ^ V T _ V_J
+9 9

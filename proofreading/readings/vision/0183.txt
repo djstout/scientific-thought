@@ -1,0 +1,40 @@
+TRADITIONAL KINETICS
+175
+non-Newtonian clock, we could equally preserve the
+form of the first two laws by introducing suitable non-
+Newtonian forces. Suppose a particle were moving
+with a uniform rectilinear velocity with respect to a
+Newtonian frame. Suppose that we then substituted
+for a pendulum clock a water-tank with a hole in it as
+our time-measurer, and judged equal times as those in
+which equal masses of water flowed from the tank. Let
+us keep the Newtonian spatial axes this time. As the
+head of water in the tank decreases the water flows out
+more slowly, as judged by a Newtonian clock. It follows
+that, at the latter part of the experiment, the particle will
+move further while a pound of water flows out of the
+tank than it did at the beginning. Hence, with respect
+to our new non-Newtonian clock, the particle will be
+moving with an accelerated rectilinear motion. If we
+want to keep the form of the first two laws we shall
+therefore have to introduce a non-Newtonian force, acting
+in the direction of motion of the particle.
+It should now be evident that, so far as concerns the
+first two laws of motion, their form can be kept, irre-
+spective of the frame of reference chosen, provided we
+admitthe (at any rate partial) relativity of forces to
+frames of reference. It remains to consider more care-
+fully the nature of the non-Newtonian forces that would
+have to be introduced with non-Newtonian frames of
+reference. In particular we want to know whether the
+third law can be kept too when we give up the restriction
+to Newtonian frames. One thing we notice at once.
+That is that the non-Newtonian attractionsand repulsions,
+which were introduced by the adoption of non-Newtonian
+frames of reference, are all proportional to the inertial
+masses of the particles on which they act. Again, they
+act on every particle under consideration, regardless of
+its physical or chemical peculiarities, of the medium in
+which it may happen to be, and so on. Now this reminds
+us irresistibly of gravitational attractions; and suggests,
+as it did to Einstein, that the law of gravitation may

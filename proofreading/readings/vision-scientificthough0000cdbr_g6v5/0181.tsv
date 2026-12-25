@@ -1,0 +1,40 @@
+0.2689 0.0450 0.6748 0.0640	TRADITIONAL KINETICS
+0.8044 0.0538 0.8557 0.0698	173
+0.0733 0.0799 0.8557 0.1003	at rest on a plane with respect to a Newtonian frame
+0.0758 0.1003 0.8533 0.1223	of reference, ie., with respect to such axes and such a
+0.0730 0.1177 0.8563 0.1472	time-measurer as we have hitherto been assuming.
+0.0754 0.1414 0.8537 0.1699	Suppose that in this plane there lies a wheel, and that
+0.0732 0.1654 0.8534 0.1884	we take two mutually normal spokes of this wheel as
+0.0730 0.1837 0.8537 0.2114	our X and Y axes respectively. So long as the wheel
+0.0707 0.2074 0.8535 0.2316	is at rest, these two spokes and the line through the
+0.0732 0.2291 0.8511 0.2524	centre of the wheel perpendicular to the plane in which
+0.0709 0.2514 0.8533 0.2734	it lies, constitute a Newtonian set of axes; and the
+0.0733 0.2716 0.8533 0.2936	particle is at rest with respect to them. It is therefore
+0.0730 0.2901 0.8513 0.3177	under the action of no Newtonian forces. Now suppose
+0.0706 0.3140 0.8511 0.3388	that the wheel is spun with a uniform angular velocity
+0.0685 0.3358 0.8509 0.3561	w in its own plane. Let us continue to take the two
+0.0709 0.3589 0.8533 0.3779	spokes as our axes, and the old clock as our time-
+0.0709 0.3808 0.8509 0.4026	measurer. The resulting frame is, of course, non-
+0.0709 0.4011 0.8460 0.4215	Newtonian, for it is neither at rest nor in uniform
+0.0709 0.4230 0.8484 0.4433	rectilinear motion with respect to the fixed stars.
+0.0709 0.4447 0.8484 0.4651	Relatively to this new frame the particle describes a
+0.0682 0.4635 0.8487 0.4890	circle in the X-Y plane with uniform angular velocity w.
+0.0683 0.4864 0.8485 0.5060	It therefore has a relative acceleration of amount rw?
+0.0658 0.5073 0.8486 0.5308	towards the origin. But this can be made compatible
+0.0685 0.5305 0.8509 0.5481	with the first and second laws if we assume a force of
+0.0659 0.5502 0.8462 0.5737	this intensity per unit mass attracting the particle to
+0.0660 0.5727 0.8460 0.5931	the origin. The particle is acted on by no forces with
+0.0683 0.5929 0.8461 0.6163	respect to the Newtonian frame; it is acted upon by
+0.0660 0.6163 0.8435 0.6367	an attraction of amount mrw towards the origin with
+0.0685 0.6380 0.8460 0.6570	respect to the new non-Newtonian frame. Thus the
+0.0685 0.6583 0.8460 0.6803	first and second laws have been rendered independent
+0.0660 0.6802 0.8484 0.7006	of special reference to Newtonian frames by the assump-
+0.0660 0.7019 0.8435 0.7225	tion that force (like position, velocity, etc.) is relative
+0.0660 0.7238 0.8460 0.7428	to the spatio-temporal frame of reference which is
+0.0660 0.7455 0.8460 0.7645	used for placing and dating the phenomena under
+0.0634 0.7646 0.2598 0.7841	consideration.
+0.1076 0.7878 0.8435 0.8081	(2) Let us now take a slightly more complex case.
+0.0660 0.8096 0.8460 0.8300	Let us suppose that the particle in question is a friction-
+0.0636 0.8314 0.8435 0.8517	less ring which can slide along the particular spoke
+0.0660 0.8532 0.8435 0.8723	of the wheel that is chosen as the X-axis, and that the
+0.0636 0.8750 0.8411 0.8911	wheel rotates as before. Relative to Newtonian axes

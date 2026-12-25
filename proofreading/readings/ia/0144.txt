@@ -1,0 +1,34 @@
+136 SCIENTIFIC THOUGHT
+of the platform through the ether, which it is admitted
+we cannot detect. This occurs both explicitly, and also
+implicitly in the term /'. We want to get equations
+which will contain nothing but relative velocities,
+actual clock-readings, and measured distances. This
+is not difficult to do. First of all we must take
+two platforms, px and pv Let us still talk in terms
+of the Absolute Theory, and suppose that p1 has an
+absolute velocity vx and p., an absolute velocity v2 in the
+same direction. Let this common direction, as before,
+be taken as the ,i-axis. The first thing that we must find
+is the measured relative velocity z/a which the platform />2
+has with respect to observers on/j, who measure it with
+their own clocks and rods. Let a certain point on the
+platform p% be opposite to the standard clock of px when
+this reads O. Let the same point of p2 be opposite to B
+in px when the clock there reads tB. The velocity of p2
+relative to px as measured by the observers on px will
+then obviously be xB\tB. This is v,,x. Now from equations
+(i) and (2) we can easily derive the equations
+tr=k(t-vxXp/c2) (1)
+and x = k(Xp —vxt). (2)
+Xp-vJ
+Hence v9, =  ^
+21 f ^t
+1 c2
+Now — ' s = z/2, the absolute velocity of/2.
+.•., dividing through by i, we get
+21 !_?!&_. (3)
+This formula is both intrinsically interesting, and
+essential for the next stage of our work. Let us put
+h= , l 2 , h= /==, and K= /=^=2.
+c2 c2 c2

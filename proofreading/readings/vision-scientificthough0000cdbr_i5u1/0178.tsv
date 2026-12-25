@@ -1,0 +1,41 @@
+0.1490 0.0422 0.1971 0.0581	170
+0.3510 0.0349 0.7115 0.0539	SCIENTIFIC THOUGHT
+0.1488 0.0703 0.9161 0.0953	coefficients are independent of the velocities u, and
+0.1487 0.0911 0.9210 0.1180	Uz. And (2) that, for any pair of bodies, such a pair of
+0.1489 0.1146 0.9185 0.1386	coefficients can be found. But, suppose that we first
+0.1488 0.1349 0.9161 0.1615	try the experiments with a pair of bodies B, and B2,
+0.1488 0.1554 0.9162 0.1838	and then with B, and a third body Bg. It is ante-
+0.1488 0.1785 0.9161 0.2042	cedently possible that may, the coefficient which has
+0.1489 0.1997 0.9161 0.2257	to be ascribed to B, in its transactions with B,, might
+0.1490 0.2224 0.9159 0.2442	differ from mzz, the coefficient which has to be ascribed
+0.1489 0.2440 0.9160 0.2676	to B, in its transactions with Bg. Further experiments
+0.1490 0.2659 0.9159 0.2863	prove that this is not so, ie. that the coefficient of any
+0.1490 0.2863 0.9183 0.3081	given body is independent, not only of its velocity, but
+0.1489 0.3039 0.9161 0.3286	also of the other bodies with which it is interacting.
+0.1514 0.3299 0.9159 0.3503	We can thus in future drop doubly-suffixed coefficients,
+0.1489 0.3510 0.9160 0.3740	like m2, and write simply my, mz, etc. We find then
+0.1490 0.3735 0.9183 0.3940	that to any body there can be ascribed a certain co-
+0.1490 0.3953 0.3678 0.4157	efficient, which
+0.3630 0.3939 0.9159 0.4157	is independent of its velocity, and
+0.1490 0.4171 0.9183 0.4331	which it carries with it into all its mechanical trans-
+0.1490 0.4375 0.9159 0.4551	actions with other bodies. This coefficient is the
+0.1490 0.4593 0.9183 0.4782	scientific measure and meaning of inertial mass. It
+0.1511 0.4761 0.9210 0.5025	obviously accords in rough outline with the notion of
+0.1490 0.5028 0.9183 0.5233	mass which we get from our sensations of effort, but
+0.1490 0.5231 0.9183 0.5436	it is capable of accurate measurement. Having defined
+0.1514 0.5449 0.9183 0.5654	and measured the inertial mass of a body in this way,
+0.1514 0.5669 0.9183 0.5874	we find two further important facts about it by experi-
+0.1514 0.5872 0.9207 0.6091	ment. (I) It belongs to a body, not only in the case
+0.1514 0.6090 0.9207 0.6309	of motions caused by impact, but in all its motions
+0.1514 0.6323 0.9207 0.6512	however produced or modified. (2) Such coefficients
+0.1514 0.6526 0.9207 0.6730	are additive scalar magnitudes. If you do experiments
+0.1513 0.6737 0.9184 0.6963	with a compound body, made up of two smaller ones,
+0.1512 0.6951 0.9185 0.7199	to which you have already ascribed the masses m, and
+0.1538 0.7179 0.9183 0.7384	mz you will find that you have to ascribe to this
+0.1514 0.7398 0.6178 0.7617	compound body the mass m, + m2.
+0.2019 0.7600 0.9207 0.7821	We can now deal with gravitational mass. All
+0.1536 0.7815 0.9209 0.8056	bodies, no matter what their inertial mass may be,
+0.1514 0.8038 0.9207 0.8242	fall to the ground with the same acceleration in vacuo
+0.1490 0.8256 0.9255 0.8460	in the same region of the earth. Now the rate of
+0.1512 0.8466 0.9209 0.8715	change of momentum of a body of constant mass is
+0.1514 0.8691 0.9207 0.8910	equal to the product of its mass by its acceleration.

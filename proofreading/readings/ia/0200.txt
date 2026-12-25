@@ -1,0 +1,39 @@
+K)j SCIENTIFIC THOUGHT
+Now, just as the passage from Cartesian to Polar
+co-ordinates makes this difference in the expression for
+the distance between two points on the ordinary geo-
+metrical view, so we may expect that the passage from
+a Newtonian to a non-Newtonian frame of reference
+will make a similar difference to the expression for the
+spatio-temporal separation between two events. We
+may expect that the expression will still be homo-
+geneous and of the second degree in terms of the
+differentials of the non-Newtonian co-ordinates and
+dates, but that these differentials will no longer have
+constant coefficients.
+In order to make the next step, let us again revert
+to a simple example in ordinary geometry. Let us
+confine ourselves to points on a surface, and let us
+suppose, to begin with, that this surface is a sphere.
+We will suppose that persons confined to the surface
+of the sphere are trying to find an expression for the
+distance apart of two adjacent points, as measured on
+the surface of the sphere. This will of course be that
+part of the great circle passing through the two
+points, which is included between them. Now the
+surface of the sphere could be mapped out into a
+network of co-ordinates in innumerable different ways.
+We might fix the position of a point by parallels
+of latitude and meridians of longitude, as ordinary
+Atlases do. Or we might fix it by taking an origin
+on the equator and drawing a great circle from here to
+the point in question, and noticing the length of this
+arc and the angle that it makes with the equator.
+Again we might take the equator and some meridian
+of longitude as a pair of mutually normal axes and
+define the position of a point by the arcs of the two
+great circles which pass through it and are normal to
+the equator and the meridian respectively. The last-
+mentioned set of co-ordinates would be analogous to
+Cartesians in a plane, and the set mentioned before
+would be analogous to plane Polars. We should find

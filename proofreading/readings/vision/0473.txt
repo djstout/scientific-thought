@@ -1,0 +1,40 @@
+SPACE-TIME
+465
+follows that the assemblage of all these lines is the
+course traced by the moving object in the timeless space.
+Such an assemblage of parallel straight lines will form
+a surface in the sense-history, which will not in general
+be flat. But, if the moving object happens to describe
+a straight line in the timeless space of the history, this
+surface will flatten out into a plane parallel to the time-
+axis. The easiest way to see this is the following: It
+is admitted that the points of the timeless space of a
+sense-history are straight lines in the history, parallel to
+its time-axis. Now a straight line is uniquely determined
+by two of its points. Now the only figure in the sense-
+history, which is uniquely determined by two straight
+lines parallel to the time-axis, is the plane which contains
+them both, and is, of course, itself parallel to this axis.
+It is thus evident that a straight line in the timeless space
+of a sense-history is a plane in the sense-history, parallel
+to its time-axis.
+It remains to define the planes of a timeless space.
+A plane in the timeless space will be a figure uniquely
+determined by a straight line in that space, and a point
+which is in the space but not on the straight line. Now,
+we have already seen that a straight line in the timeless
+space is a plane in the history, parallel to its time-axis ;
+and that a point in the timeless space is a straight line
+in the history, parallel to its time-axis. The fact that
+the point is outside the line in the timeless space is
+identical with the fact that the corresponding line is
+outside the corresponding plane in the sense-history.
+It follows at once that a plane in the timeless space of a
+sense-history is a three-dimensional region in the history,
+uniquely determined by a plane, parallel to the time-
+axis, and a straight line, also parallel to the axis but
+not contained in this plane. This is an unlimited region,
+which plays a corresponding part in a four-dimensional
+manifold to a plane in an ordinary three-dimensional
+space.
+We have thus defined the points, straight lines and

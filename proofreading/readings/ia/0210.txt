@@ -1,0 +1,39 @@
+202 SCIENTIFIC THOUGHT
+velocity as judged by a Newtonian clock. If the region
+be such that the separation cannot, by any choice of
+frame, be reduced to this specially simple form, the
+stationary course will be some intrinsically different
+kind of curve traversed with a non-uniform velocity.
+It is assumed that the presence of Newtonian forces in
+a region of the history of Nature is a sign that the
+intrinsic structure of that region is such that no frame
+can be found, with respect to which the separation of
+two adjacent events takes the form with constant
+coefficients.
+How are we to verify or refute these assumptions?
+Obviously the only way is to see whether (a) they
+agree with known facts as well as the traditional
+theory, and (b) account for and predict facts which were
+not predicted or accounted for by the traditional theory.
+We have seen that, when the forces are purely non-
+Newtonian, the g's of any frame of reference appear
+to the observers who use that frame as the potentials
+of the non-Newtonian forces. Reversing this analogy,
+it is reasonable to suppose that the potentials of
+the Newtonian forces that are observed with respect
+to any frame will be the g's which characterise the
+spatio-temporal separation of two adjacent events in
+that part of the history of Nature in which these
+Newtonian forces act. In dealing with any particular
+field of Newtonian force we must therefore find a set
+of g1 s which (a) satisfy the general equations of motion,
+and {b) differ numerically from the potentials which
+the traditional theory would ascribe to this field by
+amounts which fall below the limits of experimental
+error in the experiments that have already been done
+with such fields. If this can be done, the resulting
+equations will have at least as good a claim to represent
+the facts of motion in this field as the traditional
+equations. And if, in addition, they enable us to
+predict small residual effects, which are not accountable
+for on the traditional theory but can be observed when

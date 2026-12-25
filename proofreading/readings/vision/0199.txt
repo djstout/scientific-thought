@@ -1,0 +1,38 @@
+GENERAL THEORY OF RELATIVITY I9I
+is an intrinsic relation between them, and is wholly
+independent of the system of co-ordinates to which we
+refer the points. Let us first suppose that they are
+referred to a set of rectangular Cartesian co-ordinates
+C. Let their x-co-ordinates in this system be x, and
+xy+dx, respectively, with similar expressions for their
+y- and z-co-ordinates. Then the expression for the
+square of their distance apart is
+dx3+dy,=+dz?.
+Now refer them to another set of rectangular Cartesians
+Cz. This might consist of the original ones twisted as
+a rigid body about their origin. The three edges of a
+biscuit box with one corner fixed would be an example.
+Let the co-ordinates of the points with respect to this
+system be xz and x2+dxz, etc., respectively. The ex-
+pression for the square of the distance apart of the two
+points in the new co-ordinates is
+dx=+dy2+dz?
+It is of the same form and the same magnitude as
+before. This is exactly analogous to the invariance of
+the expression for the spatio-temporal separation of two
+events with respect to two Newtonian frames.
+Suppose now that, instead of referring the two points
+to Cartesian co-ordinates, we were to refer them to polars.
+Call this system P3. Let the co-ordinates of the two
+points be respectively r, 03,$3 and r3 + dr,03+ d0g,Ф3 + dị3,
+in this system. The distance apart will now be ex-
+pressed by the formula
+dr°+v3ď0„?+r?sin?0„ďф„?.
+It will be noticed that this expression has one important
+analogy to, and one important difference from, the ex-
+pression in terms of Cartesians. It resembles the latter
+in that it is still a homogeneous function of the second
+degree in terms of the three differentials. It differs in
+that these differentials no longer all have constant co-
+efficients. Their coefficients now contain functions
+of the co-ordinates themselves.

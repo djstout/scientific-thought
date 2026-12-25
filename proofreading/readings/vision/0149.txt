@@ -1,0 +1,41 @@
+FIRST THEORY OF RELATIVITY
+I4I
+puzzling to the student of the subject. It is clear that,
+if the Contraction and the slowing of the clocks are
+still to be recognised, they must be reinterpreted, and
+this is what is actually intended but not always clearly
+brought out. Let us then reinterpret them in purely
+Relational terms.
+We have two platforms, Pı and P» of which the
+second moves in a straight line along the x-axis of the
+first with a uniform measured relative velocity of v21•
+A rod is lying on Pzalong the x-axis. The people on
+Pz measure it and find that their unit measure goes into
+it / times. What measure will the people on P, ascribe
+to this rod? They cannot, of course, measure it directly
+so long as it remains on Pz, so they will have to adopt the
+following expedient. Suppose that one end of the rod is
+opposite to a point B of P, when the clock there marks tiB.
+Suppose that the other end is opposite to a point C of Pr
+when the clock there marks tic. Let tiB=tc. Then the
+people on Pi will say that the distance BC on their plat-
+form, as measured by themselves, is the length of the
+rod which is fixed in Pr For it is the distance between
+the points in P, which were opposite the two ends of
+the rod at the same moment, as judged by the clocks
+on P• The length, as measured by them, will therefore
+be xic-Xiв. Now, by equation (5),
+x;c=kzı(Xzc+Vzıtzc)
+and
+X1B=K21(X2B+V21t2B)
+• X10-X1B=K21{(X20-X2B)+U21(120-t2B)}.
+By equation (4),
+t1B=k21
+t2B+
+V21X2B
+and t1c=k2ıl
+V21X20
+tzo+
+Now tun = t10, by hypothesis,
+•. t20-t2B = —
+V2 (X20-Х2g).

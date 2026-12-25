@@ -1,0 +1,39 @@
+170 SCIENTIFIC THOUGHT
+coefficients are independent of the velocities ux and
+u.y And (2) that, for any pair of bodies, such a pair of
+coefficients can be found. But, suppose that we first
+try the experiments with a pair of bodies Bj and B2,
+and then with B., and a third body B8. It is ante-
+cedently possible that mnt the coefficient which has
+to be ascribed to B.2 in its transactions with Bp might
+differ from ;;/.,3, the coefficient which has to be ascribed
+to B2 in its transactions with B.,. Further experiments
+prove that this is not so, i.e. that the coefficient of any
+given body is independent, not only of its velocity, but
+also of the other bodies with which it is interacting.
+We can thus in future drop doubly-suffixed coefficients,
+like w.(1, and write simply mlf mv etc. We find then
+that to any body there can be ascribed a certain co-
+efficient, which is independent of its velocity, and
+which it carries with it into all its mechanical trans-
+actions with other bodies. This coefficient is the
+scientific measure and meaning of inertial mass. It
+obviously accords in rough outline with the notion of
+mass which we get from our sensations of effort, but
+it is capable of accurate measurement. Having defined
+and measured the inertial mass of a body in this way,
+we find two further important facts about it by experi-
+ment. (1) It belongs to a body, not only in the case
+of motions caused by impact, but in all its motions
+however produced or modified. (2) Such coefficients
+are additive scalar magnitudes. If you do experiments
+with a compound body, made up of two smaller ones,
+to which you have already ascribed the masses mx and
+m2, you will find that you have to ascribe to this
+compound body the mass m1 + m.2.
+We can now deal with gravitational mass. All
+bodies, no matter what their inertial mass may be,
+fall to the ground with the same acceleration in vacuo
+in the same region of the earth. Now the rate of
+change of momentum of a body of constant mass is
+equal to the product of its mass by its acceleration.

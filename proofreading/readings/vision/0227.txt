@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 219
+the same pair of events will not be the same with
+respect to all frames of the set. They will depend on
+the measured distances of the events and on the relative
+velocities of the frames. And the measured distances
+will not be connected with the measured time-lapses
+in the simple way in which they are connected on
+the traditional theory. The differences between the
+traditional transformation equations and those of the
+Special Theory of Relativity are, however, so extremely
+small, when the relative velocities of the frames are
+small as compared with that of light, that it is not
+surprising that the defects of the traditional view should
+have remained unnoticed until recent years. (16) It
+follows that, although (as stated in (7)) the distinction
+between time and space will appear in every frame, time-
+separation and space-separation are not independent facts
+in Nature. Events that are separated in time but co-
+incident in space for one of these frames will always
+be separated in space for another of them. And events
+which are separated in space but coincident in time for
+one frame will be separated in time for another. But, if
+a pair of events be coincident both in time and in space
+for one frame, they willbe so for all.
+(17) Newton's laws of motion are in such a form that
+they are co-variant with respect tothis set of frames for
+the traditional transformation-equations, but are not
+co-variant for the transformations of the Special Theory
+of Relativity. On the other hand, Maxwell's equations
+for the electro-magnetic field are co-variant for the latter
+and not for the former. This means that Maxwell's
+equations are already in a form which remains un-
+changed with change of frame, so long as we confine
+ourselves to the particular group of frames at present
+under discussion and use the transformation equations
+which the facts about light have shown to be necessary.
+Since this is not true for Newton's laws, unless we use
+a set of transformation equations which the facts about
+light have proved to be slightly inaccurate (viz.,

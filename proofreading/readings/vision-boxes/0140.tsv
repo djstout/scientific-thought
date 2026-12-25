@@ -1,0 +1,44 @@
+0.1139 0.0494 0.1634 0.0640	I32
+0.3267 0.0450 0.7030 0.0625	SCIENTIFIC THOUGHT
+0.1139 0.0813 0.9158 0.1017	In general, if the clock at B marks tø and the measured
+0.1114 0.1017 0.9158 0.1193	distance of B from the source in the direction of motion
+0.1114 0.1234 0.9158 0.1454	of the platform be denoted by x, the physical time-lapse
+0.1114 0.1467 0.9158 0.1687	corresponding to the reading t„ is given by the equation
+0.4777 0.1759 0.4901 0.1860	I
+0.3713 0.1948 0.4109 0.2093	t=
+0.5347 0.1860 0.5965 0.2020	tB+-
+0.8441 0.1860 0.8886 0.2049	(1)
+0.4406 0.2093 0.4926 0.2195	I-
+0.1609 0.2398 0.9158 0.2602	We see then, that if clocks be dotted about a platform
+0.1114 0.2615 0.9183 0.2820	which is moving through the ether with uniform velocity
+0.1114 0.2834 0.9183 0.3039	in a straight line, and if these clocks be standardised by
+0.1139 0.3067 0.9183 0.3256	means of light signals, and we want to pass from the
+0.1139 0.3270 0.9183 0.3474	readings of any clock to the corresponding physical
+0.1112 0.3473 0.9185 0.3732	time-lapse, we must not merely divide the reading by
+0.2649 0.3836 0.9183 0.4041	Before doing this we must add to the reading
+0.1114 0.4244 0.2624 0.4448	a quantity
+0.2723 0.4186 0.3193 0.4331	VXB
+0.2797 0.4228 0.9158 0.4506	c, where *s is the measured distance from
+0.1139 0.4534 0.9233 0.4739	the standard clock to the given clock, in the direction of
+0.1139 0.4753 0.9183 0.4956	motion of the platform. Not only are all the clocks
+0.1139 0.4971 0.9208 0.5175	slow, in the sense that they all take more than an hour
+0.1139 0.5188 0.9233 0.5408	of physical time to make a complete rotation; in addi-
+0.1137 0.5384 0.9185 0.5615	tion to this the hands of the various clocks are pushed
+0.1139 0.5640 0.9208 0.5843	back from the very start by amounts which increase the
+0.1139 0.5858 0.9208 0.6062	further they are away from the standard clock in the
+0.1139 0.6090 0.9208 0.6279	direction of motion of the platform. Clock-readings,
+0.1139 0.6307 0.9183 0.6512	like tm are called Local Times, because they vary with
+0.1139 0.6511 0.9183 0.6744	the position of the clocks on the platform, even when
+0.1139 0.6728 0.5421 0.6904	the absolute time is the same.
+0.1631 0.6931 0.9185 0.7181	It is usual, for convenience, to denote the fraction
+0.1782 0.7166 0.1906 0.7282	I
+0.1510 0.7515 0.2030 0.7645	I-
+0.2005 0.7500 0.9233 0.7733	¿ by k. We can then say that the Lorentz-
+0.1188 0.7761 0.9208 0.7966	Fitzgerald Contraction means that a measured length
+0.1139 0.7978 0.9208 0.8183	x in the direction of motion of the platform represents a
+0.1163 0.8211 0.9233 0.8402	physical length of only x|k. And the equation just
+0.1163 0.8430 0.9183 0.8591	reached tells us that the absolute time is connected with
+0.1163 0.8648 0.9208 0.8837	the local time of a clock on a moving platform by the
+0.1162 0.8863 0.2303 0.9030	formula
+0.3984 0.8920 0.6190 0.9176	t=k(t„+ vx„|c2),
+0.8168 0.8939 0.8614 0.9128	(I)

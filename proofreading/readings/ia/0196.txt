@@ -1,0 +1,32 @@
+iSS SCIENTIFIC THOUGHT
+velocity v21. It follows immediately from the transfor-
+mation equations of Chapter IV that
+dx2 = kn(dx1 — v^dtj)
+a n d dtt = kAd^ — " dxx ) •
+Whence
+since kol--= —==. by definition.
+c2
+Now d^2 = d[y22 and dz* = ^2a, since there is no relative
+motion in these directions. Therefore finally,
+dx2 + dy2 + dz2 — c2dt2 = dx2 + dy2 + dz2 — c2dt2. (8)
+Here then we have a magnitude, connected with a
+pair of events, which has the same numerical measure
+with respect to all Newtonian frames. We will take
+this magnitude with its sign reversed, for reasons which
+will appear later. We will call it the square of the
+Spatio-Temporal Separation of the two events, and will
+denote it by dcr. The square of the spatial separation
+is, of course, dx^ + dy^ + dz^ in the one system and
+dx£-\-dy£-\-dz£ in the other. The temporal separation
+is dtx in one system and dt2 in the other. It is clear
+that the spatio-temporal separation has a claim to
+represent something intrinsic to the pair of events,
+and neutral as between different frames of reference,
+which claim cannot be made for either the spatial or
+the temporal separation. It is, at any rate, invariant
+and neutral as between all Newtonian frames, whilst
+the other two are not invariant or neutral, even with
+this restriction.
+It will be noticed that, if the two events be the
+successive occupations of two adjacent places by some-
+thing that travels with velocity ux with respect to one

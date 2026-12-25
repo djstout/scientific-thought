@@ -1,0 +1,38 @@
+FIRST THEORY OF RELATIVITY 125
+But the cumulative evidence for the wave theory and
+against the corpuscular theory is so strong that it
+seems idle to try to explain the negative result of the
+experiment by a hypothesis which is only plausible
+on the latter view.
+Interpretation of the Michelson-Morley Result in terms
+of the Absolute Theory. It is clear then that no ordinary
+modification in our physical assumptions will explain
+the negative result of the Michelson-Morley experiment
+without bringing us into still worse collision with well-
+established facts. We are therefore forced to consider
+the assumptions that were tacitly made in our measuring
+of distances and time-lapses. This brings us, as regards
+Space, to the Lorentz - Fitzgerald Contraction, and, as
+regards Time, to the notion of Local Time.
+I shall still confine myself in my exposition to the
+terminology of the Absolute Theory, and we shall
+now be seeing what assumptions as to our measure-
+ments of distance and time-lapse have to be made in
+order to square the results with that theory. It will
+be remembered that we measured off on our platform
+two lines at right angles to each other, each of which
+had the measured length /. This means that our
+measuring rod had to be laid down exactly / times
+(if it was of unit length) before we made our mark
+on each line. Now, on the assumption that identity
+of measure means identity of physical distance, we saw
+that the times taken by the two beams to get back
+to the source were tv for the one that travelled parallel
+to the direction of motion of the platform, and T2
+for the other. The physical distances travelled by
+the two, on the present assumption, will, of course,
+be ct., and cT.2 respectively. The first of these is
+and the second is
+c1 T ?
+Now actually the two get back at the same time
+instead of the two different times /., and T.,. It therefore

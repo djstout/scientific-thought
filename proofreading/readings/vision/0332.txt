@@ -1,0 +1,41 @@
+324
+SCIENTIFIC THOUGHT
+mental, we may be able to deal with the normal ones
+as specially simplified instances of a more general
+relation ; as, e.g., a circle may be regarded as a specially
+simplified case of an ellipse. But there is very little
+hope that, if we take the relations involved in the normal
+cases as fundamental, we shall be able to interpret the
+abnormal cases in terms of them. And, as Critical
+Philosophers, it is our business to try to deal with all
+the facts, and not to hush up the existence of abnormal
+sensa, as though they were the peccadillos of a Cabinet
+Minister.
+We can now say something about the logical
+characteristics of the relation of optical occupation. (I)
+It is a relation between a visual sensum on the one
+hand and a place in the movement-continuum on the
+other. (2) It is a many-one relation. This means that
+a given sensums can only occupy optically one place
+in the movement-continuum, but one place in the
+movement-continuum can be optically occupied at
+the same time by many sensa. (3) I think we must
+also hold that the relation of optical occupation is
+irreducibly triadic. This means that any complete
+statement, which asserts this relation to hold, involves
+three terms, viz., the sensum, the place that it optically
+occupies, and a third term. My reason for saying this
+is the following: The statement that the place p is
+optically occupied by the sensum s seems to be incom-
+plete; the full statement would seem to be that p is
+optically occupied by s from q, where q is the place in
+the movement-continuum occupied by the observer'
+body. We see this more clearly if we state exactly
+what we mean when we say that s optically occupies p.
+s will be a sensum which is sensibly present in a certain
+observer's visual field at the time.
+Thıs observer will,
+in fact, be in a certain place q. To define the direction
+of p, the place optically occupied by s, we have to
+suppose that the observer turns till he senses a visual
+field with a sensum s', similar to s, in its centre. The

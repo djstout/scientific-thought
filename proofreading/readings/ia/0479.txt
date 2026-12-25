@@ -1,0 +1,39 @@
+SPACE-TIME 471
+If any analogy at all can be drawn between a sense-
+history and the physical world, we must assume (1) that
+at least some particles are straight world-lines ; (2) that
+at least some of these straight world-lines are per-
+missible directions for time-axes for physical Space-
+Time ; and (3) that, by taking certain particles as having
+the characteristics (1) and (2), and by using suitable
+criteria of simultaneity, we can account for all the known
+general rules of spatio-temporal correlation among
+physical events. We will now see how far the analogy
+can be carried on this assumption.
+A straight world-line which is a permissible time-
+axis for physical Space-Time will be analogous to the
+time-direction of a sense-history. If the whole physical
+world is to be analogous to a single sense-history, every
+momentary physical event must have one and only one
+straight world-line passing through it, parallel to the
+given time-direction. The whole of such a bundle of
+parallel world-lines may be called a physical reference
+frame. From what has been said in the last section it
+is clear that every line of such a bundle is a point in the
+timeless space of the frame, and conversely. Each line
+of the bundle is, in fact, the history of a hypothetical
+particle, which rests at a certain place in the timeless
+space of the frame as the time of the frame flows on.
+The place of any momentary point-event in the timeless
+space of the frame will be the particular line of the
+bundle which passes through this point-event. The
+date of this event in the frame will be its particular
+position on this line.
+Particles which move uniformly in straight lines in
+the timeless space of this frame will be world-lines
+which (1) are straight, and (2) are contained in a certain
+plane parallel to the time-axis, but (3) are not themselves
+parallel to it. Particles which move non-uniformly but
+rectilinearly in the timeless space of the frame will be
+world-lines which (1) are not straight, but (2) are
+contained in some plane parallel to the time-axis. This

@@ -1,0 +1,42 @@
+I28
+SCIENTIFIC THOUGHT
+i.e. 2l|c seconds. The measured distance travelled by
+the light relatively to the platform is, as before, 2l.
+Thus the measured relative velocity of the light will
+now be c, and will thus be independent of the motion
+of the platform. This, as we saw, is the result which
+is actually found by experiment. We must therefore
+accept it as a fact that the clock at the source on the
+moving platform goes more slowly than it would do if
+the platform were at rest in the ratio of
+I -
+to I.
+This assumption is of course additional to the Lorentz-
+Fitzgerald Contraction, and makes no difference to it.
+But we are not yet out of our difficulties about the
+measurement of time. So far we have dealt only with
+the case of a single clock in a single place on the
+platform; for the light came back in the end to the
+place whence it started, and the time-lapse was measured
+wholly by the clock there.
+This of course does corre-
+spond to the way in which the velocity of light is
+measured in purely terrestrial experiments, such as
+that of Fizeau and Foucault. Still, it is clear that we
+often want to compare the time at which one event
+happens in one place with the time at which another
+event happens in some other place. In order to do
+this we must have some reason to believe that the clocks
+in the two places are, not merely going at the same
+rate, but also that they agree in their zeros. Now the
+mere fact that they agreed in these respects when they
+were together is no guarantee that they will continue
+to do so when one has been taken away to a distance.
+In the case of a pair of ordinary clocks, for instance,
+the shaking that one of them gets on its journey, the
+possibly different average temperature of the region to
+which it has been moved, the different gravitational
+attraction at different parts of the earth, and many other
+factors, combine to make it most unsafe to argue that,
+because the two agreed when they were together, they will
+continue to do so now that they have been separated.

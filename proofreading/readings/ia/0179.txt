@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 171
+Since bodies of different inertial mass all fall with the
+same acceleration, it follows from the second law that
+they must be acted on by unequal forces, and that
+these forces must be proportional to the inertial masses
+of the bodies. Again, if we do experiments with a
+delicate torsion balance, we find that the attraction of
+a body A on a body B is proportional to the inertial
+mass of A. Combining these two facts we see that
+the gravitational attraction between any two bodies is
+proportional to the product of their inertial masses.
+It is evident then that, even if we had never done
+experiments with moving bodies at all, but had con-
+fined ourselves to statical experiments with balances,
+torsion apparatus, etc., we should have come to ascribe
+certain coefficients to every body. We should also
+have found that these coefficients were independent of
+the velocity, chemical or physical state, etc., of the
+body to which they were ascribed, and were more-
+over independent of the other bodies with which it was
+interacting. And these coefficients would have been
+additive. They would, in fact, be proportional to the
+inertial masses ; and therefore, with a suitable choice
+of units, identical with the latter. Now, the coefficients
+required by the gravitational facts are what we mean
+by gravitational masses ; and, on the traditional theory,
+it is just a strange coincidence that the two masses of
+a body are proportional to each other. The theory of
+gravitation which is bound up with the General Theory
+of Relativity suggests a reason for this identity of
+inertial and gravitational mass.
+We must next consider the third law of motion,
+which says that action and reaction are equal and
+opposite. It involves no new concepts, but it makes
+a most important additional statement about force.
+It says, in fact, that the force on one particle is only
+one side of a transaction which, taken as a whole, is
+a stress between two particles. It is in virtue of this
+principle that we are able to deal with the motions

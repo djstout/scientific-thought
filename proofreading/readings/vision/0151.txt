@@ -1,0 +1,40 @@
+FIRST THEORY OF RELATIVITY
+143
+the same, kzr
+The contraction is thus no longer a
+physical change caused by absolute motion through the
+stagnant ether; it is simply a change in the measure
+of length of the same body, according as it is at rest
+relatively to the observers and can be measured directly,
+or is in uniform motion with respect to the observers
+and can only be measured indirectly. The measure-
+ments of the two sets of observers are perfectly con-
+cordant with each other, whenever the conditions under
+which they are made are precisely similar. And there
+is nothing particularly shocking in the fact that the
+measurements by two different sets of observers of the
+same body are not concordant when the conditions under
+whichtheymeasure it are not precisely similar. It is
+not even inconvenient, since the transformation equa-
+tions tell us how to pass from the one measure to the
+other.
+We can now deal with the interpretation of the
+facts about the clocks in terms of the Relational Theory.
+Let the clock at the point B on P2 first read t2 and
+later on let it read Ts. The time-lapse as measured
+by observers on Pa will, of course, be T2B-t2g- Let
+the clock which is opposite to B in Pr on the first
+occasion read tm and the clock which is opposite
+to B in Pr on the second occasion read T Then
+we have
+T1B=k21
+and
+t1B=k21
+Whence T1B-t1B=R21(T2B-t2B)=
+I
+I - V21
+Thus the time-lapse,as measured indirectly from Pr
+is greater than the time-lapse as measured directly on
+Pz.
+The people on P1, on communicating with those
+on Pa, will therefore say that the clocks on Pa are

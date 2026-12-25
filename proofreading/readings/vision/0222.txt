@@ -1,0 +1,40 @@
+2I4
+SCIENTIFIC THOUGHT
+is a necessary consequence of the General Theory of
+Relativity. We know that light would not travel
+uniformly or in a straight line with respect to non-
+Newtonian frames. The people, e.g., who used the
+spokes of the rotating wheel as their axes would not
+find that light travelled in a straight line with respect
+to their axes, or with a uniform velocity with respect
+to their clocks. And the actual course that a beam of
+light would follow in their system would be determined
+by the g's which characterise that system. Now it is a
+fundamental assumption of the General Theory that
+the analogy between the g's of a non-Newtonian frame
+and the potentials of the non-Newtonian forces which
+act on particles with respect to that frame is to be
+extended to the potentials of Newtonian forces.
+Suppose then that we have found the equations for
+the path of a beam of light with respect to any frame,
+in terms of the g's of that frame, on the assumption
+that it would move accurately in a straight line with a
+uniform velocity relative to a Newtonian frame in the
+absence of gravitation. To find its actual path with
+respect to a Newtonian frame in a gravitational field we
+must just substitute in these equations those values of
+the g's which (a) satisfy the condition that they make
+the Modified Riemann-Christoffel Tensor vanish, and
+(b) account for the observed strength and distribution
+of the field. These equations will not in general
+represent a motion with a uniform velocity in a
+straight line with respect to the axes defined by the
+fixed stars. The divergence, which is excessively small
+even in the intense gravitational field which surrounds
+a huge body like the sun, can be calculated and has
+been experimentally detected.
+I have now sketched to the best of my ability the
+gradual modifications which experimental facts and
+reflection upon them have forced upon physicists.
+There are two dangers to be avoided here by plain
+men. One is to think that the Theory of Relativity is

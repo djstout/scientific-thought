@@ -1,0 +1,35 @@
+FIRST THEORY OF RELATIVITY 131
+just seen that, with these conventions, if a flash leaves
+A when the clock there reads O, it will get to B when
+the clock there reads l\c. If there were nothing wrong
+with the clocks except the systematic slowness which
+we have already had to assume, this clock-reading would
+mean a physical time-lapse of amount -. Now
+actually the light which left A and went to B has
+I ~v%
+travelled (a) a distance /./ 1 — -^(allowing for the Lorentz-
+Fitzgerald Contraction of the platform and the rod with
+which it is measured), and (b) has had further to catch
+up B, which is itself travelling through the ether in the
+same direction with a velocity v. A very simple
+calculation of exactly the same kind as that given on
+p. 120 will show that the actual amount of time that has
+elapsed between leaving A and reaching B is '
+Now we have seen that, if we only allow for the
+systematic slowness of all the clocks on the moving
+platform, the physical time-lapse would be ,- —
+r J sj v*1 c
+l~~ 2
+cz
+These two quantities are not equal, and the one that we
+have just obtained by direct calculation is the right one.
+Hence the clock at B is not merely going somewhat too
+slowly, like the clock at A ; it is also not really in
+agreement with A as to its zero, i.e. identity of readings
+between the two clocks do not represent identity of
+physical dates. When the clock at B reads l\c the true
+physical time-lapse is  This equals
+c—v
+■I v_t
+1 — .2\ C — V /
+l~T*

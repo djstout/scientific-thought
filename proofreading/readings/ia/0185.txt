@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 177
+frames imply new forces, and provided that we are
+allowed to assume such concealed masses as we need.
+I will end this chapter by trying to make clear the
+difference between the laws of motion and the special
+laws of nature, such as those of electricity or magnetism
+or heat. We shall then see that, on the traditional
+view, the law of gravitation occupies a curious position,
+intermediate between the two sets of laws.
+The laws of motion do not profess to tell us in detail
+how motions are caused or modified. What they do is
+to tell us the general conditions which all motions, how-
+ever produced, must conform to. They take no account
+of the kind of matter which is moved, or of its physical
+or chemical state at the time ; the one property of
+matter, other than purely geometrical properties, which
+appears in the laws of motion is inertial mass. The
+special laws of nature, on the other hand, tell us about
+the various causes of motion. They have to take into
+account all sorts of properties of bodies beside their
+inertial masses. They have to consider whether they
+be electrically charged or not, whether they be hot
+or cold, magnetised or unmagnetised, and what sort
+of medium surrounds them. Now, the law of gravi-
+tation, on the traditional view, is in one way like a
+special law of nature, and, in another way, more like
+the general laws of motion. It professes to tell us one
+of the causes which start and modify motions. So far
+it resembles a special law of nature. But the only
+property of matter that it has to consider is common
+to all matter, viz. gravitational mass. And this proves
+to be identical with the one property which is considered
+in the laws of motion, viz. inertial mass. Thus there
+seems to be a very much closer connexion between the
+laws of motion and the law of gravitation than between
+any of the special laws of nature and the laws of motion.
+Again, if we are in earnest with the Relational Theory
+of Motion, we must suppose that all the motions with
+which Mechanics deals take place with respect to

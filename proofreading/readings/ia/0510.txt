@@ -1,0 +1,39 @@
+502 SCIENTIFIC THOUGHT
+produce x. For, if a be dependently necessary to
+produce x, there is some factor b in the necessary and
+sufficient conditions of x, which cannot occur unless a
+has preceded. Since b never does occur without a
+preceding, we cannot, possibly know whether /; does not
+need the co-operation of a in order to produce x, unless
+we have some positive reason for holding that a
+dependently necessary condition of an event cannot
+also be an independently necessary condition of it.
+Let us apply this abstract logical argument to the
+concrete case of the auditory sensation of the noise of a
+i^rD*1 bell. If the brain-event which produces this sensation
+fr'*^ could not occur unless the bell had rung a little earlier,
+*k we cannot be sure that the brain-event is by itself a
+sufficient condition of this sensation, unless we are sure
+that a dependently necessary condition cannot also be
+an independently necessary condition of the same event.
+If the brain-event never happens without the bell-event
+preceding, we cannot possibly know that the brain-
+event, without the co-operation of the bell-event, would
+suffice to produce the auditory sensation, unless we
+have some a priori ground for this belief. For the only
+conclusive empirical ground for such a belief would be
+to get the brain-event without the bell-event, and to
+find that the sensation still followed. But, ex hypothesis
+we cannot get just this kind of brain-event without a
+bell-event preceding, and therefore this empirical argu-
+ment cannot be used. Conversely, of course, we cannot
+be sure that the bell-event is independently as well
+as dependently necessary for the production of the
+sensation.
+Now, is there any a priori argument against the
+possibility of a certain condition a being at once
+dependently and independently necessary to produce a
+certain event x? I know of one and only one way in
+which such a possibility could be refuted. If it be held
+that all the independently necessary conditions of an
+event must be contemporary with each other, it will

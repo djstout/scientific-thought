@@ -1,0 +1,41 @@
+0.2079 0.0494 0.7772 0.0641	FIRST THEORY OF RELATIVITY
+0.8366 0.0523 0.8861 0.0683	I4I
+0.0842 0.0842 0.8886 0.1047	puzzling to the student of the subject. It is clear that,
+0.0817 0.1061 0.8886 0.1266	if the Contraction and the slowing of the clocks are
+0.0817 0.1279 0.8861 0.1483	still to be recognised, they must be reinterpreted, and
+0.0815 0.1480 0.8888 0.1721	this is what is actually intended but not always clearly
+0.0817 0.1715 0.8886 0.1920	brought out. Let us then reinterpret them in purely
+0.0842 0.1948 0.3342 0.2122	Relational terms.
+0.1337 0.2151 0.8886 0.2369	We have two platforms, Pı and P» of which the
+0.0817 0.2384 0.8886 0.2573	second moves in a straight line along the x-axis of the
+0.0817 0.2602 0.8886 0.2806	first with a uniform measured relative velocity of v21•
+0.0842 0.2819 0.8861 0.3039	A rod is lying on Pzalong the x-axis. The people on
+0.0767 0.3038 0.8886 0.3256	Pz measure it and find that their unit measure goes into
+0.0792 0.3256 0.8886 0.3474	it / times. What measure will the people on P, ascribe
+0.0792 0.3473 0.8886 0.3677	to this rod? They cannot, of course, measure it directly
+0.0817 0.3705 0.8886 0.3910	so long as it remains on Pz, so they will have to adopt the
+0.0792 0.3924 0.8886 0.4114	following expedient. Suppose that one end of the rod is
+0.0792 0.4142 0.8861 0.4346	opposite to a point B of P, when the clock there marks tiB.
+0.0817 0.4359 0.8886 0.4564	Suppose that the other end is opposite to a point C of Pr
+0.0817 0.4578 0.8886 0.4767	when the clock there marks tic. Let tiB=tc. Then the
+0.0817 0.4796 0.8886 0.5000	people on Pi will say that the distance BC on their plat-
+0.0792 0.5015 0.8886 0.5218	form, as measured by themselves, is the length of the
+0.0792 0.5233 0.8861 0.5437	rod which is fixed in Pr For it is the distance between
+0.0767 0.5465 0.8911 0.5670	the points in P, which were opposite the two ends of
+0.0767 0.5682 0.8861 0.5872	the rod at the same moment, as judged by the clocks
+0.0767 0.5886 0.8886 0.6105	on P• The length, as measured by them, will therefore
+0.0792 0.6119 0.5965 0.6323	be xic-Xiв. Now, by equation (5),
+0.3020 0.6439 0.5792 0.6628	x;c=kzı(Xzc+Vzıtzc)
+0.1658 0.6730 0.2203 0.6875	and
+0.3020 0.6730 0.5767 0.6919	X1B=K21(X2B+V21t2B)
+0.1658 0.7020 0.7624 0.7210	• X10-X1B=K21{(X20-X2B)+U21(120-t2B)}.
+0.0792 0.7311 0.3144 0.7500	By equation (4),
+0.3069 0.7631 0.4134 0.7805	t1B=k21
+0.4208 0.7631 0.4851 0.7805	t2B+
+0.4876 0.7558 0.5718 0.7703	V21X2B
+0.2252 0.8109 0.4233 0.8285	and t1c=k2ıl
+0.4875 0.8036 0.5694 0.8185	V21X20
+0.4208 0.8125 0.4851 0.8299	tzo+
+0.1262 0.8503 0.5297 0.8706	Now tun = t10, by hypothesis,
+0.1832 0.8895 0.4010 0.9056	•. t20-t2B = —
+0.4033 0.8818 0.5843 0.9074	V2 (X20-Х2g).

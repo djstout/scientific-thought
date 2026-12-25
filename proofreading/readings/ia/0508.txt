@@ -1,0 +1,39 @@
+500 SCIENTIFIC THOUGHT
+whenever they are not all present x does not happen.
+It is obviously much easier to be sure that a, b, and care
+severally necessary than that they are jointly sufficient
+to produce x. If we can omit in turn a, b, and c, and
+find that x does not happen, we can be sure that each of
+these conditions is necessary. But it is far from safe
+to assume that, because abc has always been followed
+in our experience by x, therefore these conditions are
+jointly sufficient to produce x. It is never really
+possible to get abc in complete isolation from the rest
+of the world, and there may have been some fourth
+factor d, which was, in fact, present in all the cases that
+fell under our notice and was necessary for the pro-
+duction of x. Statements that such and such conditions
+are jointly sufficient to produce a certain result should
+therefore always be viewed with suspicion.
+If abc be sufficient to produce x, it follows that no
+other factor (unless it be simply a constituent of one of
+the factors a, b, or c, or a combination of them, such as
+ab), can strictly be necessary to produce x. For to say
+that abc is sufficient to produce ,r, is to say that whenever
+abc happens x follows. Hence both abed and abed will
+be followed by x, whatever d may be.* And if x follows
+in the absence of d, as it does in the case abed, d cannot
+be necessary for the occurrence of x. If then a certain
+brain-event be really sufficient to produce a certain
+sensation (say that of the sound characteristic of a
+certain bell), the existence of the bell and the air, and
+the occurrence of a stroke on the bell, and so on, cannot
+be strictly necessary to produce this sensation. Yet we
+should commonly say that the striking of the bell, and
+the other conditions which we have enumerated, are
+necessary, if that particular noise is to be sensed at
+that particular time. Our ground for this statement is
+that we believe that no such sensation would have
+happened then, if no bell had existed, and if it had not
+been struck shortly before.
+* Here " d" simply stands for " the absence of d."

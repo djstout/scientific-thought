@@ -1,0 +1,41 @@
+DATE AND DURATION
+377
+(1) Fizeau's Experiment.—Light is sent through a hole,
+in front of which is a cogwheel. When one of the teeth
+of the wheel is in front of the gap, light cannot pass;
+otherwise it can. The light travels some considerable
+distance, and is then reflected back along its old course,
+and the image is viewed from behind the cogwheel. If
+the passage of the light between the source and the
+mirror and back again be instantaneous, the image will
+be visible, no matter how fast the cogwheel revolves ;
+for if no time has elapsed, the cogwheel cannot have
+moved any distance since the flash left it and before the
+light returned to it. The gap cannot, therefore, have
+become shut, in the meanwhile, by the rotation of the
+cogwheel. But if any finite time elapses between the
+departure and the return of the light, it must be possible
+to cause the original gap to be replaced by the next
+tooth by the time that the light returns, provided that
+the cogwheel has moved fast enough. In that case no
+image will be seen. If the speed of the wheel be now
+increased enough, the image ought again to be seen,
+since the wheel will have turned so far in the time taken
+by the passage of the light that the next gap will be in
+position to admit the reflected beam when it returns. It
+is found that the image can be made to disappear by
+rotating the wheel fast enough, that it can be made to
+reappear by rotating the wheel faster, and that the
+wheel needs to be rotated faster and faster the nearer
+the mirror is to the source, in order to make the image
+disappear. All these facts are what we should expect if
+the reflected sensum depends on the passage of some-
+thing with finite velocity from source to mirror, and from
+mirror to observer, and begins when this something
+reaches the observer's eye, and does not end till it ceases
+to reach his eye.
+It is clear that the result of the experiment does not
+bear directly on the question of the neutral temporal
+relations between two sensa of observers who see the
+same flash. For we are actually dealing with a single
+2 B

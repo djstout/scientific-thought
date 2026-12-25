@@ -1,0 +1,39 @@
+I90
+SCIENTIFIC THOUGHT
+tion takes when expressed in terms of Newtonian co-
+ordinates and clock-readings. It will be worth while,
+however, explicitly to mention the important character-
+istics of this expression before going further. (1) It
+is homogeneous and of the second degree in the four
+variables which it involves. (2) The coefficients of the
+variables are all constants. In fact, by a suitable choice
+of units, they could all be reduced to unity. When
+distance is measured in centimetres and time-lapse in
+seconds, light has the velocity c, and the time-factor
+has to be multiplied by this constant. But, if the unit
+of time were taken to be, not the second, but of a
+second, the velocity of light would be unity. We chose
+our units of space and our units of time quite inde-
+pendently, when it was not suspected that there was a
+fundamental connexion between these two factors in
+nature. It so happens that we have chosen a very
+large unit of time as compared with the unit of space ;
+and that is the only reason why the large constant c
+appears in the expression for the spatio-temporal separa-
+tion. (3) The last important point to notice in this
+connexion is that the coefficient of the time-variable is
+of opposite sign to that of the space-variables in the
+expression for the spatio-temporal separation. This
+betrays the fact that there is ultimately a radical dis-
+tinction between the space factor and the time factor
+in nature, in spite of their intimate interconnexion, and
+in spite of the fact that the two are, within certain limits,
+interchangeable.
+Now we can quite well understand that the expres-
+sion for the spatio-temporal separation, in terms of the
+co-ordinates and time - readings of a non-Newtonian
+frame, may be very different from the expression for the
+same fundamental fact in terms of a Newtonian frame.
+Let us first illustrate this by a very simple example
+from ordinary geometry. If we take the traditional
+view of Space and Time the distance between two points

@@ -1,0 +1,41 @@
+158
+SCIENTIFIC THOUGHT
+the old definition of uniformity, or (b) a new meaning
+of uniformity has been given in which it is accurately
+true in its original form.
+There are in fact only two alternatives open to us.
+Either the first law is simply a definition of uniformity,
+in which case it reduces to the statement that a uniform
+motion means one that takes place under the action of
+no forces. Or it is a substantial statement, in which
+case some standard process or set of processes must be
+judged immediately to be isochronous and used after-
+wards as the criterion of uniformity. I think it is quite
+certain that the first alternative is not the right one. It
+seems quite clear that the meaning of uniformity or of
+isochronism has nothing to do with the laws of motion.
+People judged certain processes, such as the swings
+of pendula, the burning of candles in the absence of
+draughts, the descent of sand in hour-glasses, etc., as
+isochronous long before they had thought of
+the
+question whether forces were present or absent.
+We must therefore take the second alternative. This
+implies that, under favourable circumstances, we can
+directly judge equality of time-lapses, just as we can
+judge equality of lengths. This seems to be true. It
+does not of course imply that such judgments are
+infallible. And the question arises: Can we ever con-
+sistently correct our standard process by means of laws
+which are in terms originally defined by it? I think
+that we can and do, and that the logic of such a pro-
+cedure is well worth considering.
+I take it that our immediate judgment that the time-
+lapses between successive swings of an ordinary
+pendulum are equal is very approximately true, if we
+be at rest with respect to it. Suppose we take this as
+our original standard of isochrony and define uniformity
+by means of it, and that we find that, with this defini-
+tion, the first law is verified over a wide range. This
+verification again will only be within the limits of
+experimental error. Now, suppose we apply the first

@@ -1,0 +1,40 @@
+200
+SCIENTIFIC THOUGHT
+ment which gives the maximum possible spatio-temporal
+separation for two remote events in the history of a
+moving particle will depend on the structure of that
+part of the history of Nature in which the events happen,
+and within which all courses from one to the other are
+to be confined. Given the structure of this part of the
+history of Nature, the course with the maximum possible
+total spatio-temporal separation is independent of all
+frames of reference which can be used for placing and
+dating events within this region. But the intrinsic
+structure of this part of the history of Nature will
+impose certain restrictions on the kind of frames that
+are possible for mapping it out.
+We can now deal with the case of a particle subject
+to Newtonian forces. We assume (a) that it is a general
+fact about all moving particles (and not merely about
+those which are under the action of non-Newtonian
+forces) that they move in such a way that the total
+spatio-temporal separation for two remote events in
+their history is greater than it would be for any other
+way of moving which the intrinsic structure of the
+part of the history of Nature in which the two events
+fall would allow. (b) That, in those parts of the history
+of Nature in which Newtonian forces show themselves,
+the intrinsic structure is not such that the expression
+for the spatio-temporal separation for two adjacent
+events can be reduced to the form with constant
+coefficients. This is equivalent to assuming that
+Newtonian frames are strictly applicable only to those
+parts of the history of Nature (if such there be) in which
+no Newtonian forces are acting.
+On these assumptions the general equations of
+motion, which have just been deduced for non-
+Newtonian forces, will hold for all forces. These
+four equations are simply the analytical conditions
+which must be fulfilled if the actual course of a particle
+is to be such that the total spatio-temporal separation
+between two remote events in its history shall be a

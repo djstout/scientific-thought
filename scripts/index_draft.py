@@ -22,7 +22,7 @@ INDEX_PAGES = sorted(reconcile.INDEX)
 
 def hocr_words(pdf):
     base = reconcile.volume(pdf)
-    page = reconcile.HOCR[base].read_text(encoding="utf-8").split('<div class="ocr_page"')[1:][reconcile.LEAF_OF[base][pdf - base]]
+    page = reconcile.HOCR[base].read_text(encoding="utf-8").split('<div class="ocr_page"')[1:][pdf - base]
     out = []
     for m in re.finditer(r'class="ocrx_word"[^>]*title="bbox (\d+) (\d+) (\d+) (\d+)[^"]*"[^>]*>([^<]*)<', page):
         w = html.unescape(m.group(5)).strip()

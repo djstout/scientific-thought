@@ -1,0 +1,40 @@
+TRADITIONAL KINETICS
+I65
+(to quote Mr Bradley) imagines that what we mean by
+temperature is the height of a column of mercury.
+- In any case, then, the second law is not a statement
+of what is meant by force. But it might still be merely
+a statement of how force is to be measured for scientific
+purposes.It will be so if the one and only way of
+measuring force is by measuring rate of change of
+momentum. If, however, there be any independent
+way of accurately determining the direction and magni-
+tude of a force, the second law will be neither a defini-
+tion of force nor a mere statement as to how it is to be
+scientifically measured. It will be a substantial state-
+ment about force. Now I think it is quite evident
+that, in favourable cases, we can measure force without
+reference to rate of change of momentum. Suppose a
+number of strings are attached to a body; that they
+then pass over pulleys; and have weights attached to
+them. Then the momentary directions of the strings
+give a clear and measurable meaning to the directions
+of the forces, and the weights give a clear measure of
+their magnitudes. And these magnitudes and direc-
+tions are: (1) in fair agreement with what our sensations
+of strain tell us in all cases where a comparison can
+be made; (2) are far more accurate and definite, and
+can be determined in cases where we cannot get sen-
+sations of strain; and (3) are quite independent of all
+reference to rate of change of momentum. The second
+law is, therefore, neither a definition nor a statement
+as to how force is to be measured; but is a substantial
+proposition, asserting a connexion between two inde-
+pendently measurable sets of facts in nature.v Of course,
+once this connexion between the magnitude and direc-
+tion of a force on the one hand and the rate of change of
+momentum of a body on the other has been established
+from a study of those favourable cases where force can
+be measured independently, we can use the law to
+measure indirectly the forces which are acting in un-
+favourable cases, where direct measurement is impossible.

@@ -1,0 +1,43 @@
+0.1948 0.0470 0.7281 0.0705	FIRST THEORY OF RELATIVITY
+0.7976 0.0596 0.8434 0.0741	133
+0.0743 0.0814 0.8439 0.1108	assuming that the clocks have been set by light signals
+0.0742 0.1035 0.8438 0.1313	according to the conventions laid down on p. 129. We
+0.0747 0.1277 0.8458 0.1512	want one more equation before we can get any further.
+0.0742 0.1451 0.8415 0.1747	Suppose that when the standard clock on the platform
+0.0743 0.1662 0.8440 0.1956	marked O it was opposite to a point a in Absolute Space.
+0.0765 0.1880 0.8415 0.2168	When the clock B marks t let that clock be opposite to
+0.0719 0.2095 0.8414 0.2374	a point ß of Absolute Space. The co-ordinate of B, in
+0.0741 0.2295 0.8416 0.2606	the direction of motion of the platform and relative to
+0.0718 0.2526 0.8415 0.2813	the platform, will of course simply be xm, the distance as
+0.0747 0.2761 0.4964 0.2951	measured along the platform in
+0.0744 0.2953 0.4967 0.3158	this direction from the standard
+0.0720 0.3156 0.4969 0.3388	clock to the clock B. How
+0.0723 0.3400 0.4964 0.3620	will this be related to Xp, the
+0.5229 0.3328 0.5590 0.3488	AL
+0.0747 0.3605 0.4964 0.3808	physical distance in Absolute
+0.6892 0.3619 0.7422 0.3765	. V
+0.7711 0.3633 0.8337 0.3837	*B= tB
+0.0747 0.3822 0.4964 0.4026	Space between the point ß and
+0.0721 0.4036 0.8412 0.4265	the point a, which the standard clock was opposite to
+0.0747 0.4258 0.8410 0.4462	at the beginning? The diagram above will illustrate
+0.0747 0.4477 0.2578 0.4651	the problem.
+0.1202 0.4640 0.8414 0.4909	We have two factors to consider. (I) Owing to the
+0.0747 0.4897 0.8410 0.5117	Lorentz-Fitzgerald Contraction the measured length xв
+0.0723 0.5116 0.8410 0.5320	only represents a physical length x|k. (2) The plat-
+0.0723 0.5333 0.8386 0.5539	form has moved through the ether for the physical
+0.0723 0.5538 0.8386 0.5742	time-lapse that corresponds to the local time tø. If this
+0.0699 0.5755 0.8410 0.5959	lapse be t the platform has moved a physical distance vt.
+0.0747 0.6032 0.4892 0.6308	But, by equation (I), t=k tr+
+0.5855 0.6090 0.6747 0.6235	Hence
+0.2978 0.6589 0.4493 0.6835	XB= vt+ k
+0.3398 0.6961 0.4675 0.7239	= Vk tø+
+0.4675 0.6962 0.5133 0.7108	UXB
+0.5253 0.7064 0.5494 0.7195	+
+0.5590 0.7137 0.5807 0.7282	k
+0.3309 0.7373 0.6208 0.7794	- k (*(s + 3) +va)
+0.3373 0.7805 0.5084 0.8023	=k(xB+ vtB).
+0.7373 0.7820 0.7807 0.8009	(2)
+0.0723 0.8125 0.8386 0.8314	This is the other fundamental equation of the subject,
+0.0723 0.8328 0.8361 0.8534	for it connects the physical distance of two points in
+0.0721 0.8531 0.8387 0.8772	Absolute Space with the measured magnitude of their
+0.0723 0.8764 0.8386 0.8968	co-ordinates relative to a moving platform. The k factor

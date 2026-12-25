@@ -1,0 +1,41 @@
+SCIENTIFIC THOUGHT
+322
+quality from all directions; it is not true, however, that
+it is occupied by such sensa from all places on any one
+of these directions. It is not so occupied from places
+that are outside the room. What we can say is that
+there is some finite distance r, such that the place in
+question is optically occupied by such sensa from all
+places within a sphere of radius r drawn with this place
+as centre. The figure below illustrates this restriction.
+The dotted parts of the lines are
+the positions from which Pis not
+-* optically occupied by sensa of the
+sort with which it is optically filled.
+т.
+(ii) In the case of seeing a
+mirror-image there is a certain
+place behind the mirror which (a) is occupied by
+similar visual sensa from many, but not from all,
+directions which converge on the point. (b) It is only
+occupied by visual sensa of this kind from certain places
+on any one of these directions, and no series of such
+places extends up to the place where the image is said
+to be. On the contrary, these series always end abruptly
+at a finite distance from the place. (c) The place of the
+mirror-image may, though it need not, be also a place
+of complete optical compresence from all directions.
+But, if so, thesensa with which it is optically filled
+will be quite unlike those which optically occupyit
+from places on the reflecting side of the mirror. In
+the figure below, M is a mirror, N an opaque obstacle,
+and I the place of a mirror-image. The full thick part
+of a line represents the places on it from which I is
+optically occupied by the sensa which constitute the
+mirror-image. The full thin part represents the places
+from which it is optically occupied by sensa of the sort
+with which it is optically filled. The dotted parts
+represent places from which it is occupied by neither
+kind of sensa.
+(iii) Lastly, with distorted mirrors or other kinds of
+more heterogeneous media, any observer may find that

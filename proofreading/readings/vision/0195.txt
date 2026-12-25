@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 187
+In any case youwill get very complicated equations
+in terms of the co-ordinates which you assign to the
+three corners of the triangle. And these equations
+will be very different according to the system of co-
+ordinates that you have chosen for reference. Yet they
+all express the same simple fact, which is intrinsic to
+the triangle as such, and quite independent of any set
+of co-ordinates.
+Now, on the traditional view, the distance between
+two events and the time-lapse between them are two
+distinct facts. It is true that, on the traditional view,
+the measured distances between non-contemporary events
+will be different for observers who are in uniform recti-
+linear motion with respect to each other. But it is
+supposed that their dates will be the same for all
+Newtonian frames, and that it will be independent of
+the distance between the events. Now, the Special
+Theory shows that this is not true even when we
+confine ourselves to Newtonian frames. We saw that
+observers on platforms which are in relative recti-
+linear uniform motion will not ascribe the same time-
+lapse to the same pair of events; and that, if these
+events be separated in space, the amount of time-lapse
+ascribed to them by observers who move relatively
+to them will depend on their distance apart. Thus,
+measured distance between events and measured time-
+lapse between events are mixed up with each other,
+and are partly dependent on the frame of reference,
+even when we confine ourselves to Newtonian frames.
+Is there anything connected with spatial and temporal
+separation which has the same measure for all Newtonian
+frames? There is, as can easily be seen. Suppose that
+two adjacent events have respectively the co-ordinates
+and dates x1, yı, 31, ty, andx,+ dxy, 1ı + dyı, z1+ dzy, and
+t1+ dt, with respect to the Newtonian frame Pi. Let
+them have the corresponding letters, with 2 suffixed
+instead ofi, with respect to the framePz, which moves
+relatively to Pı in the x-direction with the uniform

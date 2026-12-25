@@ -1,0 +1,39 @@
+i66 SCIENTIFIC THOUGHT
+If I want to find the pull on a string which is whirling
+a weight, my best plan now is to find the angular
+velocity of the weight and its mass; to determine from
+these data its rate of change of momentum ; and to
+equate the magnitude of the pull to this. But I now
+use this method, not because I mean rate of change
+of momentum by " force" ; nor because this is the only
+possible way of measuring force accurately ; but because,
+in the past and in more favourable cases, I have been
+able to measure force independently, and have found it
+to be proportional to rate of change of momentum.
+So far then we have not seen anything in favour of
+the " descriptive " theory of force. Yet I believe that an
+important truth underlies it, and that it has been obscured
+by carelessness of statement. The typical descriptionist
+generally combines the two views that force just means
+rate of change of momentum and that force is not
+ultimately a very important conception in Mechanics.
+He often gives the former as a reason for the latter
+proposition. We have seen that the former is false.
+And in any case it is inconsistent to combine it with
+the latter. For, if force just means rate of change of
+momentum, and if force be unimportant in Mechanics,
+it follows inevitably that rate of change of momentum
+is unimportant in Mechanics. And no one in his senses
+would maintain this proposition. I believe the truth to
+be that force is not ultimately a very important concep-
+tion in Mechanics ; although this is not implied by the
+view that force means rate of change of momentum,
+and although that view about the meaning of force is
+mistaken.
+I will now try to explain why I hold this. To know
+what forces are acting on a body you need to know
+what other bodies, near and far, are made of, what
+physical and chemical states they are in, and so on.
+For instance, when magnetic forces are under discussion,
+it is vital to know whether the moving body and those
+in its neighbourhood are made of iron or of wood, and

@@ -1,0 +1,42 @@
+0.1565 0.0361 0.6867 0.0580	THE TRADITIONAL KINEMATICS
+0.7981 0.0392 0.8337 0.0596	89
+0.0687 0.0725 0.8315 0.0961	We say that the Battle of Hastings precedes the Battle
+0.0665 0.0944 0.8314 0.1178	of Waterloo by a certain amount, viz., 749 years. The
+0.0661 0.1117 0.8318 0.1413	two battles are events in the world's history, and the
+0.0689 0.1381 0.8290 0.1599	Absolutist and the Relationist agree that a certain
+0.0641 0.1612 0.8337 0.1832	temporal relation subsists between them, and that it
+0.0663 0.1799 0.8316 0.2027	has a certain measure in terms of the usual units. The
+0.0665 0.2035 0.8337 0.2238	whole question between them as to Time is the follow-
+0.0639 0.2252 0.8316 0.2486	ing: Is this relation simple, direct, and unanalysable,
+0.0663 0.2459 0.8316 0.2694	connecting the two events in question and nothing else,
+0.0665 0.2689 0.8314 0.2892	or is it a complex compounded out of other relations
+0.0665 0.2906 0.8314 0.3081	which involve other terms in addition to the two events?
+0.0665 0.3125 0.8314 0.3343	The former alternative is taken by the Relationist, the
+0.0641 0.3343 0.8314 0.3532	latter by the Absolutist. On the former view there is
+0.0665 0.3559 0.3919 0.3766	not something called
+0.3895 0.3559 0.8290 0.3735	Time which could exist even
+0.0641 0.3779 0.8314 0.3969	though there had been no events; Time just consists
+0.0665 0.3997 0.8314 0.4201	of the relations of before and after among events. These
+0.0641 0.4215 0.8314 0.4406	relations have various magnitudes which can be measured
+0.0665 0.4433 0.8314 0.4637	by comparison with the temporal relation between some
+0.0641 0.4650 0.8314 0.4855	standard pair of events, such as the successive occupa-
+0.0641 0.4853 0.8314 0.5073	tions of the same position on a dial by the hands of a
+0.0641 0.5087 0.4466 0.5276	suitably standardised clock.
+0.1116 0.5304 0.8290 0.5509	The Absolutist, on the other hand, holds that the
+0.0639 0.5488 0.8292 0.5731	temporal relations between events are not direct and
+0.0665 0.5741 0.8337 0.5945	unanalysable; they are really compounded out of
+0.0641 0.5944 0.8266 0.6148	relations of two wholly different kinds. On this view
+0.0618 0.6163 0.8337 0.6367	there is something called Time which is composed of
+0.0616 0.6370 0.8291 0.6610	simple entities called moments; and it is only moments
+0.0614 0.6568 0.8269 0.6838	which can strictly be said to be before or after each
+0.0611 0.6808 0.3260 0.7036	other. There is
+0.3207 0.6817 0.8266 0.7021	further a certain peculiar relation
+0.0641 0.7035 0.8290 0.7238	between events and moments which is denoted by the
+0.0618 0.7266 0.8290 0.7472	word at. At is a many-one relation, i.e. many different
+0.0618 0.7485 0.8266 0.7675	events can be at the same moment but no momentary
+0.0618 0.7703 0.8290 0.7878	event can be at more than one moment. The Absolutist
+0.0592 0.7896 0.8268 0.8143	analyses the statement that the Battle of Hastings
+0.0615 0.8119 0.8291 0.8358	precedes the Battle of Waterloo by 749 years into
+0.0614 0.8306 0.8294 0.8594	the three following propositions: (1) The Battle of
+0.0641 0.8559 0.8266 0.8794	Hastings happened at a certain moment t1. (2) The
+0.0641 0.8765 0.8290 0.8997	Battle of Waterloo happened at a certain moment tz

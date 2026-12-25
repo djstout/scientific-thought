@@ -1,0 +1,29 @@
+FIRST THEORY OF RELATIVITY 137
+We have t = kx{tx + *f) = k% (t% + V-f)
+and x = k1(xl + v1t1) = k2(x2 + v2t2),
+where xx and tx are the measured co-ordinate and the
+clock-reading on px which correspond to physical
+distance x and absolute time-lapse t respectively,
+whilst x2 and t2 are the measured co-ordinate and clock-
+reading that correspond on p2 to the same physical
+quantities. From these equations we can at once
+show that
+fj — ^i^2\ I
+VlV3\ ( t > + *2V2-Vl
+= ^2(i-^2)(^^2) by (3).
+i — -V2) ; whence
+'1 = ^2 + ^)' (4)
+In the same way we can prove that
+x\ = ^21(^2 + vziQ' (5)
+These equations are absolutely symmetrical as between
+tx and t2, xl and x2. For it follows from them that
+t -k (t -v*&\
+and x2 = k2l {xx — v2lt^) .
+But k2X = k12 and v2l = — v12, whence
+'2 = M/i + ^) (41)
+and x2 = k12(x\ + v^tj (51)
+which are of precisely the same form as (4) and (5)
+respectively.
+We have thus eliminated almost the last trace of
+anything " absolute " and unobservable. Our equations
+K

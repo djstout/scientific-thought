@@ -1,0 +1,40 @@
+GENERAL THEORY OF RELATIVITY 185
+line. Owing to the universality of gravitation the
+second criterion cannot literally be applied. We shall
+also see, later on, that the same reason renders the
+first criterion not strictly true of any natural frame.
+Thus a Newtonian frame is an ideal limit rather than
+an actual fact. Still, the frame in which the fixed stars
+formthe axes and a properly constructed and regulated
+clock forms the time-measurer is very nearly Newtonian
+for all experiments that we can do. The transformation
+equations of the Special Theory enable us to pass from
+the place and date of any event in any one such frame
+to its place and date in any other such frame. But
+they tell us nothing about its place or date in any
+frame which is not Newtonian; and no frame is
+Newtonian unless its axes either rest or move with
+a uniform rectilinear velocity, as judged by a New-
+tonian clock, relatively to Newtonian axes. Again, the
+RestrictedPhysical Principle of Relativity only says
+that observers on different Newtonian frames will all
+find laws of identical form for the same natural
+phenomena. It does not assert that an observer on
+a non-Newtonian frame will find no difference in the
+form of the laws which interconnect the magnitudes
+that he measures, when watching a certain natural
+phenomenon.
+The question is whether, and to what extent, this
+restriction to a certain set of frames of reference can
+be removed. It is easy to state in general terms the
+kind of problem with which we are faced. On the
+one hand, we can get at the laws of nature only by
+measuring various observable magnitudes and finding
+out the functional correlations that hold between them.
+And we can do this only by referring all events
+in nature to a spatio-temporal frame of reference of
+some kind, in which each event has a certain place
+and date. Innumerable different frames of reference
+could be taken for dating and placing the events of
+nature. On the other hand, presumably there are laws
+N

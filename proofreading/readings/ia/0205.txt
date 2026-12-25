@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 197
+be of this type, the four differential equations which
+express the fact that the total spatio-temporal separation
+for the actual course of the particle is to be stationary
+will be the laws of motion. For they will sum up the
+relations between the motion of any particle with respect
+to any frame and the observable forces which people
+who use that frame find to be acting on the particle.
+To observers on a Newtonian frame it will appear that
+the other observers are using very foolish axes and
+very wild clocks {e.g., a rotating wheel and a water-
+tank). For the Newtonian observers then, theg's will not
+seem to have anything to do with forces, but only to
+characterise the particular kind of axes and clocks which
+the other observers are using. But, for the observers
+who use the frame characterised by the gs, these g's
+will appear as the potentials of forces which are functions
+of position and time with respect to their frame. (I
+say as potentials of forces, and not as forces, because the
+g's do not appear as such in the equations of motion,
+but appear in the form of first-order differential co-
+efficients with respect to the co-ordinates and dates
+which events have in the frame.) The four differential
+equations of motion, thus deduced for any frame what-
+ever, degenerate, in the special case of a Newtonian
+frame, to the three ordinary equations which express
+the fact that the acceleration of the particle vanishes
+in three mutually rectangular directions, and to the
+platitude 0 = 0.
+I will illustrate the connexion between the g's and
+the potentials of the non-Newtonian forces which are
+introduced along with a non-Newtonian frame, by
+working out a little further a simple example which
+was used in the last chapter. It will be remembered
+that we there took a particle at rest on a plane in a
+Newtonian frame and referred it to a non-Newtonian
+frame, consisting of the same clock as before for the
+time-measurer and two mutually rectangular spokes
+of a rotating wheel, that lay in this plane, as the spatial

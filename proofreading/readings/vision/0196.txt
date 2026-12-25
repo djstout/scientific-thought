@@ -1,0 +1,43 @@
+I88
+SCIENTIFIC THOUGHT
+velocity "zy. It follows immediately from the transfor-
+mation equations of Chapter IV that
+dx_=kąı(dx,-v„dt,)
+and
+đt, - ka(đt, - " x.).
+Whence
+dx=-cdt== kzi
+idx1-
+-ơdt(1-
+= dx,2-cdt,?,
+I
+since
+k
+by definition.
+V21
+I-
+Now dy,'= dy? and dz*= dzż, since there is no relative
+motion in these directions. Therefore finally,
+dx? +dy,? +dz?-cdt? = dx.? + dy= + dz*-cdt}. (8)
+Here then we have a magnitude, connected with a
+pair of events, which has the same numerical measure
+with respect to all Newtonian frames. We will take
+this magnitude with its sign reversed, for reasons which
+will appear later. We will call it the square of the
+Spatio-Temporal Separation of the two events, and will
+denote it by do. The square of the spatial separation
+is, of course, dx?+dy?+dz? in the one system and
+dx?+dy?+dz? in the other.
+The temporal separation
+is dt, in one system and dt_ in the other. It is clear
+that the spatio-temporal separation has a claim to
+represent something intrinsic to the pair of events,
+and neutral as between different frames of reference,
+which claim cannot be made for either the spatial or
+the temporal separation. It is, at any rate, invariant
+and neutral as between all Newtonian frames, whilst
+the other two are not invariant or neutral, even with
+this restriction.
+It will be noticed that, if the two events be the
+successive occupations of two adjacent places by some-
+thing that travels with velocity u, with respect to one

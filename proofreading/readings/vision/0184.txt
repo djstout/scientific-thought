@@ -1,0 +1,40 @@
+176
+SCIENTIFIC THOUGHT
+have some connexion with these non-Newtonian forces
+which are bound up with non-Newtonian frames of
+reference. Compare e.g., the two cases of a heavy body
+resting on a weighing machine, and the ring in the
+second example. The heavy body rests in a Newtonian
+frame, and yet the spring of the machine is compressed,
+thus indicating that an upward thrust is being exerted
+by the spring on the heavy body. We say that this
+thrust must be balanced by a pull downwards on the
+body, and we ascribe this pull to the gravitational
+attraction of the earth. In exactly the same way we
+found that the observers who used the rotating wheel
+as their spatial axes would have to assume an attraction
+between the ring and one side of the spoke, to account
+for the fact that the ring did not move at right angles to
+the spoke in spite of the observable pressure of the latter
+on the former. Lastly, consider the repulsive force
+from the origin which the observers on the moving
+wheel would have to suppose to be acting on the ring.
+The peculiarity of this is that to all appearance it does
+not obey the third law. There is a field of force, to
+which every particle is subjected when referred to the
+axes in question; but it cannot be said that the force
+on one particle is balanced by an equal and opposite
+force on another particle. Some non-Newtonian forces
+then, it would seem, do not obey the third law. Thus
+it seems that the first two laws are more general than
+the third, since they can be reconciled with any frame
+of reference by the introduction of suitable forces, whilst
+it is only for Newtonian forces that the third law holds
+universally. This conclusion could however, in theory,
+be avoided by the introduction of hypothetical concealed
+masses ; so that the non-Newtonian forces on observable
+masses might be regarded, as the third law requires,
+as one side of stresses between these observable masses
+and the hypothetical concealed ones. Thus all the laws
+of motion can be formallypreserved relative to any
+frame of reference, provided it is assumed that new

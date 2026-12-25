@@ -1,0 +1,41 @@
+GENERAL THEORY OF RELATIVITY 195
+formally unlike that of the surface of a sphere in
+Euclidean space.
+The next thing that we have to consider is the
+dynamical meanings of the various conceptions which
+we have been introducing and discussing. There are
+now two problems to be considered. The first is
+independent of the view that we take as to the two
+alternative possible intrinsic structures of nature. This
+leads to a generalisation of the first law of motion, so
+that it becomes independent of any particular frame of
+reference. The second depends on which alternative
+the facts force us to choose as to the intrinsic structure
+of nature. This leads to a generalisation of the law of
+gravitation. We will now consider them in order.
+(I) According to Newton's first law of motion a
+particle which is under the action of no resultant force
+in a Newtonian frame either rests or moves with uniform
+rectilinear velocity in that frame. Consider two events
+in the history of this particle as it moves.
+One is
+its presence at the point x, Ya, z, in the axes of the
+frame at the date t as measured by the A-clock of
+the frame. The other is its presence at the point xB, Yв,
+2B, in the same axes when the B-clock reads tg Since
+the particle is under the action of no Newtonian forces
+it will have moved in a straight line between these
+two points with a uniform velocity. Let us consider
+the total spatio-temporal separation between these two
+events. By this we are going to mean the sum of
+all the infinitesimal spatio-temporal separations between
+successive closely adjacent events in the history of the
+particle, which are intermediate between the first and the
+last event under consideration. It is easy to show that,
+when the particle moves uniformly in a straight line,
+this total separation has a stationary value.
+This
+means that it would either be greater for all alternative
+ways of moving from the one place to the other in
+the given time, or that it would be less for all alternative
+ways. As a matter of fact the actual path is that which

@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 183
+Momentum, of Mass, and of Energy, which was not
+obvious on the traditional view.
+The modified conception of mass, which the Special
+Theory of Relativity requires, differs so little in
+magnitude from that of the traditional view, for all
+ordinary velocities, that it is reasonable to suppose
+that the modified laws are not merely admissible in
+form but also true in substance. Moreover, the modified
+laws agree with observations on the motions of electrons,
+shot out with enormous velocities in vacuum tubes;
+whereas the traditional form of the law cannot be
+brought into accordance with these results, except by
+the help of supplementary physical hypotheses about
+the charges, shapes, etc., of the particles.
+The General Theory of Relativity. Enough has now
+been said to show that the traditional kinetics needs
+modification as soon as the traditional kinematics is
+dropped and that of the Special Theory of Relativity
+is substituted for it. And, as I have tried to show in
+Chapter IV, the negative results of the Michelson-
+Morley and other experiments leave us no option about
+making at least this substitution. The question now is,
+not whether we shall go so far, but whether we ought
+not to go further still. Let us open the subject by
+asking: In what way is the Special Theory of
+Relativity special?
+The answer to this question is obvious. In discuss-
+ing the Special Theory of Relativity we explicitly
+confined ourselves to Newtonian frames. In the first
+place, our kinematic transformations assumed that the
+two platforms P, and pz were in uniform rectilinear relative
+motion. We did not deal at all with the case of Pr
+rotating with respect to P, or moving with a rectilinear
+but accelerated motion with respect to Pr• But this is
+not all. If one frame be Newtonian and another moves
+with a uniform rectilinear motion relatively to it, the
+second is also Newtonian. But the converse of this is
+not true. Two platforms might be in uniform rectilinear

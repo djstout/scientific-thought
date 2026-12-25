@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 181
+the form of the law would not be the same for both sets
+of observers, if, in the one case, the coefficients were
+constants, and, in the other, were functions of the
+velocity of the body.
+Now it is easy to see that anything of the kind is
+inconsistent with the kinematics of the Special Theory
+of Relativity. If the reader will look back to equa-
+tion (3) in Chapter IV he will see that
+U.=
+2— TT „. :
+I — ■
+C8
+with similar equations, mutatis mutandis, for u2, W, and
+zv2. It is quite obvious that, if these values be substi-
+tuted in equation (2), we shall reach a result which is
+inconsistent with equation (1), on the assumption that
+the masses are independent of the velocities. It follows
+that the traditional view that mass is independent of
+velocity cannot be reconciled with the Physical Principle
+that genuine laws of nature have the same form for
+all observers who are in uniform rectilinear relative
+motion, and with the kinematics of the Special Theory
+of Relativity. It is not difficult to see what modification
+is needed. Let us denote by MliTJ the mass which has
+to be assigned to a body moving with a measured
+velocity \J1 relatively to the Newtonian frame px. Let
+us put
+M M
+M — Q— — K M M —  ° — K M •
+ml. u— -.  FT~2— l-u 01 mi,w— ,—  tTt~2— i-w o>
+l—* l
+and
+mo _u _ m mo
+J III \/,_z^l
+c*
+where M0 and m0 are independent of the velocity. Let
+us then see whether the equation
+M1,uU1 + *«1,1(K1=M1,wW1 + 7//1,wze/1 (4

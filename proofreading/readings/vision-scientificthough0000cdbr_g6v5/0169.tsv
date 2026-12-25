@@ -1,0 +1,42 @@
+0.2434 0.0580 0.6410 0.0786	TRADITIONAL KINETICS
+0.7759 0.0654 0.8217 0.0814	I6I
+0.0574 0.0926 0.3039 0.1108	be a substantial
+0.3012 0.0974 0.8241 0.1178	statement, the following conditions
+0.0549 0.1127 0.8223 0.1424	must be fulfilled. We must, in certain cases at least,
+0.0550 0.1351 0.8196 0.1609	be able to know whether a body is or is not acted on
+0.0548 0.1538 0.8199 0.1851	by forces, independently of knowing whether that body
+0.0502 0.1769 0.8197 0.2054	is in fact moving uniformly in a straight line in the
+0.0502 0.1985 0.8221 0.2273	sense defined above. For the first law says that, under
+0.0501 0.2198 0.8197 0.2488	the action of no forces, bodies rest or move uniformly
+0.0478 0.2411 0.8197 0.2691	in straight lines. If this be an experimental fact about
+0.0503 0.2637 0.8172 0.2899	nature it must be based on observing bodies which were
+0.0501 0.2841 0.8173 0.3113	known to be under the action of no forces, and finding
+0.0477 0.3039 0.8149 0.3350	that they always rested or moved in straight lines with
+0.0478 0.3269 0.8173 0.3548	respect to the fixed stars with a velocity which is uniform,
+0.0455 0.3483 0.8172 0.3755	as judged by some standard process, corrected, if
+0.0482 0.3721 0.8145 0.3925	necessary, in the way discussed above. We must
+0.0454 0.3917 0.8100 0.4177	therefore ask: What do we mean by force, and can
+0.0455 0.4135 0.8147 0.4385	we ever tell, apart from the laws of motion, whether
+0.0430 0.4340 0.5233 0.4576	forces are acting on a body or not?
+0.0892 0.4564 0.8120 0.4767	To answer this question we shall need to take account
+0.0407 0.4746 0.8101 0.5017	of the second law of motion as well as the first. Many
+0.0408 0.4984 0.8098 0.5194	eminent men have held that the notion of force is need-
+0.0384 0.5203 0.8074 0.5410	less and useless in Mechanics. Their view is that the
+0.0383 0.5388 0.8052 0.5649	so-called second law of motion is not the expression
+0.0383 0.5619 0.8123 0.5874	of an experimental fact, but is simply a definition of
+0.0337 0.5872 0.8048 0.6061	force; so that, wherever the latter word occurs in
+0.0384 0.6061 0.8026 0.6298	Mechanics, we can substitute for it the definition given
+0.0334 0.6254 0.8052 0.6523	in the second law. Now, the second law may be put
+0.0333 0.6438 0.8077 0.6731	in the form that the rate of change of momentum of
+0.0337 0.6714 0.8024 0.6920	a particle at any moment in a given direction is equal
+0.0337 0.6933 0.8024 0.7137	to the force which is acting on the particle at that
+0.0335 0.7122 0.4316 0.7327	moment in that direction.
+0.4627 0.7136 0.8024 0.7326	"Direction" of course
+0.0286 0.7314 0.8003 0.7580	involves a tacit reference to some set of axes, and
+0.0313 0.7558 0.7976 0.7762	"rate of change" involves a reference to some standard
+0.0313 0.7791 0.7976 0.7995	process for time measurement. These may be taken to
+0.0313 0.8008 0.7976 0.8198	be the same as those which have already been fixed
+0.0288 0.8210 0.7953 0.8432	upon in discussing the first law. Now, we might regard
+0.0265 0.8430 0.7976 0.8634	the second law in two different ways: (I) We might
+0.0265 0.8663 0.7952 0.8853	suppose that we already know what we mean by force,
+0.0241 0.8852 0.7952 0.9070	and already have a method of measuring its magnitude

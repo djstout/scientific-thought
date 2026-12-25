@@ -1,0 +1,39 @@
+220 SCIENTIFIC THOUGHT
+those of the traditional kinematics), we must con-
+clude that Maxwell's equations are a nearer approach
+to "absolute" laws of Nature than the laws of motion
+in their traditional form. (18) It is, however, easy to
+make quantitatively small modifications in the traditional
+laws of motion, which will render them co-variant for all
+frames of the present set when the true transformation
+equations are used. The modified laws will then be
+as near an approximation to absolute laws of Nature
+as Maxwell's equations. (19) The necessary modifica-
+tions require us to drop the notion that inertial mass is
+an absolute constant. The measured inertial mass of
+a particle with respect to a frame of the set depends
+on its velocity in that frame, and very approximately
+splits up into two factors, one of which is a constant
+and the other is its traditional kinetic energy divided
+by the square of the velocity of light. (20) Delicate
+experiments with pendula strongly suggest that the
+gravitational mass of a body is accurately proportional
+to its total inertial mass, and not merely to the part of
+this which is independent of the energy. (21) The
+frame whose axes are determined by the fixed stars
+and whose clocks are regulated by light-signals, and
+all other frames whose clocks are regulated in the
+same way and whose axes move with a uniform recti-
+linear velocity with respect to the former, together
+make up the set of empirically Newtonian frames. With
+respect to all frames of this set it is certain that light
+travels very approximately in straight lines with the
+same constant velocity, and it is certain that Newton's
+laws of motion — as modified by the Special Theory of
+Relativity — very approximately hold. So close is the
+approximation in both cases that nothing but theo-
+retical considerations would induce us to look for any
+exception to it. We have now to remove our previous
+restriction to Newtonian frames, and to try to generalise
+the laws of Nature for frames that are not Newtonian.
+(22) It is possible to keep the form of Newton's first

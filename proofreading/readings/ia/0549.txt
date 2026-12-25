@@ -1,0 +1,39 @@
+CONDITIONS AND STATUS OF SENSA 541
+" filling" of one or more regions may fix, according to
+general rules, the nature of the "filling" of a certain
+other region. If so, we say that the events which con-
+sist in the former regions being "filled" with such and
+such determinates generate the event which consists
+in the latter region being "filled" with such and such
+other determinates.
+We can now give a definition of generation in
+general. The widest form of causal law would seem
+to be of the following kind : If any determinate c of the
+determinable C inheres in a region r of the Space-Time
+S, then a certain correlated determinate y of a certain
+correlated determinable T inheres in a certain correlated
+region p of a certain correlated Space-time 2. (Of
+course, the antecedent may involve more than one
+determinable, and more than one region ; but there is
+no need to complicate matters further for our present
+purpose.)
+Now I take it that ordinary physical causation is
+distinguished by a very great simplification of this
+most general type of law. (1) All the events under
+consideration are in the same Space-Time (viz., physical
+Space-Time) so that S = 2. This is true, in spite of the
+fact that physical Space-Time can be split up in many
+different ways into time-axes and timeless spaces. (2)
+Very often in physical causation we have only to deal
+with a single determinable, e.g., physical motion. This
+would be true if, e.g., we were considering how the motion
+of one billiard-ball generates that of another. In such
+cases C = F. (3) The determinables are generally such
+that their determinates can be fixed by giving a particular
+numerical value to some quantitative variable. If so,
+c and y will be connected by a mathematical formula,
+such as y = 0 (e). Lastly (4), since we are dealing here
+with a single Space-Time, we may be able to assign
+a single system of co-ordinates to the whole of it. The
+regions r and p will then have co-ordinates in the same
+frame, and the correlation between them will be expres-

@@ -1,0 +1,41 @@
+FIRST THEORY OF RELATIVITY
+I5I
+with similar instruments, is in uniform rectilinear
+motion with respect to the first. The first observer's
+magnetometer will give a zero reading, whilst the second
+observer's will give a finite reading. What the Physical
+Principle of Relativity does assert, and what is true, so
+far as we know, is the following proposition: The
+equations which interconnect the readings of one
+observer's instruments with each other and with his
+measured distances and time-lapses are of precisely
+the same form as those which interconnect the read-
+ings of the other observer's instruments with each
+other, and with his measured distances and time-
+lapses.
+To put the principle formally, let us suppose that
+the observers on P, are at rest with respect to the
+phenomenon in question. Let the relevant readings
+of their measuring instruments be P1, 21, R,....
+Let
+the relevant distances and time-lapses, as measured by
+them, be d, and t1 respectively.
+Thevelocity of the
+phenomenon with respect to them is o. Suppose they
+find that these various readings are connected with each
+other and with the measured distances, time-lapses,
+and velocity, by the equation or set of equations—
+Ф1 (P1 2, R1. •.•; dy; t1; o) = o.
+Let the corresponding readings of the observers on Pa
+who watch the same phenomenon be P2, 22, R....
+Let their measured distances and time-lapses be dz
+and t2 respectively. With respect to them of course
+the phenomenon under observation has the measured
+velocity 12•
+Then their readings will be connected
+with each other by the equation or set of equations—
+ф2(P322R•.•;d2;ta;212)=o.
+Now what the physical principle states is that &z is the
+same as фı• This may be briefly summed up in the
+statement that, according to the Restricted Physical
+Principle of Relativity, the laws of nature are co-variant

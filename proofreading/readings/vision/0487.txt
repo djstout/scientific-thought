@@ -1,0 +1,38 @@
+SPACE-TIME
+479
+is a very small space-unit, or that the second is a very
+large time-unit; it tells us nothing about the size of
+the angle of the fundamental cone.
+(6) It follows at once from what has just been said
+that, whilst all the points in any timeless space are
+straight world-lines, there are many straight world-
+lines which are not points in any timeless space. It
+follows also that some pairs of momentary point-events
+are intrinsically separated spatially, i.e., occupy different
+positions in all timeless spaces, whilst others are not,
+ie., they occupy the same place in some timeless space.
+The diagram below will make this clear:
+-m
+F,
+→t,
+Let 1 and X' be two momentary point-events at the
+same point l of the timeless space of the frame F1.
+Let u be another momentary point-event at the point m
+of the same frame, and let 2, X', and u, all have different
+dates in this frame. Draw the straight world-lines 1u
+and '
+'u. If both fall within the fundamental cone, both
+are permissible time-directions. If so, 1 and u will occupy
+the same place in the timeless space of the frame corre-
+sponding to Ju, and J'and u will occupy the same place
+in the timeless space of the frame corresponding to ^'u.
+But it may happen that X'u falls inside the cone, whilst
+^u falls outside it. If so, Ju is not parallel to a possible
+time-axis, and therefore is not a point in any timeless
+space. Hence the momentary point-events 2 and u will
+have an intrinsic spatial separation. It will be noticed
+that the question whether two momentary point-events,
+which occupy different places in the timeless space of a
+certain frame, are intrinsically separated in space or not,
+depends on whether their dates in the frame are much
+or little separated. ^ and u, which are intrinsically

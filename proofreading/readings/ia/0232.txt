@@ -1,0 +1,38 @@
+224 SCIENTIFIC THOUGHT
+general condition imposed on the g's of all possible
+natural frames, and expressed as a differential equation
+of the second order involving these g's. The facts
+mentioned in (30) suggest that this condition is not
+that the unmodified Tensor vanishes. For, if this
+were so, the intrinsic structure of Nature would be
+such that a Newtonian frame is suited to it, and the
+necessity of assuming gravitational forces always and
+everywhere with Newtonian frames strongly suggests
+that this is not so. (33) It is obvious that the
+next suggestion to try is to suppose that the law of
+gravitation is expressed by the vanishing of the
+Modified Tensor, i.e., that gravitation is the sign of
+an intrinsically sphere-like structure in Nature. (34)
+It is found that, if this be the true law of gravitation,
+the observable effects will in most cases differ so little
+from those predicted by the traditional law that the
+difference could not be detected. Hence the very full
+verification which the traditional law has received is
+no obstacle to accepting the amended law. (35) On
+the other hand, there are certain very special cases
+in which a small observable effect might be expected
+on the new form of the law and not on the old. In
+such cases (notably the movement of the perihelion of
+Mercury and the bending of a ray of light in passing
+near a very massive body like the sun) the predicted
+effects have been verified both qualitatively and
+quantitatively.
+The following additional works may be consulted
+with advantage :
+A. S. Eddington, Report on the Relativity Theory of
+Gravitation.
+„ ,, Space, Time, and Gravitation.
+E. Cunningham, Relativity, Electron Theory, and Gravitation.
+B. Riemann, Uber die Hypothese?i welche der Geometrie zu
+Grunde liegen . (Julius Springer. Berlin.)
+H. Weyl, Space, Time, and Matter.

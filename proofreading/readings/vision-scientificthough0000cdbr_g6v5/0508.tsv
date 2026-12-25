@@ -1,0 +1,42 @@
+0.1325 0.0538 0.1825 0.0683	500
+0.3425 0.0478 0.7125 0.0656	SCIENTIFIC THOUGHT
+0.1350 0.0843 0.9250 0.1032	whenever they are not all present x does not happen.
+0.1350 0.1045 0.9250 0.1265	It is obviously much easier to be sure that a, b, and c are
+0.1325 0.1250 0.9250 0.1469	severally necessary than that they are jointly sufficient
+0.1325 0.1468 0.9225 0.1672	to produce x. If we can omit in turn a, b, and c, and
+0.1325 0.1686 0.9250 0.1890	find that x does not happen, we can be sure that each of
+0.1300 0.1904 0.9225 0.2094	these conditions is necessary. But it is far from safe
+0.1300 0.2121 0.9200 0.2326	to assume that, because abc has always been followed
+0.1298 0.2311 0.9227 0.2551	in our experience by x, therefore these conditions are
+0.1249 0.2528 0.9201 0.2747	jointly sufficient to produce x. It is never really
+0.1300 0.2746 0.9225 0.2951	possible to get abc in complete isolation from the rest
+0.1300 0.2964 0.9175 0.3169	of the world, and there may have been some fourth
+0.1274 0.3168 0.9226 0.3402	factor d, which was, in fact, present in all the cases that
+0.1275 0.3387 0.9200 0.3590	fell under our notice and was necessary for the pro-
+0.1275 0.3603 0.9200 0.3781	duction of x. Statements that such and such conditions
+0.1273 0.3790 0.9177 0.4035	are jointly sufficient to produce a certain result should
+0.1275 0.4026 0.7300 0.4230	therefore always be viewed with suspicion.
+0.1723 0.4229 0.9176 0.4471	If abc be sufficient to produce x, it follows that no
+0.1275 0.4447 0.9225 0.4652	other factor (unless it be simply a constituent of one of
+0.1275 0.4665 0.9175 0.4884	the factors a, b, or c, or a combination of them, such as
+0.1247 0.4859 0.9177 0.5107	ab), can strictly be necessary to produce x. For to say
+0.1250 0.5087 0.9175 0.5291	that abc is sufficient to produce x, is to say that whenever
+0.1250 0.5290 0.4525 0.5495	abc happens * follows.
+0.4500 0.5304 0.9150 0.5480	Hence both abcd and abcd will
+0.1248 0.5507 0.9151 0.5737	be followed by x, whatever d may be.* And if x follows
+0.1222 0.5677 0.9179 0.5971	in the absence of d, as it does in the case abcd, d cannot
+0.1250 0.5945 0.9125 0.6148	be necessary for the occurrence of x. If then a certain
+0.1250 0.6161 0.9125 0.6366	brain-event be really sufficient to produce a certain
+0.1223 0.6362 0.9152 0.6628	sensation (say that of the sound characteristic of a
+0.1222 0.6563 0.9153 0.6832	certain bell), the existence of the bell and the air, and
+0.1220 0.6754 0.9179 0.7050	the occurrence of a stroke on the bell, and so on, cannot
+0.1222 0.7002 0.7952 0.7235	be strictly necessary to produce this sensation.
+0.8149 0.7048 0.9151 0.7211	Yet we
+0.1222 0.7207 0.9128 0.7461	should commonly say that the striking of the bell, and
+0.1196 0.7397 0.9154 0.7683	the other conditions which we have enumerated, are
+0.1225 0.7645 0.9150 0.7849	necessary, if that particular noise is to be sensed at
+0.1200 0.7862 0.9125 0.8067	that particular time. Our ground for this statement is
+0.1197 0.8054 0.9128 0.8286	that we believe that no such sensation would have
+0.1198 0.8284 0.9152 0.8530	happened then,if no bell had existed, and if it had not
+0.1225 0.8503 0.4975 0.8706	been struck shortly before.
+0.2498 0.8730 0.7777 0.8940	* Here " 2" simply stands for " the absence of d."

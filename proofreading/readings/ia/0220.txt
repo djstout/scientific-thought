@@ -1,0 +1,39 @@
+212 SCIENTIFIC THOUGHT
+equating the Modified Tensor to o is directly analogous
+to Laplace's Equation. The notion of remote particles
+attracting each other is here a rather recondite mathe-
+matical deduction from the differential equations. In
+fact, material particles turn up now only as points of
+singularity in a gravitational field ; the field itself is
+the fundamental thing. And, when you do make this
+deduction, it is found that the force between two
+particles is not wholly in the line joining them, if I
+may put it rather crudely. The remaining term,
+which the new form of the law involves, accounts for
+the slow rotation of the orbits of the planets as wholes
+in their own planes. This had been noticed for the
+planet Mercury, and was unintelligible on the tradi-
+tional law of gravitation. It is accounted for both
+qualitatively and quantitatively by the Relativity
+theory.
+The last point to be noticed is that, on the present
+theory, gravitation modifies the movements, not merely
+of ordinary material particles, as on the traditional view,
+but also of any form of energy, such as light, radiant
+heat, etc., which travels through space. We must
+now see how this comes about. In the first place some
+such consequence is suggested at once by the modifica-
+tions which the Special Theory of Relativity entails in
+the traditional conception of mass. We saw at the
+beginning of this chapter that, if a body moves with
+velocity v in a straight line with respect to a Newtonian
+.. M0 .
+frame, it is necessary to ascribe to it a mass 8 in
+l-V-2.
+r
+order to get the Principle of the Conservation of
+Momentum into a form consistent with the Restricted
+Physical Principle of Relativity. We also saw that
+this is approximately equal to M0 + | — |— . Now the
+second term in this is the kinetic energy of the particle
+divided by the square of the velocity of light. It is

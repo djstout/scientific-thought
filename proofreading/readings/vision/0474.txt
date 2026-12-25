@@ -1,0 +1,37 @@
+466
+SCIENTIFIC THOUGHT
+planes of the timeless space of a given idealised sense-
+history in terms of certain special types of figures in the
+latter. These definitions are wholly due to Whitehead.
+It will be noticed (r) that the timeless point is something
+more complex than the momentary point, since it consists
+of a whole series of the latter ; (2) some straight lines in
+the sense-history are also momentary straight lines in
+one of the momentary spaces; but no straight line in
+the history is also a straight line in the timeless space.
+At best, it can only be a point in the latter ; (3) a timeless
+straight line is a set of straight lines in the sense-history,
+of a certain kind. Once the timeless concepts have been
+defined, the geometry of the timeless space can be worked
+out. It will be of the same character as the geometry
+of the momentary spaces of the history. For there is a
+one-to-one correspondence (though never an identity)
+between the timeless points, straight lines and planes,
+as defined above, and the momentary points, straight
+lines and planes of any one ofthe momentary spaces.
+As a visual sense-history is a four-dimensional
+whole, it is not possible completely to illustrate all this
+on paper. But we can help the reader to understand
+the four-dimensional case by imagining a sense-history
+which has only three dimensions, two spatial and one
+temporal. The momentary spaces will then be planes
+at right angles to the paper, and we can illustrate the
+relations between sense-history, momentary spaces, and
+timeless space in the drawing given below.
+.a_..
+P._
+x2
+52
+In this picture S, and S, are two momentary sections
+of such a sense-history. The dotted line P192 is the
+straight line in the sense-history which represents the

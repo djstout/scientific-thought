@@ -1,0 +1,41 @@
+150
+SCIENTIFIC THOUGHT
+dates. Maxwell's equations are a perfect example
+of a physical law. Now it is clear that such laws
+are,
+in the end, verifiable only inso far asthey
+express relations between actually measured magnitudes,
+such as clock-readings, deflexions of galvanometers
+or magnetometers, number of weights put into a balance,
+number of times that a certain rod has to be laid down
+to get from one place to another, and so on. We may
+take these measures to represent so much time-lapse, so
+great a current or magnetic force, such and such a
+gravitational attraction, so much length, etc.; and
+we may, if we like (and if we can make clear what
+we mean), raise the question whether these actual
+measures which we read off our instruments "truly"
+represent the "real" physical magnitudes in question.
+But, so far as our laws and their verification are con-
+cerned, the measured magnitudes are the important
+things, and the question of what they stand for in
+the physical world is a secondary matter of theoretical
+interpretation. E.g., Maxwell's equations, so far as
+they can be verified, state relations between the readings
+of electrometers, magnetometers and galvanometers in
+various places ; the readings of clocks in these places ;
+and the number of times rods have to be laid down to
+get from one place to another.
+Now it is not true, and the Physical Principle of
+Relativity does not assert, that if one observer is at rest
+with his instruments relatively to a certain phenomenon,
+and a second observer is in uniform motion with his
+instruments relatively to the first, the corresponding
+instruments of the two observers will give the same
+readings. We already know in fact that they will
+ascribe different time-lapses and different spatial separa-
+tions to the phenomena under observation. And the
+same is true in general of their other measurements.
+Suppose, e.g., that one observer with a magnetometer
+and a quadrant electrometer is at rest with respect
+to a charged particle, and the other observer, provided

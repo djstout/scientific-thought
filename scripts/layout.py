@@ -66,7 +66,8 @@ def scale(p):
 VERSE_INDENT = 5000    # the book has no verse: no line is read as set in (page 74 leans, and its short lines would be)
 SHORT = 150            # pixels short of the right edge: a paragraph's last line
 INDENT = 45            # pixels in from the fitted left edge: a paragraph's first line (about 80 on the scan)
-FIRST, LAST = 9, 82    # the Introductory Summary to the end of Chapter III (the title page is set by build_epub.py)
+FIRST, LAST = 9, 556   # the dedication (p. 1) to the end of Chapter XIII (p. 548); the title page and the index are
+                       # set by build_epub.py
 SKIP = set()
 
 SMALL_TEXT = {}
@@ -75,25 +76,126 @@ SECTIONS = {}
 
 # The book's structure, each line checked on the scan: (PDF page, first line, how many lines, what they become).
 STRUCTURE = [
-    (9, 0, 1, ["# Introductory Summary"]),
-    (11, 0, 2, ["## Chapter I"]),
-    (39, 0, 2, ["## Chapter II"]),
-    (61, 0, 2, ["## Chapter III"]),
-    # the Greek criteria of a belief, set out a line to each, the last one's four conditions set further in
-    (63, 10, 9, ["{item} (i) Conformity to intuitive experience:", "{item} (ii) Clarity of the propositional content:",
-                 "{item} (iii) Internal Logical consistency:", "{item} (iv) External Logical consistency:",
-                 "{item} (v) Status of a *Logical* scheme with,",
-                 "{subitem} (a) widespread conformity to experience,", "{subitem} (b) no discordance with experience,",
-                 "{subitem} (c) coherence among its categoreal notions,",
-                 "{subitem} (d) methodological consequences."]),
+    (9, 0, 10, ["# Dedication",
+                "{inscription} IN PIAM MEMORIAM", "{inscription} IACOBI MUDIE", "{inscription} DUCIS ILLIUS DORSETIAE",
+                "{inscription} APUD CONDISCIPULOS IN UNIVERSITATE ANDREANA",
+                "{inscription} QUI A.D. MDCCCXCV TAODUNI SCOTORUM NATUS",
+                "{inscription} A.D. MDCCCCXVI IN PUGNA AD THESSALONICAM OCCUBUIT",
+                "{epiverse} . . . Manibus date lilia plenis:", "{epiverse} Purpureos spargam flores, animamque nepotis",
+                "{epiverse} His saltem accumulem donis, et fungar inani", "{epiverse} Munere.—VIRGIL, *Aeneid*, VI."]),
+    (10, 0, 5, ["{epigraph} At ego tibi sermone isto . . . varias fabulas conseram, auresque tuas benevolas lepido "
+                "susurro permulceam, modo si papyram Ægyptiam argutia Nilotici calamo inscriptam non spreveris "
+                "inspicere . . .—APULEIUS, *The Golden Ass*"]),
+    (11, 0, 1, ["# Preface"]),
+    (15, 0, 999, []),                       # the Contents: built by build_epub.py
+    (16, 0, 999, []),
+    (17, 0, 999, ["# Part I: The Traditional Concepts of Mathematical Physics, and their Gradual Modification within "
+                  "the Region of Physical Science"]),          # the Part's own contents: built by build_epub.py
+    (19, 0, 11, ["## Introduction: The Subject-matter of Philosophy, and its Relations to the Special Sciences",
+                 "{epigraph} “Noli, Lector, expectare hoc loco, contra Philosophiam aut Philosophos orationem "
+                 "invectivam. . . . Distinguo inter Philosophos et non Philosophos, et inter Philosophiam veram, vitae "
+                 "humanae Magistram sapientissimam, humanae naturae decus singulare, et illam, quae jam diu pro "
+                 "Philosophia habita est, fucatam et garrulam meretriculam.”",
+                 "{epicite} (HOBBES, *Leviathan*, Part IV. cap. xlvi.)"]),
+    (34, 0, 11, ["## Chapter I: The Traditional Conception of Space, and the Principle of Extensive Abstraction",
+                 "{epigraph} “When I use a word,” Humpty-Dumpty said in rather a scornful tone, “it means just what I "
+                 "choose it to mean—neither more nor less.”",
+                 "{epigraph} “The question is,” said Alice, “whether you can make words mean so many different things.”",
+                 "{epigraph} “The question is,” said Humpty-Dumpty, “which is to be Master—that’s all.”",
+                 "{epicite} (LEWIS CARROLL, *Through the Looking-Glass.*)"]),
+    (61, 0, 8, ["## Chapter II: The General Problem of Time and Change",
+                "{epigraph} Alice sighed wearily. “I think you might do something better with the time,” she said, "
+                "“than waste it asking riddles with no answers.”",
+                "{epigraph} “If you knew Time as well as I do,” said the Hatter, “you wouldn’t talk about wasting it.”",
+                "{epicite} (LEWIS CARROLL, *Alice in Wonderland.*)"]),
+    (93, 0, 11, ["## Chapter III: The Traditional Kinematics, and its Gradual Modification in the Region of Physics. "
+                 "(1) The Absolute and the Relational Theories",
+                 "{epiverse} “Its eyebrows (of a vivid green)", "{epiverse} Have never, never yet been seen;",
+                 "{epiverse} But Scientists, who ought to know,", "{epiverse} Assure us that it must be so.",
+                 "{epiverse} Oh, let us never, never doubt", "{epiverse} What no one can be sure about!”",
+                 "{epicite} (H. BELLOC, *The Microbe.*)"]),
+    (122, 0, 10, ["## Chapter IV: Modification of the Traditional Kinematics in the Region of Physics (*continued*). "
+                  "(2) The Special Theory of Relativity",
+                  "{epigraph} “Ah! that accounts for it,” said the Hatter. “He won’t stand beating. Now, if you only "
+                  "kept on good terms with Time, he’d do almost anything you liked with the clock. . . . You could "
+                  "keep it to half-past one as long as you liked.”",
+                  "{epicite} (LEWIS CARROLL, *Alice’s Adventures in Wonderland.*)"]),
+    (163, 0, 16, ["## Chapter V: The Traditional Kinetics, and its Gradual Modification in the Region of Physics. "
+                  "(1) Newton’s Laws of Motion and Gravitation",
+                  "{epigraph} “Die Entscheidung dieser Fragen kann nur gefunden werden, indem man von der bisherigen "
+                  "durch die Erfahrung bewährten Auffassung der Erscheinungen, wozu Newton den Grund gelegt, ausgeht "
+                  "und diese durch Tatsachen, die sich aus ihr nicht erklären lassen, getrieben allmählich umarbeitet; "
+                  "solche Untersuchungen, welche . . . . von allgemeinen Begriffen ausgehen, können nur dazu dienen, "
+                  "dass diese Arbeit nicht durch die Beschränktheit der Begriffe gehindert und der Fortschritt im "
+                  "Erkennen des Zusammenhangs der Dinge nicht durch überlieferte Vorurteile gehemmt wird.”",
+                  "{epicite} (RIEMANN, *Über die Hypothesen welche der Geometrie zu Grunde liegen.*)"]),
+    (187, 0, 13, ["## Chapter VI: Modification of the Traditional Kinetics (*continued*). (2) The General Theory of "
+                  "Relativity. Summary of Part I",
+                  "{epiverse} “What’s the use of Mercator’s North Poles and Equators,",
+                  "{epiverse} Tropics, Zones, and Meridian Lines?”",
+                  "{epiverse} So the Bellman would cry; and the crew would reply;",
+                  "{epiverse} “They are merely conventional signs!”",
+                  "{epiverse} “Other maps are such shapes, with their islands and capes!",
+                  "{epiverse} But we’ve got our brave Captain to thank,”",
+                  "{epiverse} (So the crew would protest), “that he’s bought us the best—",
+                  "{epiverse} A perfect and absolute blank!”",
+                  "{epicite} (LEWIS CARROLL, *The Hunting of the Snark.*)"]),
+    (233, 0, 999, ["# Part II: The Sensational and Perceptual Basis of our Scientific Concepts"]),
+    (235, 0, 7, ["## Chapter VII: Matter and its Appearances; Preliminary Definitions",
+                 "{epiverse} “Fallunt nos oculi, vagique sensus", "{epiverse} Oppressa ratione mentiuntur.",
+                 "{epiverse} Nam turris, prope quae quadrata surgit,", "{epiverse} Detritis procul angulis rotatur.”",
+                 "{epicite} (PETRONIUS ARBITER.)"]),
+    (247, 0, 9, ["## Chapter VIII: The Theory of Sensa, and the Critical Scientific Theory",
+                 "{epigraph} “JACK.—That, my dear Algy, is the whole truth, pure and simple.",
+                 "{epigraph} “ALGERNON.—The truth is rarely pure and never simple. Modern life would be very tedious "
+                 "if it were either, and modern literature a complete impossibility.”",
+                 "{epicite} (WILDE, *Importance of being Earnest.*)"]),
+    (292, 0, 10, ["## Chapter IX: The Positions and Shapes of Sensa and of Physical Objects",
+                  "{epigraph} “Nam si colores et soni in ipso Objecto essent, separari ab illis non possent. "
+                  "Separantur autem, ut manifestum in reflexionibus visibilium per specula, et audibilium per loca "
+                  "montana. Scimus autem corpus quod videmus in uno tantum loco esse, sed apparentias in plurimis.”",
+                  "{epicite} (HOBBES, *Leviathan*, Part I. Cap. I.)"]),
+    (352, 0, 9, ["## Chapter X: The Dates and Durations of Sensa and of Physical Objects and Events",
+                 "{epigraph} “She is settling fast,” said the First Lieutenant as he returned from shaving.",
+                 "{epigraph} “Fast, Mr Spoker?” asked the Captain. “The expression is a strange one, for Time (if you "
+                 "will think of it) is only relative.”",
+                 "{epicite} (R. L. STEVENSON, *The Sinking Ship.*)"]),
+    (413, 0, 5, ["## Chapter XI: Sensible and Physical Motion",
+                 "{epiverse} “Oh, how glorious and resplendent,", "{epiverse} Fragile Body, shalt thou be!”",
+                 "{epicite} (*Hymns Ancient and Modern.*)"]),
+    (460, 0, 9, ["## Chapter XII: Sensible and Physical Space-Time",
+                 "{epigraph} “And nu bit and for Godes naman halsath ælcne thara the thas boc rædan lyste thæt he for "
+                 "hine gebidde, and him ne wite gif he hit rihtlicor ongite thonne he mihte. Forthæmthe ælc mon sceal "
+                 "be his ondgites mæthe and be his æmettan sprecan thæt he sprecth and don thæt thæt he deth.”—KING "
+                 "ALFRED, *Preface to his Translation of Bœthius.*"]),
+    (496, 0, 13, ["## Chapter XIII: The Physiological Conditions of Sensations, and the Ontological Status of Sensa",
+                  "{epiverse} “. . . . quam sedem Somnia vulgo", "{epiverse} Vana tenere ferunt, foliisque sub omnibus haerent.",
+                  "{epiverse} Multaque praeterea variarum monstra ferarum,",
+                  "{epiverse} Centauri in foribus stabulant, Scyllaeque biformes,",
+                  "{epiverse} Et centumgeminus Briareus, ac bellua Lernae",
+                  "{epiverse} Horrendum stridens, flammisque armata Chimaera.", "{epiverse-gap}",
+                  "{epiverse} Et ni docta comes tenues sine corpore vitas",
+                  "{epiverse} Admonuit volitare cava sub imagine formae,",
+                  "{epiverse} Irruat, et frustra ferro diverberet umbras.”",
+                  "{epicite} (VIRGIL, *Æneid*, VI.)"]),
 ]
 FIGURE_PLACES = []
 STRUCTURE += FIGURE_PLACES
 # the first word of each part, in a large initial and small capitals, which the readings break up
 LINE_STARTS = {}
 HAND_LINES = {}
+# the lists of further reading that end the chapters, set by hand (proofreading/hand.md): PDF page -> (first line,
+# the line after the last, or None for the page's end)
+READING = {33: (26, 33), 60: (23, None), 92: (13, None), 121: (29, None), 162: (2, 5), 186: (15, None),
+           232: (30, None), 246: (14, None), 291: (27, None), 351: (17, None), 412: (10, None), 459: (22, None),
+           495: (4, 24), 556: (7, None)}
+for _p, _r in READING.items():
+    HAND_LINES.setdefault(_p, []).append(_r)
 # notes the search does not find by their type: (page) -> the first words of the note's first line
-NOTES_AT = {p: None for p in range(1, 100)}     # the book has no notes
+NOTE_PAGES = {30: "* Theology", 33: "* It is also", 76: "* Uber", 83: "* Logic, vol", 87: "* The Unreality", 100: "* I am",
+              115: "* Science of", 143: "* In particular", 242: "* See his", 262: "* This seems", 495: "* This most",
+              508: "* Here", 522: "* I use"}      # the book's footnotes, each marked with an asterisk, found on the scan
+NOTES_AT = {p: NOTE_PAGES.get(p) for p in range(1, 600)}
 NOTE_RUN_ON = []
 # a note's later paragraph whose first line the search takes for a note of its own: (page, as read)
 NOTE_GOES_ON = []
@@ -101,7 +203,7 @@ NOTE_GOES_ON = []
 NOT_A_NOTE = []
 STANZA_BEFORE = []
 VERSE_SET_IN = []
-VERSE_AT = {45: (3, 3)}      # PDF page: its lines (first, last) set in as verse (Milton, Paradise Lost ii. 6)
+VERSE_AT = {}
 BESIDE_FIGURE = {}
 CARRY_ON = []
 NEW_PARAGRAPH = []
@@ -242,7 +344,7 @@ def hand_pages():
         return {}
     out, cur = {}, None
     for line in HAND.read_text(encoding="utf-8").splitlines():
-        m = re.fullmatch(r"<!-- Page (\d+):(\d+) -->", line.strip())
+        m = re.fullmatch(r"<!-- Page (\d+):(\d+)(?:-\d+)? -->", line.strip())
         if m:
             cur = out.setdefault((int(m.group(1)), int(m.group(2))), [])
         elif line.strip() and cur is not None and not line.startswith("%"):
@@ -415,7 +517,7 @@ def classify(p, lines, g, taken):
         flags[j] = True
     if notes_from < len(rows):
         NOTED[p] = rows[-1][1]
-    out, prev_line, prev_short = {}, "", False
+    out, prev_line, prev_short, prev_i = {}, "", False, -1
     for j, (i, l, x) in enumerate(rows):
         # (the book sets nothing in the body in smaller type: a close pitch there is a pencil mark or a speck)
         kind = "note" if j >= notes_from else "verse" if j in verse else "body"
@@ -423,9 +525,11 @@ def classify(p, lines, g, taken):
         short = bool(x) and right - x[2] > SHORT
         ends = short and re.search(r"[.?!:’”)\]]\W*$", l) is not None
         # a line set in after a full line that breaks off mid-sentence is not a new paragraph
-        if kind != "note" and prev_line and not prev_short and re.search(r"[A-Za-zà-ž,;-]$", prev_line):
+        # (not when lines set by hand stand between: the line above is then an equation's)
+        if kind != "note" and prev_line and not prev_short and re.search(r"[A-Za-zà-ž,;-]$", prev_line) and \
+                not any(k in taken for k in range(prev_i + 1, i)):
             ind = 0
-        prev_line, prev_short = l, short
+        prev_line, prev_short, prev_i = l, short, i
         out[i] = (kind, l, x, ind, ends)
     return out
 
@@ -552,7 +656,7 @@ def rejoin_centred(out):
     end) is the paragraph's first line: it joins it. A section's number opening it says so too."""
     res = []
     for k, o in enumerate(out):
-        if o.startswith("{center} "):
+        if o.startswith("{center} ") and "$" not in o:     # a centred line of mathematics, set by hand, stands alone
             t = o[9:]
             nxt = next((x for x in out[k + 1:] if x.strip() and not x.startswith("<!--")), "")
             body = nxt[2:] if nxt.startswith("> ") else nxt
@@ -678,6 +782,10 @@ def main():
     g = geometry(pages)
     words = unbroken_words(pages)
     hand = hand_pages()
+    # a passage headed "<!-- Page P:A-B -->" replaces lines A to B - 1 (an equation set by hand)
+    if HAND.exists():
+        for m in re.finditer(r"<!-- Page (\d+):(\d+)-(\d+) -->", HAND.read_text(encoding="utf-8")):
+            HAND_LINES.setdefault(int(m.group(1)), []).append((int(m.group(2)), int(m.group(3))))
     structure = {}
     for p, first, n, blocks in STRUCTURE:
         structure.setdefault(p, []).append((first, n, blocks))
@@ -715,7 +823,7 @@ def main():
         taken, at = set(), {}
         for first, n, blocks in structure.get(p, []):
             taken.update(range(first, first + n))
-            at[first] = blocks
+            at.setdefault(first, []).extend(blocks)
         for a, b in HAND_LINES.get(p, []):
             b = len(lines) if b is None else b
             taken.update(range(a, b))
@@ -740,16 +848,35 @@ def main():
             figures = [b for b in at.get(i, []) if b.startswith("{figure")]
             pending.extend(figures)            # a figure waits for the end of the paragraph it interrupts
             blocks = [b for b in at.get(i, []) if b not in figures]
-            if blocks:
-                flush()
-                out.extend(pending)
-                pending.clear()
+            expanded = []
+            for b in blocks:
+                m = re.fullmatch(r"\{hand (\d+)\}", b)
+                if m and not hand.get((p, int(m.group(1)))):
+                    sys.exit(f"hand.md has no passage for page {p}, line {m.group(1)}")
+                expanded.extend(hand[p, int(m.group(1))] if m else [b])
+            for b in expanded:
+                # a line set again by hand (an inline equation): {join} carries on its paragraph, {para} begins one
+                if b.startswith(("{join} ", "{para} ")):
+                    t = b[7:]
+                    if b.startswith("{para} "):
+                        flush()
+                        out.extend(pending)
+                        pending.clear()
+                        cur = ["body", t]
+                    elif cur and cur[0] in ("body", "cont"):
+                        cur[1] = join_lines(cur[1], t, words)
+                    else:
+                        prev = next((o for o in reversed(out) if o.strip() and "<!--" not in o), "")
+                        flush()
+                        cur = ["cont" if prev.startswith(("{eq", "{center}")) or
+                               (first_on_page and prev and not prev.startswith(("#", "{", "|"))) else "body", t]
+                else:
+                    flush()
+                    if not b.startswith("{eq"):          # a figure waits for the end of its paragraph, not an equation's
+                        out.extend(pending)
+                        pending.clear()
+                    out.append(b)
                 ended = False
-                for b in blocks:
-                    m = re.fullmatch(r"\{hand (\d+)\}", b)
-                    if m and not hand.get((p, int(m.group(1)))):
-                        sys.exit(f"hand.md has no passage for page {p}, line {m.group(1)}")
-                    out.extend(hand[p, int(m.group(1))] if m else [b])
                 first_on_page = False
             if i not in rows:
                 continue
@@ -834,7 +961,8 @@ def main():
                 cur[1] = join_lines(cur[1], l, words)
             else:
                 prev = next((o for o in reversed(out) if o.strip() and "<!--" not in o and not re.match(r"\[\S+\] ", o)), "")
-                cont = first_on_page and not starts and prev and not prev.startswith(("#", "{", "|"))
+                cont = not starts and prev and (first_on_page and not prev.startswith(("#", "{", "|"))
+                                                or prev.startswith("{eq"))    # the text after an equation runs on
                 flush()
                 if not cont:
                     out.extend(pending)

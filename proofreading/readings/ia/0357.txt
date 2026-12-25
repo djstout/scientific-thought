@@ -1,0 +1,40 @@
+DATE AND DURATION
+349
+Let us now suppose that, at a slightly later date
+(separated by less than the length of the Specious
+Present), O performs another act of sensing. We will
+represent this by the dotted triangle e20./.2, which is
+similar to exOxe\. This grasps an
+event of duration t, stretching
+back from the moment when the
+act happens. The event is repre-
+sented by e2e2. Now it is evident
+that there is a part e2e\, which is
+common to the two events e1e'1
+and e2e2. This part is sensed
+by both the acts Ox and 0.2. On
+the other hand, there is a part exe2 of the first event
+which is not sensed by the second act, and a part
+e\e'2 of the second event which is not sensed by the
+first act. It will be noticed that the duration of e2e\,
+the event which is sensed by both Ox and 02, is such
+that, when added to the time that elapses between the
+two acts, it makes up the duration of O's Specious
+Present. If we finally take an act On, separated from
+Ox by the length of the Specious Present, the event ene'n
+which it grasps has nothing in common with exe\, except
+the single point which is labelled both e\ and eH. Thus,
+if two acts of sensing by O be separated by the length
+of O's Specious Present, the only " event " that is sensed
+in both of them is a " momentary event." In general,
+we notice that the shorter the time-lapse between two
+of O's acts of sensing, the longer is the event which is
+sensed in both of them ; and that, as the lapse tends
+to nothing, the duration of the event tends to t.
+(c) Momentary Fields and Momentary Acts of Sensing. —
+We are now able to remove the supposition of literally
+momentary acts, and to define by Extensive Abstraction
+both momentary acts and momentary fields. If the
+reader will look back at the diagram he will see that
+the event e2e'v which is common to the two acts of
+sensing Ox and 02, is a fortiori common to Ox and any

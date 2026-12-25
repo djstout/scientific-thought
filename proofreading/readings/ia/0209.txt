@@ -1,0 +1,40 @@
+GENERAL THEORY OF RELATIVITY 201
+maximum or minimum. And they were deduced from
+the most general expression possible for the spatio-
+temporal separation of a pair of adjacent events. For,
+although we were in fact dealing with cases where the
+expression for the separation can be reduced to the
+Newtonian form with constant coefficients, no use was
+made of this special assumption in deducing the con-
+ditions that the total separation for the actual course
+shall be stationary. We may say then that, if the
+above assumptions be true, we have got the general
+equations of motion in a form which is (a) independent
+of any special frame of reference, and (b) applies equally
+to Newtonian and non-Newtonian forces. If the forces
+be all non-Newtonian there will in addition be a set of
+equations between the g's of all possible frames, ex-
+pressing the fact that the structure of the region under
+discussion is such that the separation can be reduced
+to the form with constant coefficients. If some of the
+forces be Newtonian this extra set of conditions will
+not of course hold, though it will still be possible that
+the g's of all possible frames are subject to some less
+rigid set of conditions.
+On this view the one fundamental mechanical fact,
+which is absolute and independent of all frames of
+reference, is the stationary character of the actual history
+of a moving particle, i.e., the fact that it moves with
+such a velocity and in such a path that the total
+separation between remote events in its history is a
+maximum or minimum. This is independent of whether
+it be under the action of Newtonian forces or not. But
+the course which in fact has the greatest or least possible
+separation will differ intrinsically, according to the
+intrinsic structure of the history of Nature in the spatio-
+temporal region under discussion. If this region be
+such that the separation between two adjacent events
+in it can be expressed in the form with constant co-
+efficients, the course which has the stationary property
+is a Euclidean straight line traversed with a uniform
+o

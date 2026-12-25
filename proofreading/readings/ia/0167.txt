@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 159
+law, thus stated and thus approximately verified, to a
+very large number of phenomena. We may find, as we
+extend our observations and make our measurements
+more accurate, that a great number of phenomena are
+very approximately, but not exactly, in accordance with
+the first law. There are, we will suppose, small residual
+effects left unexplained in a number of cases. At this
+stage two alternatives are open to us : (1) We may keep
+the first law, as originally stated, and hold that small
+disturbing causes are operating in all the exceptional
+cases. We may then put forward physical hypotheses
+to account for these. Or (2) we may say that the first
+law, as originally stated, is not accurately true. Sup-
+pose we find that a single slight modification in it will
+account for all the slight inaccuracies in the predictions
+based upon it. Obviously it is more reasonable to
+make this one modification than to put forward different
+supplementary physical hypotheses in each case which
+the original law fails accurately to account for. Now,
+this modification of the first law might itself take place
+in two alternative ways, (a) We might say: "The
+pendulum is accurately isochronous, and under the
+action of no forces, bodies move with very nearly, but
+not quite, uniform rectilinear motions with respect to the
+fixed stars. " Or we might say (b): " The swinging of a
+pendulum is an approximately, but not exactly iso-
+chronous   process, and therefore a body that moves
+'uniformly,' as judged by a pendulum, is not really
+moving uniformly." If we assume that the times taken
+by successive swings differ by a certain very small
+amount, we may be able to keep the form of the first
+law unmodified, and yet accurately explain all the facts.
+So, in a sense, you may say that the first law was
+formulated in terms of uniformity, as defined by a
+pendulum, and was then used to show that such
+"uniformity" is not quite uniform. Is there any
+logical objection to such a process?
+Not if we clearly understand what we are doing.

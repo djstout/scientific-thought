@@ -1,0 +1,39 @@
+DATE AND DURATION 379
+into the shadow on the far side of Jupiter from the sun,
+it is eclipsed, and becomes invisible to us. Now it
+is found that the number of eclipses that take place
+between a conjunction and the next opposition is the
+same as the number that take place between an
+opposition and the next conjunction. But there is
+quite a marked difference (about 33 minutes) between
+the total times that elapse from the first to the last of
+these eclipses in the two cases.
+Now the eclipse of a satellite is comparable to the
+shutting of a shutter. The movement of the earth
+ensures that the observer on it is at different distances
+from this shutter at different times of year. He is
+nearer to it at the time of conjunction than he is at the
+time of opposition by the whole diameter of the earth's
+orbit. If we suppose that the visual sensum ceases to
+persist as soon as the shutter is closed, we can only
+explain the facts by supposing a periodic change in the
+time of revolution of the satellite. This would be
+extremely difficult to fit in with the facts that we believe
+about the laws of mechanics and the forces acting on
+the satellites. If, however, we assume that the visual
+sense-object persists after the shutter is closed, for a
+time which increases with the distance between the
+observer and the shutter, we can fully account for the
+divergence of 33 minutes, without needing to suppose
+that the periodic time of the satellite changes as Jupiter
+progresses in its orbit. The time-lapse between an
+eclipse and the cessation of the corresponding visual
+sense-object, which is necessary to account for the
+33 minutes' discrepancy, can easily be calculated ;
+and, if the radius of the earth's orbit be known, the
+velocity of light can be determined. It is found to be
+approximately the same as that deduced from Fizeau's
+experiment. Here there is no complication about
+mirror-images ; we simply have a source and an
+observer which are at different distances apart at
+different times of year.

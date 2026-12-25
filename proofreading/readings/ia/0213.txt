@@ -1,0 +1,38 @@
+GENERAL THEORY OF RELATIVITY 205
+tudes and directions at different points on the sphere
+which distort their measuring rods. Conversely, they
+might just recognise that they were "up against" an
+intrinsic peculiarity of spherical surfaces, and avoid the
+supposition of distorting forces. Similarly, when you
+find that there are untransformable forces with respect
+to Newtonian frames, you can either leave it at that,
+or take up the suggestion that Nature has such an
+intrinsic structure that the spatio-temporal separation
+of two adjacent events is not accurately expressible in
+the Newtonian form.
+The actual relation between r, the total separation,
+and x and y, the co-ordinates in this system is
+• 2 r • 2 x , • 2 y
+sin2T = sin2-7 +sin ^
+where k is the radius of the sphere. If the observers
+confined themselves to a very small region, the sines
+could be replaced by the angles themselves, and the
+relation
+r2 = x2+y\
+which is characteristic of the Euclidean plane, would
+approximately hold. This is analogous to the fact,
+already mentioned, that it is always possible to find
+a frame, in terms of which particles move with uniform
+rectilinear velocities for a sufficiently small region of
+Space and for a sufficiently small lapse of time, though
+not for all places and all time.
+We can now return from the geometrical analogy
+to the dynamical problem. If we consider the various
+kinds of Newtonian forces we find that they divide
+sharply into two classes, viz., gravitational attractions
+and the rest. We have already pointed out the
+peculiarities of gravitation. It acts always and every-
+where, it is independent of all properties of matter
+except its inertial mass, it is indifferent to the sur-
+rounding medium, and so on. We saw that these
+peculiarities make gravitation closely analogous to the

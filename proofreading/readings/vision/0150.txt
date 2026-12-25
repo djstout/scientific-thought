@@ -1,0 +1,46 @@
+I42
+SCIENTIFIC THOUGHT
+Hence
+U21'
+x1 - X1:= K21(X20-X2.)(1-
+(X20-Xzл)
+i.e. 4=k21
+12=
+021
+I -
+-L2
+(6).
+Thus we see that a rod whose length is lz, as measured
+by observers who are at rest relatively to it, has a
+shorter length as measured by observers relatively to
+whom it moves with a uniform rectilinear velocity. If
+the two sets of observers can communicate with each
+other, those on Pı will say that moving bodies are
+shortened in the direction in which they are moving,
+and the amount of shortening is that given by the
+Lorentz-Fitzgerald formula. Suppose now that the rod
+were transferred from P2 to Pı, and the observers on
+Pı now measured it directly, whilst those on Pz now
+measured it in the same indirect way which the Pr
+observers had to use before. The observers on Pı
+would now find that the rod had the measured length /2,
+whilst those on Pa would ascribe to it the measured
+length
+which is the same as
+since k12=kz1•
+k12
+k21
+The observers on Pz would put the case to themselves
+as follows : They would say that the rod, which was
+formerly at rest, has now acquired the velocity v12
+(which is equal to -v21), and that this makes it con-
+tract in the proportion given by the Lorentz-Fitzgerald
+formula. Thus both parties would agree that motion
+causes contraction, and both would agree in the formula
+which connects contraction with velocity. Both get
+the same measure when the rod is at rest on their plat-
+forms and they can measure it directly. This measure
+is l, Both get the same measure when the rod is
+moving relatively to their platform and they can only
+measure it indirectly. This measure is
+or, what is

@@ -1,0 +1,40 @@
+0.1189 0.0363 0.1578 0.0538	42
+0.3252 0.0318 0.6893 0.0481	SCIENTIFIC THOUGHT
+0.1189 0.0654 0.9005 0.0858	certain series of rationals. And these attempted defini-
+0.1189 0.0886 0.9005 0.1090	tions are steps in the right direction. But they are not
+0.1212 0.1086 0.9007 0.1337	ultimately satisfactory, because they leave the existence
+0.1189 0.1322 0.8981 0.1526	of points, as of irrationals, doubtful. Let me illustrate
+0.1214 0.1540 0.8981 0.1744	this with regard to points. We saw that, as we take
+0.1214 0.1744 0.9005 0.1948	smaller and smaller areas or volumes, the spatial rela-
+0.1214 0.1962 0.9005 0.2166	tions between them become simpler and more definite.
+0.1238 0.2180 0.8981 0.2384	Now we can imagine a series of areas or volumes, one
+0.1189 0.2398 0.9005 0.2602	inside the other, like a nest of Chinese boxes. Suppose,
+0.1214 0.2616 0.9005 0.2820	e.g. that it was a set of concentric spheres. As you pass
+0.1214 0.2820 0.8981 0.3024	to smaller and smaller spheres in the series you get to
+0.1212 0.3032 0.9006 0.3260	things that have more and more approximately the
+0.1214 0.3241 0.9005 0.3460	relations which points have in geometry. You might
+0.1214 0.3488 0.9005 0.3678	therefore be tempted to define a point, such as the
+0.1214 0.3692 0.8981 0.3896	common centre of the spheres, as the limit of this series
+0.1211 0.3874 0.8983 0.4118	of spheres one inside the other. But at once the old
+0.1214 0.4128 0.9005 0.4332	difficulty would arise: "Is there any reason to suppose
+0.1212 0.4300 0.9007 0.4543	that this series has a limit?" Admittedly it has no
+0.1214 0.4549 0.9005 0.4754	last term ; you can go on finding spheres within spheres
+0.1214 0.4767 0.9005 0.4972	indefinitely. But the mere fact that it does not have a
+0.1214 0.4985 0.9029 0.5190	last term is no proof that it does have a limit. The
+0.1214 0.5203 0.9029 0.5408	limit of an endless series might be described as the first
+0.1214 0.5422 0.9029 0.5596	term that comes after all the terms of the endless series.
+0.1262 0.5625 0.9029 0.5828	But this implies that the series in question forms part
+0.1238 0.5843 0.9053 0.6047	of some bigger series; otherwise there is no beyond.
+0.1262 0.6061 0.9078 0.6235	Now it is not at all obvious that our endless series of
+0.1262 0.6279 0.9053 0.6483	concentric spheres does form part of any bigger series,
+0.1262 0.6497 0.9053 0.6701	or that there is any term that comes after every sphere
+0.1261 0.6699 0.9030 0.6923	in it. Hence there is no certainty that points, defined
+0.1262 0.6917 0.5850 0.7137	as the limits of such series, exist.
+0.1748 0.7135 0.9078 0.7340	How is such a difficulty to be overcome? It was first
+0.1286 0.7353 0.9053 0.7574	overcome for irrational numbers, and Whitehead then
+0.1262 0.7573 0.9078 0.7776	showed that it might be dealt with in the same way for
+0.1285 0.7774 0.9055 0.8011	points. The solution will at first sight strike those who
+0.1284 0.7975 0.9081 0.8225	are unfamiliar with it as a mere tour de force; neverthe-
+0.1260 0.8206 0.9080 0.8465	less it is perfectly valid, and really does the trick.
+0.1285 0.8410 0.9128 0.8661	Instead of defining N2 as the limit of the series of
+0.1285 0.8658 0.9079 0.8883	rational numbers whose squares are less than 2, it is

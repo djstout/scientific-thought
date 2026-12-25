@@ -1,0 +1,38 @@
+210 SCIENTIFIC THOUGHT
+sion for the law of gravitation, with respect to any
+admissible frame of reference. So far, however, this is
+merely a conjecture. It might be that gravitation is
+not the expression of a general intrinsic peculiarity in
+the structure of Nature, as a sum total of interconnected
+events. And it might be that, even if this were true,
+the structure is not of the particular kind which is
+expressed by the vanishing of the Modified Tensor.
+Here, as elsewhere, we must carefully distinguish
+between what suggests the theory and what verifies it.
+What suggests that gravitation is an expression of the
+general intrinsic structure of Nature is its universality
+and its peculiarities as compared with other forces.
+What suggests taking the vanishing of the Modified
+Tensor as the expression of this structure is that it is
+the next simplest assumption to make, after the facts
+have proved to be inconsistent with the still more
+special structure which would be indicated by the
+vanishing of the unmodified Tensor. We have now
+to see what verifies the theory thus suggested.
+We know the traditional form of the law of gravita-
+tion, with respect to the nearest approach that we can
+get to Newtonian frames. For a region free from
+matter (approximately for the inside of an exhausted
+bulb) it takes the form of Laplace's Equation
+92V 92V 92V_
+dx* dy2 dz2 ~ °'
+where V stands for the gravitational potential at a point
+in the region, and x, j>, and z are the Cartesian co-
+ordinates of this point with respect to a Newtonian
+frame. There is no doubt that this equation is true
+to a very high degree of approximation. It follows
+that any candidate for the position of the true law of
+gravitation must reduce to something which differs
+very slightly indeed from Laplace's equation, when
+expressed in terms of the nearest approach to a
+Newtonian frame that we can get.

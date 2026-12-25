@@ -1,0 +1,38 @@
+i8o SCIENTIFIC THOUGHT
+experiments to determine inertial mass by the impact
+of bodies, as described in the last chapter. One shall
+be on the platform/, and the other on the platform />2 of
+Chapter IV. These platforms are in uniform rectilinear
+relative motion in a Newtonian frame. The velocity
+of the first with respect to the second, as measured by
+observers on the second, is v12. Let two bodies be
+moving along />, in the direction in which px is itself
+moving relatively to p2. Let their velocities relative
+to />,, as measured by observers on it, be Uj and ut
+respectively, before they hit each other. After they
+have hit, let their velocities with respect to px be W,
+and w1 respectively. Let the observers on px ascribe
+to these bodies the inertial masses M1 and mx respec-
+tively.    As we saw in the last chapter,
+M1Ul + m1u1=M1W1 + mlw1. (i)
+Each body has its own coefficient, which it keeps when
+its velocity is altered by the collision, and which is
+independent of its initial velocity. There is no doubt
+that this is very approximately true under ordinary
+conditions of experiment ; the question is whether it
+can be exactly true, consistently with the Physical
+Principle of Relativity and the kinematics of the
+Special Theory.
+Let the whole experiment be also watched by the
+observers on p2. Let the velocities which they ascribe
+to the bodies relatively to p2 be U2, u2, W2 and w2
+respectively. The Physical Principle of Relativity tells
+us that if equation (i) expresses a genuine law of nature
+in terms of the observations of people on/j, the people
+on p2 must be able to find an equation of precisely the
+same form in terms of their observations on the same
+phenomena. That is, they ought to find that their
+observed relative velocities are connected by an equation
+M2U2 + m2u2=M2W2 + m2w2. (2)
+In this equation M2 and m2 will have to be independent
+of the velocities of the bodies ; for it is obvious that

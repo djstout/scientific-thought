@@ -1,0 +1,40 @@
+0.1466 0.0494 0.1923 0.0654	I92
+0.3482 0.0400 0.7095 0.0618	SCIENTIFIC THOUGHT
+0.1920 0.0746 0.9139 0.1021	Now, just as the passage from Cartesian to Polar
+0.1466 0.0959 0.9135 0.1177	co-ordinates makes this difference in the expression for
+0.1466 0.1205 0.9159 0.1410	the distance between two points on the ordinary geo-
+0.1464 0.1406 0.9090 0.1670	metrical view, so we may expect that the passage from
+0.1463 0.1598 0.9138 0.1857	a Newtonian to a non-Newtonian frame of reference
+0.1466 0.1846 0.9135 0.2051	will make a similar difference to the expression for the
+0.1464 0.2047 0.9137 0.2300	spatio-temporal separation between two events. We
+0.1464 0.2274 0.9137 0.2509	may expect that the expression will still be homo-
+0.1462 0.2464 0.9138 0.2747	geneous and of the second degree in terms of the
+0.1466 0.2703 0.9111 0.2894	differentials of the non-Newtonian co-ordinates and
+0.1465 0.2919 0.9136 0.3157	dates, but that these differentials will no longer have
+0.1442 0.3169 0.4279 0.3329	constant coefficients.
+0.1899 0.3372 0.9135 0.3576	In order to make the next step, let us again revert
+0.1442 0.3574 0.9135 0.3795	to a simple example in ordinary geometry. Let us
+0.1442 0.3794 0.9135 0.3999	confine ourselves to points on a surface, and let us
+0.1442 0.3997 0.9135 0.4216	suppose, to begin with, that this surface is a sphere.
+0.1466 0.4230 0.9135 0.4434	We will suppose that persons confined to the surface
+0.1442 0.4448 0.9135 0.4637	of the sphere are trying to find an expression for the
+0.1466 0.4665 0.9111 0.4855	distance apart of two adjacent points, as measured on
+0.1442 0.4869 0.9159 0.5073	the surface of the sphere. This will of course be that
+0.1466 0.5086 0.9135 0.5291	part of the great circle passing through the two
+0.1466 0.5304 0.9135 0.5509	points, which is included between them. Now the
+0.1442 0.5523 0.9135 0.5727	surface of the sphere could be mapped out into a
+0.1464 0.5701 0.9161 0.5948	network of co-ordinates in innumerable different ways.
+0.1490 0.5945 0.9135 0.6164	We might fix the position of a point by parallels
+0.1463 0.6105 0.9163 0.6401	of latitude and meridians of longitude, as ordinary
+0.1490 0.6381 0.9135 0.6599	Atlases do. Or we might fix it by taking an origin
+0.1466 0.6599 0.9159 0.6802	on the equator and drawing a great circle from here to
+0.1466 0.6802 0.9159 0.7020	the point in question, and noticing the length of this
+0.1466 0.7020 0.9159 0.7238	arc and the angle that it makes with the equator.
+0.1490 0.7238 0.9159 0.7442	Again we might take the equator and some meridian
+0.1466 0.7455 0.9159 0.7660	of longitude as a pair of mutually normal axes and
+0.1464 0.7643 0.9162 0.7906	define the position of a point by the arcs of the two
+0.1489 0.7860 0.9184 0.8108	great circles which pass through it and are normal to
+0.1466 0.8096 0.9183 0.8315	the equator and the meridian respectively. The last-
+0.1488 0.8297 0.9185 0.8539	mentioned set of co-ordinates would be analogous to
+0.1514 0.8532 0.9183 0.8736	Cartesians in a plane, and the set mentioned before
+0.1514 0.8764 0.9183 0.8954	would be analogous to plane Polars. We should find

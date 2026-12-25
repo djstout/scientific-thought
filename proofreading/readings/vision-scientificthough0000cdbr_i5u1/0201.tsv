@@ -1,0 +1,40 @@
+0.1608 0.0358 0.7790 0.0583	GENERAL THEORY OF RELATIVITY
+0.7861 0.0436 0.8462 0.0596	I93
+0.0717 0.0712 0.8489 0.0991	that two independent variables were always necessary
+0.0721 0.0945 0.8486 0.1163	to fix the position of a point. And we should find that
+0.0719 0.1159 0.8487 0.1403	the distance between any pair of adjacent points on the
+0.0719 0.1369 0.8487 0.1617	sphere, as measured along the sphere's surface, was
+0.0720 0.1598 0.8487 0.1832	always a homogeneous quadratic function of the small
+0.0721 0.1817 0.8462 0.2049	differences between their corresponding co-ordinates in
+0.0721 0.2048 0.8486 0.2253	any system. So far there is complete analogy with a
+0.0721 0.2267 0.8486 0.2472	plane. But we should find the following very important
+0.0719 0.2469 0.8487 0.2705	difference. In the plane, or in ordinary three dimen-
+0.0721 0.2688 0.8437 0.2907	sional Space, as we saw, we always can find a system
+0.0696 0.2903 0.8463 0.3149	of co-ordinates, viz., Cartesians, in terms of which the
+0.0720 0.3098 0.8463 0.3330	expression for the distance involves no coefficients
+0.0721 0.3341 0.8462 0.3561	other than constants (which can of course always be
+0.0721 0.3561 0.8462 0.3766	reduced to unity by a suitable choice of our units).
+0.0721 0.3779 0.8462 0.3983	On the sphere we should find that it was impossible to
+0.0697 0.3997 0.8462 0.4215	choose any set of co-ordinates for the whole surface, in
+0.0695 0.4183 0.8440 0.4441	terms of which the expression for the distance between
+0.0697 0.4433 0.8462 0.4637	two points involves nothing but constant coefficients.
+0.0720 0.4650 0.8462 0.4856	Always we shall find that one or both of the differentials
+0.0697 0.4868 0.7115 0.5073	is multiplied by a function of the co-ordinates.
+0.1176 0.5073 0.8463 0.5280	This then is an intrinsic difference between spheres
+0.0673 0.5305 0.8438 0.5509	and planes. It is connected with the fact that a sphere
+0.0673 0.5522 0.8462 0.5727	cannot be unfolded into a plane without stretching, as, for
+0.0673 0.5741 0.8462 0.5946	instance, a cone can. We see then that there are at least
+0.0673 0.5945 0.8437 0.6148	two intrinsically different kinds of surface. With both
+0.0673 0.6161 0.8437 0.6366	of them the expression for the distance of two points
+0.0671 0.6361 0.8464 0.6613	measured along the surface will involve non-constant
+0.0646 0.6556 0.8464 0.6829	coefficients, when expressed in terms of some set of co-
+0.0649 0.6817 0.8462 0.7020	ordinates upon the surface. But with the one kind of
+0.0649 0.7034 0.8437 0.7253	surface this will be so, not merely for some, but for all
+0.0601 0.7253 0.8413 0.7456	possible sets of co-ordinates upon the surface. And,
+0.0648 0.7456 0.8463 0.7682	with the other kind, it will be possible to find a set of
+0.0625 0.7674 0.8438 0.7893	co-ordinates on the surface, in terms of which the ex-
+0.0622 0.7886 0.8415 0.8126	pression for the distance of two adjacent points involves
+0.0625 0.8154 0.4615 0.8314	no coefficients but constants.
+0.1106 0.8341 0.8413 0.8547	Let us now leave the points and surfaces of pure
+0.0596 0.8506 0.8417 0.8811	geometry, and apply our results to the events of nature
+0.0598 0.8757 0.8416 0.9010	and their spatio-temporal separations. Just as surfaces

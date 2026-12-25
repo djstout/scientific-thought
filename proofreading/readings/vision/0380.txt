@@ -1,0 +1,39 @@
+372
+SCIENTIFIC THOUGHT
+distance apart, and let there be a bell near A and
+another bell near B. Let the strokes of both bells be
+audible to both observers. We will call them "A's
+bell "(and "B's bell" respectively. - Suppose that A's
+bell rings and that B hears the noise. It may happen
+that B's bell rings at such a date that he hears its stroke
+at the same time as he hears the stroke of A's bell. If
+so, A will hear this stroke of B's bell sensibly later than
+the stroke of his own bell. Call A's sensum of the
+stroke of A's bell a1, A's sensum of the stroke of B's
+bell am, B's sensum of the stroke of A's bell bø, and
+B's sensum of the stroke of B's bell bB. Then by
+definition we have:
+(I) a, is neutrally contemporary with b1;
+(2) a„ is neutrally contemporary with bB;
+and, by the terms of the experiment, we have
+(3) bB is sensibly contemporary with b1.
+Under these circumstances we should find that
+(4) an is sensibly later than a1.
+Now, if neutral simultaneity be just an extended
+application of sensible simultaneity, we should expect
+that (2) and (3) would together imply that as is neutrally
+contemporary with b4. Combining this with (r), we
+should expect to find that a and as were sensibly
+simultaneous. But this contradicts the fact stated in
+(4). In fact, if we determine neutral simultaneity in
+this way, we shall find that two sensa in the same
+sense-history can be neutrally simultaneous respectively
+with two sensa in another sense-history, which are
+sensibly simultaneous with each other; and yet the
+first pair of sensa are not sensibly simultaneous with
+each other, but are sensibly successive. Thus neutral
+simultaneity, determined by this method, cannot be a
+mere extension of sensible simultaneity. This can
+only be got over if we admit that, when two people
+"hear the same noise," the auditory sensum of the one
+who is nearer the source is neutrally earlier than that

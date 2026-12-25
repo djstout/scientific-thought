@@ -1,0 +1,39 @@
+196 SCIENTIFIC THOUGHT
+makes the total spatio-temporal separation a maximum.
+If the particle moved in any other course, or with a
+non-uniform velocity, the total spatio-temporal separa-
+tion would be less than it is when it moves uniformly
+in a straight line.
+Now the fact that the total separation between remote
+events in the history of this particle is a maximum is
+an intrinsic fact about the history of the particle. It
+depends in no way on the frame of reference which is
+chosen for placing and dating the events. We have
+thus got to something about the motion of the particle
+which is independent of frames of reference. Now
+refer the particle to any other frame you like. The
+characteristics of the new frame are completely summed
+up in the ten g's which appear in the expression for
+the spatio-temporal separation of two adjacent events
+in terms of the spatial and temporal parameters of this
+frame. We have therefore simply to express the fact
+that the integral of the expression (9) has a stationary
+value for the course which the particle actually takes
+with respect to this frame. This can easily be done
+by the Calculus of Variations. As a result a set of
+four second-order differential equations emerges. These
+are the equations of motion in any frame whatever for
+a particle which is under the action of no forces in a
+Newtonian frame.
+Now, as we saw in last chapter, the change from a
+Newtonian to a non-Newtonian frame of reference in-
+volves the introduction of non-Newtonian forces. These
+forces are completely determined by the nature of the
+non-Newtonian frame chosen. Again, as we have seen,
+the nature of the frame is completely determined by
+the ten gs which appear in the expression for the
+spatio-temporal separation in terms of the parameters
+of the frame. Thus there is complete correlation between
+the g's which characterise the frame, and the non-
+Newtonian forces which people who used this frame
+would observe to act on particles. Thus, if all forces

@@ -1,0 +1,40 @@
+I68
+SCIENTIFIC THOUGHT
+without referring to the particular motion of some definite
+body in some definite system of other bodies. It is
+then convenient to use the term force for the effect of
+any such system on a hypotheticai particle of unit mass.
+When we pass from general statements to some definite
+problem the notion of force becomes useless and drops
+out. Now many, though by no means all, material
+systems which affect the motions of a body also cause
+feelings of strain in our own bodies. That is why force
+does not appear to us as a mere mathematical parameter,
+although this is the position that it actually comes to
+occupy in the treatment of concrete problems. Lastly,
+material systems which affect the motions of bodies do
+also produce other measurable effects, such as balancing
+weights on strings over pulleys, or stretching spring-
+balances. The first and second laws are really state-
+ments about the observed relations between these latter
+effects of material systems and their effects in modifying
+the motions of bodies.
+We have now cleared up the notion of force, so far
+as it is common to the first and second of the traditional
+laws of motion. But the second law involves another
+concept, viz., that of mass, and this we must now discuss.
+The momentum of a body is defined as the product of
+its velocity by its mass. All that we need say at present
+about its velocity is that its magnitude and direction
+must be determined with reference to a suitable set of
+material axes, such as those given by the fixed stars,
+and a suitable physical time-measurer, such as an
+ordinary pendulum.
+The factor of mass actually enters into the traditional
+Mechanics in two quite different ways ; and it is simply
+a strange coincidence that the two kinds of mass are
+proportional to each other, so that, by a suitable choice
+of units, the two masses of a body have the same
+measure. We may call the two kinds of mass gravita-
+tional and inertial respectively. The first is the mass
+that is mentioned in the law of gravitation, the second

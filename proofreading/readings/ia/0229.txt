@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 221
+two laws of motion for non-Newtonian frames, provided
+we will introduce appropriate non-Newtonian forces
+with each non-Newtonian frame. These forces will be
+peculiar in that (a) they act on all particles referred to
+the frame, and are in general functions of the position
+and date of an event in the frame ; (If) they depend on
+no property of the particle except its inertial mass ; and
+(c) they do not in general obey Newton's third law,
+unless concealed particles be assumed ad hoc to carry
+the reaction. In the first two of these respects they
+resemble the Newtonian force of gravitation. (23)
+According to Newton's first law a particle under the
+action of no force rests or moves uniformly in a
+straight line with respect to a Newtonian frame. This
+is equivalent to saying that the total spatio-temporal
+separation between any two remote events in its history
+is either greater or less than it would be for all other
+possible ways in which the history of the particle might
+unfold itself between these two events. (24) The spatio-
+temporal separation between two adjacent events (unlike
+the spatial and the temporal separations) is independent
+of the frame of reference, though it depends on the
+intrinsic structure of the region in which the events
+happen, and this in turn determines the set of frames
+which can be used for mapping out this part of the
+history of Nature. Its particular expression, in terms of
+co-ordinates and dates, of course varies with the particular
+member of the whole set of admissible frames which
+is used. Thus, the fact that the total spatio-temporal
+separation between a pair of remote events is a maxi-
+mum or minimum is independent of frames, though the
+particular course for which the total separation is in fact
+stationary differs according to the intrinsic structure of
+the region in which the events are contained. (25) The
+particular conditions which must hold if the total spatio-
+temporal separation is to be a maximum or minimum
+can be stated in a form which applies equally to all struc-
+tures and all frames. The four equations which sum

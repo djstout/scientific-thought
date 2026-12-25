@@ -1,0 +1,39 @@
+FIRST THEORY OF RELATIVITY 145
+two methods lead to the same measure for the same
+body (assuming that clocks have been standardised on
+the two platforms by the principles laid down earlier
+in the chapter) if and only if the two platforms be at
+rest relatively to each other. If the two platforms be
+in uniform rectilinear relative motion, the two methods
+do not lead to the same measure for the same body.
+The two measures are then connected with each other
+and with the measured relative velocity by the Lorentz-
+Fitzgerald formula. It will be noticed — and this is
+very important — that the indirect method of measuring
+length necessarily involves a reference to time, since we
+measure the distance between those two points which
+the two ends of the moving body are judged to face
+simultaneously. Whether the direct method of measure-
+ment also implicitly involves a reference to time we
+will not discuss at present, though we shall have to
+do so later.
+(2) There is a direct and an indirect way of
+measuring the time that elapses between two successive
+events which happen at the same point on a platform.
+The former can only be applied by observers who are
+and remain at this place on the platform, and it con-
+sists of the familiar process of noting how far the
+hands of the clock there have turned between the two
+events. When the two events happen on a body which
+is moving relatively to the observer this method cannot
+be used. What has to be done then is for two observers
+to note the readings of their clocks when the first event
+happens opposite to one and the second event happens
+opposite to the other. The difference between the
+readings of these two separated clocks is then taken
+as the measure of the time-lapse between the two events
+on the moving body. These two methods lead to the
+same measure for the time-lapse between the same pair
+of events (assuming that both sets of clocks have been
+standardised by the principles already laid down) if
+and only if the two platforms be at rest relatively

@@ -1,0 +1,39 @@
+FIRST THEORY OF RELATIVITY 129
+It is thus absolutely necessary to have some criterion
+of sameness of rate and sameness of zero which can be
+applied to widely separated clocks whilst they remain
+in situ. The only method that seems possible is that
+of signals which travel from one to the other. Let a
+signal be sent out from clock A when this marks tA and
+received at clock B when this marks tB. Let another
+be sent out when the first clock marks t'A and received
+when the second marks f B. If it is found that t' A—tA =
+t\—tm we say that the two clocks are going at the same
+rate. Again, if a signal leaves A at /.,, reaches B when
+the clock there marks tn, is immediately reflected back
+to A, and reaches there when the local clock marks
+t' A, it seems reasonable to conclude that the zeros of
+the two clocks agree, provided that tB = \(tA + t' A). This
+would obviously be the right criterion to adopt on the
+Absolute Theory, provided the platform were at rest
+in the ether. But, we have seen, whether the platform
+be at rest in the ether or not, there is no observable
+phenomenon by which the observers on it can detect
+its absolute motion or rest. Hence, in any case, they
+are forced to use this criterion faute de mieux. More-
+over, with this criterion and with it alone, the observers
+on the platform will find the same value for the velocity
+of light relative to the platform whether they measure
+it by observations all made with a single clock in one
+place, or by observations made with two different clocks
+in two different places. We can easily show this, as
+follows : We have seen that the velocity of light, as
+determined by observations with a single clock, is found
+to have the same value c, no matter what may be the
+velocity of the platform through the ether. Now let
+the clock B be put where the mirror Mx was in the
+Michelson-Morley experiment. Let a flash leave the
+source (where the clock A is) when this clock marks O,
+reach the clock B when this marks tB, be immediately
+reflected back, and reach A again when this marks t' A.
+Then, if the two clocks have been set by our criterion,

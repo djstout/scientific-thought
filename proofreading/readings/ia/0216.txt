@@ -1,0 +1,39 @@
+208 SCIENTIFIC THOUGHT
+of Nature, as a sum total of events. Other Newtonian
+forces, which act in one place and not in others, or
+at one time and not at another, or on one kind of
+matter and not on another, are in a different situation,
+and may be compared to the fires at various places
+on the sphere in our geometrical example.
+We are going to see then, whether we can account
+for the gravitational forces, which are present in all
+Newtonian frames, by the assumption that the events
+of Nature form an interconnected manifold of such an
+intrinsic structure that no frame of reference can be
+found, in respect to which the expression for the spatio-
+temporal separation of two adjacent events accurately
+takes the form (8) with constant coefficients.
+Now we have so far distinguished two kinds of
+surfaces in ordinary space. With one of them (such
+as the plane; the cone, the cylinder, etc.) it was
+possible to find a system of co-ordinates on the surface,
+in terms of which the expression for the spatial separa-
+tion of two adjacent points, as measured along the
+surface, contains only constant coefficients. The sign
+of this was the vanishing of the Riemann-Christoffel
+Tensor. The more familiar criterion is that such
+surfaces are either planes or can be unfolded without
+distortion or stretching into planes. In the other kind
+of surface this condition is not fulfilled. We gave
+the sphere as an example. We agree then that the
+universality and other peculiarities of gravitation suggest
+that the structure of Nature, as a sum total of events,
+is not formally analogous to that of surfaces of the
+first kind, i.e., we shall henceforth [reject the view that
+the intrinsic structure of Nature is such that the
+Riemann-Christoffel Tensor vanishes for all frames of
+reference within Nature. Does Nature then impose
+no general condition on possible frames of reference
+except this negative one?
+If we return once more to elementary geometry we
+shall see that the surfaces for which the expression for

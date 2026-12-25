@@ -1,0 +1,39 @@
+198
+SCIENTIFIC THOUGHT
+axes. We saw that the observers who use this frame
+will ascribe a non-Newtonian attraction from the particle
+to the origin of amount mrw. The non-Newtonian
+potential required to produce this force is }mrw, since
+av
+F.=- дv
+by definition, and F,= -mru* in this case.
+Now let us consider what will be the expression for
+the separation of two adjacent events in terms of the
+new frame. In terms of the original Newtonian frame
+it is, of course, ởdt-dx-dy. It is easy to show that
+it will be (2-0)dt-dę—dn* + 2wndędt-2wędndt in
+terms of the new frame. Thus the new frame is
+characterised by the following values for the six g's
+which are needed when we confine ourselves to a two
+dimensional space, as we are doing in this example:—
+Stt=2- wr; 8g=8m=-I; g÷t = 2wn; önt = - 2wg;
+8ịn=O. If we ascribe to the non-Newtonian force a
+potential - }mgtt, we shall account for the observable
+facts, since - 3r(-*mg,) - - mur, and the observed
+non-Newtonian force is - mur. Thus we see that &tt
+which, from the point of view of observers on the
+Newtonian frame, is merely one of the coefficients
+that characterise the special non-Newtonian frame used
+by the other observers, is, from the point of view of
+the non-Newtonian observers themselves, the potential
+of a force which acts on all particles with respect to their
+frame.
+So far we have confined ourselves to the case of a
+particle which is under the action of no Newtonian
+force, and we have derived the equations of motion for
+such a particle under the action of the non-Newtonian
+forces to which it will be subjected when referred to a
+non-Newtonian frame. But of course most particles,
+if not all, are,at some time at least in their history,
+under the action of Newtonian forces, and do not move
+uniformly or in straight lines with respect to Newtonian

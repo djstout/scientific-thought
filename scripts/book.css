@@ -1049,3 +1049,36 @@ p.point .item-num {
 p.point { text-indent: -2em; margin-left: 3.2em; }
 p.point .item-num { min-width: 2em; }
 p.point.sub { margin-left: 5.2em; }
+
+/* Broad's equations (scripts/formula.py): displayed on a line of their own, a number at the right */
+p.equation {
+  text-indent: 0;
+  text-align: center;
+  margin: 0.6em 0;
+  line-height: 1.6;
+  position: relative;
+  padding: 0 2.6em;
+}
+p.equation.cont { margin-top: -0.3em; }
+p.equation .eqno {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-style: normal;
+}
+span.math { white-space: nowrap; }
+span.frac {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+  font-size: 92%;
+  margin: 0 0.1em;
+}
+span.frac > span.num, span.frac > span.den { display: block; padding: 0 0.15em; line-height: 1.15; }
+span.frac > span.den { border-top: 0.06em solid currentColor; }
+span.sqrt { white-space: nowrap; }
+span.sqrt > span.radix { font-size: 120%; vertical-align: -0.05em; }
+span.sqrt > span.radicand { display: inline-block; border-top: 0.06em solid currentColor; padding: 0.05em 0.1em 0; vertical-align: middle; }
+span.big { font-size: 160%; vertical-align: -0.12em; line-height: 0.8; font-weight: 300; }
+span.mtext { font-style: normal; }

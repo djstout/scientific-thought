@@ -1,0 +1,40 @@
+218
+SCIENTIFIC THOUGHT
+(II) Suppose now that we take a set of frames, whose
+clocks are set in the same way as those of the funda-
+mental frame just described, and which only differ from
+it and from each other in that they move with various
+uniform velocities in the same straight line with respect
+to the fundamental frame. On traditional views about
+the measurement of space and time the measured time-
+lapse between any pair of events should be the same
+with respect to all these frames, and should be inde-
+pendent of their spatial separation and of the relative
+velocities of the two frames. The spatial separations
+should have different measured values in terms of any
+two frames of the set, and they should depend on the
+time-lapse and the relative velocities; but they should
+depend on nothing else, and the connexion between
+them should be of a very simple form. If this be
+so, the measured velocity of anything that moves with
+respect to the various frames should be different for
+each frame. (12) But very accurate experiments, which
+would be quite capable of detecting these expected
+differences in the measured velocity of light with
+respect to a pair of such frames, fail to show any
+sign of difference. Hence the traditional views about
+the measurement of time and space must be revised,
+or some purely physical explanation must be found
+for this discrepancy between theory and observation.
+(13) No plausible physical explanation can be found, .
+which does not conflict with other well-established
+physical results. Hence the traditional views about the
+measurement of space and time must be revised. (14)
+The transformation equations of the Special Theory
+of Relativity express the relations which must hold
+between the measured distances and the measured time-
+lapses of apair of events with respect to any two frames
+of this set, if the measured velocity of light with respect
+to all these frames is to be the same. They must
+therefore be accepted. (15) According to these trans-
+formation equations the measured time-lapses between

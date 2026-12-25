@@ -1,0 +1,41 @@
+0.1535 0.0116 0.2038 0.0291	174
+0.3549 0.0058 0.7146 0.0247	SCIENTIFIC THOUGHT
+0.1509 0.0411 0.9187 0.0653	the ring has no acceleration along the instantaneous
+0.1535 0.0640 0.9209 0.0843	direction of this spoke. Along the instantaneous
+0.1535 0.0841 0.9185 0.1047	direction of the normal to it, it has an acceleration
+0.1559 0.1060 0.9209 0.1279	2xw. It is therefore acted upon by a Newtonian force
+0.1535 0.1278 0.9209 0.1497	(viz., the pressure of the spoke pushing it from behind)
+0.1535 0.1496 0.9209 0.1701	of amountP=2mxw. How will this appear to people
+0.1559 0.1700 0.9209 0.1919	who rotate with the wheel? Relatively to their axes,
+0.1559 0.1932 0.9233 0.2137	the particle will move along the X-axis with an accelera-
+0.1559 0.2150 0.9209 0.2369	tion x, whilst it will have no velocity or acceleration
+0.1559 0.2368 0.9257 0.2573	along the Y-axis. They will therefore have to say (if
+0.1559 0.2587 0.9257 0.2791	they want to keep the form of the first two laws of
+0.1583 0.2791 0.9233 0.2995	motion) that the ring is repelled from the origin with a
+0.1557 0.2946 0.9235 0.3214	force mx. And it is easy to show that the intensity
+0.1559 0.3212 0.9233 0.3431	of this must be mxw, ie., it will be a force varying
+0.1559 0.3430 0.9257 0.3650	directly with the distance of the particle from the origin.
+0.1583 0.3663 0.9257 0.3868	On the other hand, they will have to say that there is
+0.1583 0.3866 0.9233 0.4070	no resultant force acting on the ring in the direction
+0.1581 0.4038 0.9260 0.4300	of their Y-axis. For the ring keeps all the time to the
+0.1607 0.4302 0.9257 0.4506	X-axis. But, if they measured, they might be expected
+0.1607 0.4519 0.9281 0.4709	actually to find the pressure P acting from the spoke
+0.1583 0.4723 0.9281 0.4927	to the ring. How would they get over this? They
+0.1607 0.4941 0.9281 0.5145	would say : " The spoke attracts the ring with a force
+0.1607 0.5159 0.9281 0.5364	equal to P, and this just balances the pressure of the
+0.1602 0.5361 0.4563 0.5601	spoke on the ring."
+0.4700 0.5377 0.9305 0.5582	Thus by assuming a repulsive
+0.1604 0.5548 0.9308 0.5822	force from the origin, varying directly with the distance,
+0.1607 0.5799 0.9329 0.6018	and an attractive force between the ring and the spoke,
+0.1631 0.6017 0.9305 0.6236	varying directly with the velocity along the spoke, they
+0.1631 0.6235 0.9329 0.6410	could reconcile the form of the first two laws with their
+0.1631 0.6453 0.9329 0.6642	non-Newtonian frame of reference. This latter force
+0.1655 0.6657 0.9305 0.6875	would indeed be of a curious kind, for particles would
+0.1655 0.6890 0.9329 0.7078	be attracted by the side of the spoke that faced the
+0.1655 0.7091 0.9329 0.7327	direction of rotation and repelled by the other fäce, but
+0.1654 0.7309 0.9353 0.7530	they could deal with this by something like a "two-
+0.1653 0.7510 0.3550 0.7723	fluid theory."
+0.2109 0.7746 0.9353 0.7967	In these two examples we have only partially departed
+0.1655 0.7964 0.9329 0.8169	from a Newtonian frame of reference. We have taken
+0.1677 0.8159 0.9379 0.8404	non-Newtonian axes but have kept to a Newtonian clock.
+0.1703 0.8400 0.9376 0.8605	It is obvious that, if we kept Newtonian axes but took a

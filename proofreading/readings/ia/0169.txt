@@ -1,0 +1,39 @@
+TRADITIONAL KINETICS 161
+be a substantial statement, the following conditions
+must be fulfilled. We must, in certain cases at least,
+be able to know whether a body is or is not acted on
+by forces, independently of knowing whether that body
+is in fact moving uniformly in a straight line in the
+sense defined above. For the first law says that, under
+the action of no forces, bodies rest or move uniformly
+in straight lines. If this be an experimental fact about
+nature it must be based on observing bodies which were
+known to be under the action of no forces, and finding
+that they always rested or moved in straight lines with
+respect to the fixed stars with a velocity which is uniform,
+as judged by some standard process, corrected, if
+necessary, in the way discussed above. We must
+therefore ask : What do we mean by force, and can
+we ever tell, apart from the laws of motion, whether
+forces are acting on a body or not?
+To answer this question we shall need to take account
+of the second law of motion as well as the first. Many
+eminent men have held that the notion of force is need-
+less and useless in Mechanics. Their view is that the
+so-called second law of motion is not the expression
+of an experimental fact, but is simply a definition of
+force; so that, wherever the latter word occurs in
+Mechanics, we can substitute for it the definition given
+in the second law. Now, the second law may be put
+in the form that the rate of change of momentum of
+a particle at any moment in a given direction is equal
+to the force which is acting on the particle at that
+moment in that direction. "Direction" of course
+involves a tacit reference to some set of axes, and
+" rate of change " involves a reference to some standard
+process for time measurement. These may be taken to
+be the same as those which have already been fixed
+upon in discussing the first law. Now, we might regard
+the second law in two different ways : (i) We might
+suppose that we already know what we mean by force,
+and already have a method of measuring its magnitude

@@ -1,0 +1,37 @@
+C32 SCIENTIFIC THOUGHT
+In general, if the clock at B marks /„, and the measured
+distance of B from the source in the direction of motion
+of the platform be denoted by xm the physical time-lapse
+corresponding to the reading tB is given by the equation
+sM*+?) <■>
+i —
+c~
+We see then, that if clocks be dotted about a platform
+which is moving through the ether with uniform velocity
+in a straight line, and if these clocks be standardised by
+means of light signals, and we want to pass from the
+readings of any clock to the corresponding physical
+time-lapse, we must not merely divide the reading by
+s/ v*
+i — — . Before doing this we must add to the reading
+a quantity —^, where xH is the measured distance from
+the standard clock to the given clock, in the direction of
+motion of the platform. Not only are all the clocks
+slow, in the sense that they all take more than an hour
+of physical time to make a complete rotation ; in addi-
+tion to this the hands of the various clocks are pushed
+back from the very start by amounts which increase the
+further they are away from the standard clock in the
+direction of motion of the platform. Clock-readings,
+like tBi are called Local Times, because they vary with
+the position of the clocks on the platform, even when
+the absolute time is the same.
+It is usual, for convenience, to denote the fraction
+i
+I — ~2 by k. We can then say that the Lorentz-
+Fitzgerald Contraction means that a measured length
+x in the direction of motion of the platform represents a
+physical length of only x\k. And the equation just
+reached tells us that the absolute time is connected with
+the local time of a clock on a moving platform by the
+formula t=k(ta + vxj^ (l)

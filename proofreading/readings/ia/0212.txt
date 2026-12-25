@@ -1,0 +1,40 @@
+204
+SCIENTIFIC THOUGHT
+intrinsic structure of Nature is such that the spatio-
+temporal separation of a pair of adjacent events can
+take the Newtonian form always and everywhere. We
+shall then have to hold that this fact is disguised from
+us by the presence of forces in Nature, which appear
+in every frame we choose. This is a little like Swift's
+view that the English Government always chose admir-
+able bishops for Ireland, but unfortunately they were
+always stopped on Hounslow Heath by highwaymen,
+who exchanged clothes with them and travelled on in
+their coaches. Or (b) we might hold that Nature is so
+constituted that no frame can be found with respect
+to which the separation takes this simple form. We
+might then try to explain the forces, which are found
+in all frames, by reference to the intrinsic peculiarity
+of structure in Nature, which prevents the separation
+from being expressed in this simple way.
+Before attempting to decide between these two
+alternatives for the dynamical case, I will, as usual,
+illustrate their precise meaning by
+a geometrical example. Suppose
+people were confined to the sur-
+face of a sphere, and that they
+took as axes a pair of mutually
+normal great circles. The co-
+ordinates of any point P on the
+sphere are to be the arcs of the
+two great c.ircles through it which
+are normal to these two axes respectively. The figure
+above will illustrate the arrangement.
+If they measured the arcs OP, P;« and Pn, and
+found their lengths to be r, x and y respectively they
+would find that r2 is not equal to x*+y*, as it would be
+if the square of the spatial separation for adjacent points
+on a sphere were of the form dxt + dy*. But, if they were
+specially wedded to the view that the spatial separation
+must take this form, they could get over the difficulty
+by assuming that there are forces of suitable magni-

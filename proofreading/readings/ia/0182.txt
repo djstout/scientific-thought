@@ -1,0 +1,39 @@
+174 SCIENTIFIC THOUGHT
+the ring has no acceleration along the instantaneous
+direction of this spoke. Along the instantaneous
+direction of the normal to it, it has an acceleration
+2.1V0. It is therefore acted upon by a Newtonian force
+(viz., the pressure of the spoke pushing it from behind)
+of amount P = 2mxa>. How will this appear to people
+who rotate with the wheel? Relatively to their axes,
+the particle will move along the X-axis with an accelera-
+tion .r, whilst it will have no velocity or acceleration
+along the Y-axis. They will therefore have to say (if
+they want to keep the form of the first two laws of
+motion) that the ring is repelled from the origin with a
+force mx. And it is easy to show that the intensity
+of this must be ;/mo2, i.e., it will be a force varying
+directly with the distance of the particle from the origin.
+On the other hand, they will have to say that there is
+no resultant force acting on the ring in the direction
+of their Y-axis. For the ring keeps all the time to the
+X-axis. But, if they measured, they might be expected
+actually to find the pressure P acting from the spoke
+to the ring. How would they get over this? They
+would say : "The spoke attracts the ring with a force
+equal to P, and this just balances the pressure of the
+spoke on the ring." Thus by assuming a repulsive
+force from the origin, varying directly with the distance,
+and an attractive force between the ring and the spoke,
+varying directly with the velocity along the spoke, they
+could reconcile the form of the first two laws with their
+non-Newtonian frame of reference. This latter force
+would indeed be of a curious kind, for particles would
+be attracted by the side of the spoke that faced the
+direction of rotation and repelled by the other face, but
+they could deal with this by something like a "two-
+fluid theory."
+In these two examples we have only partially departed
+from a Newtonian frame of reference. We have taken
+non-Newtonian axes but have kept to a Newtonian clock.
+It is obvious that, if we kept Newtonian axes but took a

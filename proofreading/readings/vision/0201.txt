@@ -1,0 +1,40 @@
+GENERAL THEORY OF RELATIVITY 193
+that two independent variables were always necessary
+to fix the position of a point. And we should find that
+the distance between any pair of adjacent points on the
+sphere, as measured along the sphere's surface, was
+always a homogeneous quadratic function of the small
+differences between their corresponding co-ordinates in
+any system. So far there is complete analogy with a
+plane. But we should find the following very important
+difference. In the plane, or in ordinary three dimen-
+sional Space, as we saw, we always can find a system
+of co-ordinates, viz., Cartesians, in terms of which the
+expression for the distance involves no coefficients
+other than constants (which can of course always be
+reduced to unity by a suitable choice of our units).
+On the sphere we should find that it was impossible to
+choose any set of co-ordinates for the whole surface, in
+terms of which the expression for the distance between
+two points involves nothing but constant coefficients.
+Always we shall find that one or both of the differentials
+is multiplied by a function of the co-ordinates.
+This then is an intrinsic difference between spheres
+and planes. It is connected with the fact that a sphere
+cannot be unfolded into a plane without stretching, as, for
+instance, a cone can.
+We see then that there are at least
+two intrinsically different kinds of surface. With both
+of them the expression for the distance of two points
+measured along the surface will involve non-constant
+coefficients, when expressed in terms of some set of co-
+ordinates upon the surface. But with the one kind of
+surface this will be so, not merely for some, but for all
+possible sets of co-ordinates upon the surface. And,
+with the other kind, it will be possible to find a set of
+co-ordinates on the surface, in terms of which the ex-
+pression for the distance of two adjacent points involves
+no coefficients but constants.
+Let us now leave the points and surfaces of pure
+geometry, and apply our results to the events of nature
+and their spatio-temporal separations. Just as surfaces

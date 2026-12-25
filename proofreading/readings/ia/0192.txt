@@ -1,0 +1,39 @@
+184 SCIENTIFIC THOUGHT
+relative motion, but neither of them need, for that reason,
+be Newtonian. E.g., if their clocks were non-Newtonian
+(e.g., were water-tanks, as in a previous example) both
+these platforms would have accelerated rectilinear
+motions in a Newtonian frame, and therefore neither
+of them would be a Newtonian set of axes. Again,
+suppose that px and pa were attached at different
+distances from the centre to the same spoke of a wheel
+which rotated uniformly in a Newtonian frame. There
+would be no relative motion between them, but neither
+of them would be Newtonian axes. So the "speciality"
+of the Special Theory is that it is wholly concerned
+with Newtonian frames ; and this not only restricts
+the transformations to uniform rectilinear relative
+motion, but imposes a further condition, in virtue
+of which one at least of the set is known to be
+Newtonian.
+How does this limitation show itself? The funda-
+mental fact on which the kinematic transformations
+of the Special Theory was based was that light was
+found to travel with the same velocity, and in a
+straight line, relative to all the observers, although
+they were in motion relatively to each other. It is
+quite obvious that, if observers had chosen the spokes
+of a rotating wheel as their axes, they would not have
+found that light travelled in straight, lines with respect
+to them. And, if they had taken as their time-measurer
+some process which was not isochronous as compared
+with a Newtonian clock, they would not have found
+the velocity of light to be uniform, even though they/
+had used the fixed stars as their axes. A Newtonian
+frame may then be defined in one of two alternative
+ways : (i) It is a set of axes and a physical time-
+measurer with respect to which light in a homogeneous
+medium travels with a uniform rectilinear velocity.
+Or (2) it is a set of axes and a time-measurer with
+respect to which a particle, under the action of no
+resultant force, rests or moves uniformly in a straight

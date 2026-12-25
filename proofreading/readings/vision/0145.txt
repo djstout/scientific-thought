@@ -1,0 +1,35 @@
+FIRST THEORY OF RELATIVITY
+I37
+and=k+214) = k2(22+v,t2),
+where xy and t are the measured co-ordinate and the
+clock-reading on pı which correspond to physical
+distance x and absolute time-lapse t respectively,
+whilst x, and tzare the measured co-ordinate and clock-
+reading that correspond on P2 to the same physical
+quantities.
+From these equations we can at once
+show that
+4,= ki,kis(I-",42) (ts+%203-U,
+I-"V2
+2
+- ki,kio( I- 3,2) (1s+"slg)
+by (3).
+Now it is easy to prove that ka =k,ks(I-3,22); whence
+4, = kiz (tz + "spt).
+(4)
+In the same way we can prove that
+(5)
+These equations are absolutely symmetrical as between
+t, and tø x, and xz For it follows from them that
+and
+x2=k21(x1-U241).
+Butk21=k1 and 021 =- V12 whence
+tg = k12(4,+"1271)
+(4')
+and
+(51)
+which are of precisely the same form as (4) and(5)
+respectively.
+We have thus eliminated almost the last trace of
+anything "absolute" and unobservable. Our equations
+K

@@ -1,0 +1,39 @@
+0.1708 0.0450 0.8861 0.0625	GENERAL THEORY OF RELATIVITY 2II
+0.1287 0.0813 0.8861 0.0989	Now the Modified Riemann-Christoffel Tensor is
+0.0792 0.1046 0.8886 0.1235	an expression involving second order differential co-
+0.0791 0.1248 0.8863 0.1480	efficients of the g's for a frame, with respect to the co-
+0.0791 0.1457 0.8863 0.1672	ordinates and dates of an event as referred to this frame.
+0.0792 0.1700 0.8861 0.1904	So far there is a formal analogy between it and the
+0.0767 0.1904 0.8861 0.2122	left-hand side of Laplace's Equation, if the g's be re-
+0.0792 0.2136 0.8837 0.2341	garded as analogous to Laplace's V. The right-hand
+0.0792 0.2353 0.8861 0.2558	side is o in both cases. Now Laplace's V is a potential,
+0.0792 0.2586 0.8837 0.2777	and we have already seen the close analogy between
+0.0767 0.2805 0.8837 0.2994	the g's of a frame and the potentials of the forces which
+0.0767 0.3023 0.8861 0.3212	act on particles when referred to that frame. The
+0.0792 0.3227 0.8837 0.3445	only question that remains then, is the following: Can
+0.0792 0.3444 0.8837 0.3664	we find a set of ten functions guu of the Newtonian
+0.0767 0.3677 0.8861 0.3881	co-ordinates and clock-readings, which (a) when sub-
+0.0767 0.3895 0.8861 0.4099	stituted in the expression for the Modified Tensor
+0.0792 0.4113 0.8861 0.4318	make it equal to o, and (b) differ so little from the
+0.0792 0.4346 0.8837 0.4550	gravitational potentials of the ordinary Newtonian
+0.0767 0.4563 0.8837 0.4754	theory that the difference could only have been detected
+0.0792 0.4782 0.8837 0.4985	by very special methods, and when there was a very
+0.0767 0.5000 0.8837 0.5204	special reason for looking for it? If so, we may
+0.0792 0.5217 0.8837 0.5422	reasonably suppose that gravitation is an expression
+0.0792 0.5436 0.8861 0.5610	of the fact that Nature has a kind of intrinsic structure
+0.0767 0.5654 0.8886 0.5858	formally analogous to that of the sphere, and that
+0.0792 0.5886 0.8861 0.6091	the formula obtained by equating the Modified Tensor
+0.0792 0.6103 0.8861 0.6308	to o is the true form of the law of gravitation. The
+0.0792 0.6323 0.8861 0.6512	answer to this question is in the affirmative; and so
+0.0792 0.6540 0.8837 0.6744	we may take it that the vanishing of the Modified
+0.0817 0.6759 0.8861 0.6962	Tensor is the true form of the law of gravitation for
+0.0792 0.6977 0.4505 0.7181	a region empty of matter.
+0.1262 0.7209 0.8861 0.7398	There is one point which must be mentioned here.
+0.0817 0.7413 0.8911 0.7587	We are accustomed to think of the traditional law of
+0.0792 0.7631 0.8861 0.7835	gravitation in the form that two particles attract each
+0.0792 0.7863 0.8861 0.8052	other with a force proportional to their masses and
+0.0767 0.8080 0.8861 0.8285	inversely proportional to the square of the distance
+0.0817 0.8299 0.8861 0.8504	between them. And we are wont to regard Laplace's
+0.0815 0.8485 0.8863 0.8716	differential equation as a rather recondite mathematical
+0.0817 0.8734 0.8886 0.8939	deduction from this. In the Relativity theory of gravi-
+0.0817 0.8953 0.8886 0.9158	tation the order is reversed. The law obtained by

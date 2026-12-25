@@ -1,0 +1,43 @@
+0.2615 0.0320 0.6659 0.0494	TRADITIONAL KINETICS
+0.8039 0.0320 0.8547 0.0523	167
+0.0702 0.0682 0.8547 0.0887	so on. Again, when motion is produced by impact or
+0.0678 0.0887 0.8547 0.1106	impeded by friction, it is vital to know the elasticities
+0.0701 0.1091 0.7435 0.1309	of the bodies and the state of their surfaces.
+0.7752 0.1118 0.8577 0.1333	Now,
+0.0702 0.1321 0.8523 0.1541	when we reflect on the special laws of nature which
+0.0701 0.1539 0.8572 0.1764	involve these special properties that vary from one bit
+0.0701 0.1750 0.8549 0.1980	of matter to another, we noticethat force simply acts
+0.0701 0.1975 0.8572 0.2199	as a kind of middle term between the special laws of
+0.0702 0.2208 0.8547 0.2413	nature and the general laws of motion ; and that, except
+0.0702 0.2413 0.8547 0.2616	for convenience of expression, it might be dropped.
+0.0726 0.2631 0.8523 0.2834	You may regard the laws of motion as being expressed
+0.0702 0.2834 0.8547 0.3053	by equations, with force on one side and rate of change
+0.0678 0.3067 0.8547 0.3272	of momentum on the other. You may regard the special
+0.0678 0.3285 0.8523 0.3488	laws of nature as being expressed by equations, with
+0.0678 0.3501 0.8547 0.3707	forces on one side and the special configurations, electric
+0.0678 0.3720 0.8523 0.3939	charges, magnetic properties, etc., of the bodies that you
+0.0678 0.3939 0.5206 0.4142	are dealing with, on the other.
+0.5327 0.3924 0.8547 0.4142	Thus you might just
+0.0678 0.4141 0.8523 0.4360	as well express the facts by a single set of equations,
+0.0678 0.4374 0.8523 0.4579	directly connecting the configurations, charges, etc.,
+0.0678 0.4593 0.8523 0.4797	with the rate of change of momentum, and drop the
+0.0702 0.4811 0.8523 0.5000	mention of force altogether. In practice this is what we
+0.0702 0.5028 0.8523 0.5219	generally do when we get the final equations for solving
+0.0678 0.5247 0.4189 0.5452	any particular problem.
+0.4189 0.5247 0.8523 0.5436	To take a very simple case,
+0.0678 0.5451 0.8547 0.5640	the final set of differential equations for the motion of
+0.0678 0.5668 0.8523 0.5873	a particle in a central orbit contains nothing that stands
+0.0678 0.5887 0.8475 0.6092	for force. They connect the rate of change of momentum
+0.0678 0.6105 0.8547 0.6308	of the particle directly with the mass and distance of
+0.0678 0.6321 0.8523 0.6526	the attracting central body, and with the gravitational
+0.0678 0.6584 0.1961 0.6730	constant.
+0.1186 0.6759 0.8499 0.6978	Why then do we trouble to keep the concept of force,
+0.0674 0.6940 0.8550 0.7205	and why were the laws of Mechanics stated in terms of
+0.0654 0.7194 0.8499 0.7399	it? The main advantage of keeping it is when we want
+0.0654 0.7413 0.8499 0.7632	to make general statements. We want to be able to
+0.0654 0.7631 0.8499 0.7834	state and discuss the general laws of motion, without
+0.0652 0.7840 0.8500 0.8076	reference to any particular cause which produces or
+0.0678 0.8067 0.8475 0.8272	modifies motion. It is then convenient to lump to-
+0.0650 0.8249 0.8527 0.8537	gether every such cause under the common name of
+0.0654 0.8517 0.8499 0.8735	force. Again, we want to be able to state the special
+0.0654 0.8734 0.8499 0.8953	laws of nature (e.f., those of electricity or magnetism),

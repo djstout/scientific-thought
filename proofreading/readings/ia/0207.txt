@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 199
+frames. What are we to say of the equations of motion
+of such particles?
+We have said that a particle under the action of no
+Newtonian force moves in such a way that the total
+separation between two remote events in its history is
+greater than it would be for any other possible way of
+moving. We also said that this property of the actual
+history of the moving particle is independent of the
+particular frame of reference to which it may be referred.
+Before we can get any further we must clear up these
+two statements a little further. We will begin with a
+geometrical analogy.
+Suppose there were two remote points and we were
+told to find the shortest possible path from one to the
+other. The problem would not yet be perfectly deter-
+minate. Possibility is always relative to a set of
+conditions implied or asserted. What would be the
+shortest possible path, relative to one set of conditions,
+would not be so, relative to another set. If we were
+allowed to move from one point to the other on the
+Euclidean plane on which they both lie, the shortest
+possible path would of course be the Euclidean straight
+line joining them. But if we were told that we must
+keep to the surface of a certain sphere on which both
+points are situated, the shortest possible path would be
+along the great circle on this sphere which joins them.
+And a great circle is an intrinsically different kind of
+curve from a Euclidean straight line. Thus the curve
+which is the shortest path between two points depends on
+the intrinsic structure of the region in which the points
+are situated, and to which all paths between them are to
+be confined. Once this intrinsic structure is given, the
+property of being the shortest path between the two
+points is independent of all possible sets of axes which
+might be used for mapping out the region. But, of
+course, the intrinsic character of the region will impose
+certain restrictions on the kind of axes that are possible
+for mapping it out. Similarly, the nature of the move-

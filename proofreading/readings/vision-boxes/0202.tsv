@@ -1,0 +1,38 @@
+0.1262 0.0451 0.1757 0.0610	I94
+0.3391 0.0392 0.7153 0.0568	SCIENTIFIC THOUGHT
+0.1262 0.0770 0.9282 0.0974	may be of two intrinsically different kinds, so nature,
+0.1236 0.0950 0.9284 0.1201	as a sum total of events, might theoretically be of one
+0.1238 0.1205 0.9282 0.1397	kind or another. It might have such an intrinsic
+0.1236 0.1398 0.9284 0.1628	structure that it was always possible to find a frame,
+0.1238 0.1628 0.9307 0.1846	viz., a Newtonian one, with respect to which the spatio-
+0.1238 0.1859 0.9257 0.2064	temporal separation of any pair of events takes the form
+0.3861 0.2151 0.6733 0.2355	čdt—dxz—djz—dz.
+0.1733 0.2500 0.9307 0.2704	On the other hand nature might, like the sphere
+0.1238 0.2717 0.9332 0.2922	in geometry, have such an intrinsic structure that no
+0.1262 0.2936 0.9307 0.3141	possible frame could be found with respect to which
+0.1238 0.3154 0.9332 0.3358	the spatio-temporal separation involved only constant co-
+0.1238 0.3358 0.9332 0.3576	efficients. Now the most general homogeneous quadratic
+0.1262 0.3590 0.9332 0.3795	expression for the spatio-temporal separation of a pair
+0.1262 0.3807 0.9356 0.4012	of adjacent events in terms of any frame is obviously of
+0.1262 0.4040 0.2475 0.4201	the form
+0.1807 0.4608 0.7351 0.4826	+81nd0,dt+gzd0,d0z+gz,d0„dt+g3qd0„dt,
+0.8366 0.4608 0.8837 0.4811	(9)
+0.1287 0.4927 0.9356 0.5147	where 01, z, and Og are the spatial parameters, and t is
+0.1286 0.5145 0.9357 0.5357	the temporal parameter, which one of the events has in
+0.1312 0.5378 0.9356 0.5581	respect to the spatial axes and the clocks of this frame.
+0.1287 0.5596 0.9381 0.5785	Theg's are any functions whatever of these four
+0.1312 0.5799 0.9381 0.6004	variables. Now, if it is to be possible to find a frame
+0.1312 0.6017 0.9356 0.6221	with respect to which the spatio-temporal separation
+0.1287 0.6234 0.9381 0.6439	takes the Newtonian form, these g's cannot be just any
+0.1286 0.6450 0.9358 0.6670	functions. The reducibility to the Newtonian form
+0.1311 0.6671 0.9382 0.6891	imposes certain very general conditions on the g's.
+0.1312 0.6904 0.9381 0.7093	It can be shown that it is possible to find a frame,
+0.1312 0.7121 0.9381 0.7326	with respect to which the spatio-temporal separation
+0.1312 0.7340 0.9381 0.7545	assumes the form with constant coefficients, if and only
+0.1312 0.7544 0.9431 0.7762	if the g's are of such a kind that a certain very com-
+0.1337 0.7776 0.9431 0.7994	plicated function of them, called the Riemann-Christoffel
+0.1383 0.7950 0.9409 0.8221	Tensor, vanishes. To say that the Riemann-Christoffel
+0.1361 0.8227 0.9406 0.8416	Tensor vanishes would therefore be equivalent to saying
+0.1361 0.8444 0.9431 0.8635	that nature, as a system of interconnected events, has
+0.1361 0.8663 0.9406 0.8866	a certain kind of intrinsic structure, which is formally
+0.1361 0.8881 0.9406 0.9085	analogous to that of the plane in Euclidean space and

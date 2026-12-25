@@ -1,0 +1,41 @@
+TRADITIONAL KINETICS
+173
+at rest on a plane with respect to a Newtonian frame
+of reference, i.e., with respect to such axes and such a
+time-measurer as we have hitherto been assuming.
+Suppose that in this plane there lies a wheel, and that
+we take two mutually normal spokes of this wheel as
+our X and Y axes respectively. So long as the wheel
+is at rest, these two spokes and the line through the
+centre of the wheel perpendicular to the plane in which
+it lies, constitute a Newtonian set of axes; and the
+particle is at rest with respect to them. It is therefore
+under the action of no Newtonian forces. Now suppose
+that the wheel is spun with a uniform angular velocity
+w in its own plane. Let us continue to take the two
+spokes as our axes, and the old clock as our time-
+measurer. The resulting frame is, of course, non-
+Newtonian, for it is neither at rest nor in uniform
+rectilinear
+motion with respect to the fixed stars.
+Relatively to this new frame the particle describes a
+circle in the X-Y plane with uniform angular velocity w.
+It therefore has a relative acceleration of amount rw?
+towards the origin. But this can be made compatible
+with the first and second laws if we assume a force of
+this intensity per unit mass attracting the particle to
+the origin. The particle is acted on by no forces with
+respect to the Newtonian frame; it is acted upon by
+an attraction of amount mrw towards the origin with
+respect to the new non-Newtonian frame. Thus the
+first and second laws have been rendered independent
+of special reference to Newtonian frames by the assump-
+tion that force (like position, velocity, etc.) is relative
+to the spatio-temporal frame of reference which is
+used for placing and dating the phenomena under
+consideration.
+(2) Let us now take a slightly more complex case.
+Let us suppose that the particle in question is a friction-
+less ring which can slide along the particular spoke
+of the wheel that is chosen as the X-axis, and that the
+wheel rotates as before. Relative to Newtonian axes

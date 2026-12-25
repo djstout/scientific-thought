@@ -79,6 +79,7 @@ def tokens(lines):
     """Lines of text -> surface tokens, with NL after each line."""
     out = []
     for l in lines:
+        l = re.sub(r"(?<![A-Za-z])['‘’`] ?['‘’`](?![A-Za-z]{2})|(?<=[A-Za-z.,;:!?])['‘’`] ?['‘’`]", '"', l)   # “ read as two single marks
         l = l.replace("¬", "-").replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").replace("ﬃ", "ffi").replace("ﬄ", "ffl")
         out += TOKEN.findall(l)
         out.append(NL)

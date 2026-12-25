@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 213
+thus certain that the kinetic energy of a particle of
+matter appears as an increase in its inertial mass. It
+is therefore plausible to suppose that any region filled
+with any form of energy, such as light or radiant heat,
+would thereby acquire an inertial mass equal to the
+total energy contained in it divided by the square of
+the velocity of light. It by no means follows, on the
+traditional theory of gravitation, that such a region
+would contain any gravitational mass. It is true that
+for any particle of matter the gravitational and the
+inertial masses are proportional, to an extremely high
+degree of approximation. Still, this would be com-
+patible   with the view that the gravitational effect
+depends wholly on the factor M0 ; seeing that the
+second factor in the inertial mass contains the square
+of the velocity of light in its denominator, and is there-
+fore excessively small unless the energy of the body be
+excessively great. On this view we should not expect
+a beam of light to have gravitational mass, in spite of
+its having inertial mass. On the other hand, it is of
+course possible that the gravitational and the inertial
+masses are always exactly, and not merely approxi-
+mately,  proportional. In that case we should expect
+the course of a beam of light to be modified when it
+passes through a gravitational field, just as the path
+of a material particle is known to be modified under
+like conditions. Now experiments with pendulums
+had already suggested very strongly that the gravita-
+tional mass of a piece of matter is accurately, and not
+merely approximately, proportional to its whole inertial
+mass, and not only to the first factor in this. Thus,
+the Special Theory of Relativity had already made it
+extremely likely that the course of a beam of light or
+any other kind of radiant energy would be modified
+when it passed through a gravitational field.
+Now what is thus merely a plausible suggestion on
+the traditional theory of gravitation, combined with the
+modified dynamics of the Special Theory of Relativity,

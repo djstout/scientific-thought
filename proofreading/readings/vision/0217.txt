@@ -1,0 +1,41 @@
+GENERAL THEORY OF RELATIVITY 209
+the spatial separation cannot take the form with constant
+coefficients can be further subdivided. We took the
+sphere as an example of such a surface. The outside
+of an egg would be another example. Now these two
+surfaces have an important intrinsic difference.
+A
+sphere is a much more special type of surface than
+an egg-shell, just as a plane or a cone is of a much
+more special type than a sphere. The sphere agrees
+with the plane and differs from the egg-shell in the
+following respect: A triangle bounded by arcs of
+great circles on the sphere could be slid about all
+over the surface, remaining everywhere in complete
+contact with it, and needing no stretching or distortion.
+In fact any figure that fits on to the sphere in one part
+will do so in all parts. The same is obviously true
+of figures in a plane.
+It is not true of figures on
+the surface of an egg-shell. A cap, which fitted the
+blunt end of the egg-shell, could not be made to fit
+exactly on to the sharp end without stretching some
+parts of it and folding others. Thus, granted that
+the Riemann-Christoffel Tensor does not vanish for
+Nature, and that the intrinsic interconnexions of events
+in Nature are therefore not formally analogous to those
+of points on a plane, the question can still be raised :
+Are the intrinsic relations of events in Nature formally
+analogous to those of points on a sphere or to those of
+points on an egg-shell? If the former alternative be
+fulfilled a function of the g's, derived from the Riemann-
+Christoffel Tensor, and called the Modified Riemann-
+Christoffel Tensor, will have to vanish. This imposes
+a limitation upon possible g's, and therefore upon
+possible natural frames of reference, but the restriction
+is less rigid than it would be if the unmodified Tensor
+were to vanish.
+If then gravitation be the way in which a certain
+intrinsic peculiarity in the structure of Nature exhibits
+itself, we might suppose that the equating of the
+Modified Tensor to O would be the generalised expres-

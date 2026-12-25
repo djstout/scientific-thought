@@ -1,0 +1,39 @@
+GENERAL THEORY OF RELATIVITY 223
+strictions will take the form of certain very general
+equations connecting the g's of any possible natural
+frame. If the structure of Nature be plane-like, the
+condition is that the unmodified Riemann-Christoffel
+Tensor shall vanish for the g's of all possible natural
+frames. If its structure be sphere-like, the condition
+is that the Modified Riemann-Christoffel Tensor
+shall vanish for the gs of all possible frames. The
+latter is a less rigid condition than the former. (28)
+If the intrinsic structure of Nature be plane-like, an
+accurately Newtonian frame will be fitted for dating
+and placing all the events of Nature ; otherwise it
+will not. (29) If we try to map out a manifold by a
+frame which is unsuited to its intrinsic structure, we
+shall only be able to square our measurements with
+our theory by the assumption of forces which distort
+our measuring instruments and upset their readings.
+(30) We cannot find any frame that will transform
+away gravitational forces always and everywhere,
+though we can find non-Newtonian frames which will
+transform them away over sufficiently small regions
+of space and time. With respect to Newtonian frames
+all particles are always acted on by gravitational forces,
+though these may sometimes be negligibly small for
+practical purposes. It is therefore plausible to suppose
+that the universality of gravitation with respect to
+Newtonian frames is a mark of the misfit between this
+type of frame and the intrinsic structure of Nature.
+(31) On the other hand (a) gravitation has many
+analogies to non-Newtonian forces ; (b) the traditional
+law of gravitation, which is certainly very nearly true,
+can be expressed as a differential equation of the
+second order, involving the gravitational potential at
+a place and the co-ordinates of the place with respect
+to Newtonian axes ; and (c) we have already assumed
+that potentials and the g's of frames are mutually
+equivalent. (32) The facts mentioned in (31) strongly
+suggest that the law of gravitation must be some

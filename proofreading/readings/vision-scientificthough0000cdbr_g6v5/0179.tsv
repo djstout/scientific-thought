@@ -1,0 +1,40 @@
+0.2543 0.0508 0.6601 0.0698	TRADITIONAL KINETICS
+0.7971 0.0596 0.8435 0.0756	I7I
+0.0657 0.0848 0.8439 0.1083	Since bodies of different inertial mass all fall with the
+0.0635 0.1081 0.8461 0.1294	same acceleration,it follows from the second law that
+0.0633 0.1289 0.8462 0.1536	they must be acted on by unequal forces, and that
+0.0611 0.1511 0.8435 0.1715	these forces must be proportional to the inertial masses
+0.0633 0.1704 0.8414 0.1965	of the bodies. Again, if we do experiments with a
+0.0636 0.1933 0.8460 0.2137	delicate torsion balance, we find that the attraction of
+0.0611 0.2150 0.8435 0.2370	a body A on a body B is proportional to the inertial
+0.0636 0.2369 0.8435 0.2573	mass of A. Combining these two facts we see that
+0.0609 0.2564 0.8413 0.2816	the gravitational attraction between any two bodies is
+0.0610 0.2782 0.8413 0.3017	proportional to the product of their inertial masses.
+0.0607 0.2970 0.8415 0.3247	It is evident then that, even if we had never done
+0.0609 0.3201 0.8413 0.3457	experiments with moving bodies at all, but had con-
+0.0606 0.3369 0.8393 0.3680	fined ourselves to statical experiments with balances,
+0.0587 0.3647 0.8386 0.3853	torsion apparatus, etc., we should have come to ascribe
+0.0587 0.3866 0.8386 0.4070	certain coefficients to every body. We should also
+0.0607 0.4039 0.8414 0.4302	have found that these coefficients were independent of
+0.0584 0.4279 0.8388 0.4526	the velocity, chemical or physical state, etc., of the
+0.0611 0.4491 0.8386 0.4709	body to which they were ascribed, and were more-
+0.0585 0.4705 0.8364 0.4943	over independent of the other bodies with which it was
+0.0562 0.4927 0.8362 0.5131	interacting. And these coefficients would have been
+0.0587 0.5144 0.8362 0.5350	additive. They would, in fact, be proportional to the
+0.0560 0.5347 0.8364 0.5581	inertial masses; and therefore, with a suitable choice
+0.0561 0.5563 0.8363 0.5792	of units, identical with the latter. Now, the coefficients
+0.0562 0.5785 0.8337 0.5989	required by the gravitational facts are what we mean
+0.0587 0.6003 0.8362 0.6206	by gravitational masses; and, on the traditional theory,
+0.0538 0.6221 0.8386 0.6411	it is just a strange coincidence that the two masses of
+0.0538 0.6439 0.8362 0.6642	a body are proportional to each other. The theory of
+0.0562 0.6641 0.8337 0.6848	gravitation which is bound up with the General Theory
+0.0538 0.6860 0.8362 0.7064	of Relativity suggests a reason for this identity of
+0.0538 0.7064 0.4914 0.7267	inertial and gravitational mass.
+0.1002 0.7297 0.8337 0.7500	We must next consider the third law of motion,
+0.0538 0.7485 0.8313 0.7703	which says that action and reaction are equal and
+0.0538 0.7716 0.8313 0.7922	opposite. It involves no new concepts, but it makes
+0.0512 0.7920 0.8313 0.8130	a most important additional statement about force.
+0.0538 0.8139 0.8289 0.8343	It says, in fact, that the force on one particle is only
+0.0513 0.8341 0.8289 0.8576	one side of a transaction which, taken as a whole, is
+0.0511 0.8546 0.8290 0.8786	a stress between two particles. It is in virtue of this
+0.0511 0.8764 0.8290 0.8987	principle that we are able to deal with the motions

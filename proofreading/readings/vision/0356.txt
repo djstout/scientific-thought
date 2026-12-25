@@ -1,0 +1,40 @@
+348
+SCIENTIFIC THOUGHT
+it follows that sensa are also literally momentary. But
+this assumption must now be dropped, and we must
+come closer to the actual facts of sensible experience.
+A sensible event has a finite duration, which may
+roughly be defined as the time during which it is sensed,
+as distinct from being remembered. The two kinds
+of act are markedly different when a long gap of time
+separates the act of remembering from the object re-
+membered. As the time-lapse between act and object
+decreases, the distinction between sensing and remember-
+ing grows fainter, and no absolutely sharp line can be
+drawn where one ends and the other begins. Still,
+it is certain that what can be sensed at any moment
+stretches a little way back behind that moment. This
+is the phenomenon to which we have already referred
+as the Specious Present. I do not find the accounts
+of the Specious Present given by psychologists very
+clear, and I shall therefore try to illustrate the matter
+in my own way, which will lead us to definitions of
+momentary fields and momentary acts of sensing. It
+is obvious that, if we are to hold that all object-events
+are really of finite duration, and that momentary objects
+are to be defined by Extensive Abstraction, we ought
+to take up the same attitude towards acts. I shall
+begin by assuming literally momentary acts of sensing,
+and shall then correct this abstraction.
+Let us represent the history of O's acts by a directed
+line OO. Let us represent the history of his sensible
+fields by a parallel line ee. Let O1, on the upper line,
+represent a momentary act of sensing done by O at
+a moment t1. I take it to be a fact that this act grasps
+an event of finite duration which stretches back from
+the moment t', to a moment t1, which is earlier by an
+amount т. This duration is the length of O's Specious
+Present. I call this event eé 1, and I represent the act
+of sensing which grasps it as a whole by the right-
+angled triangle eO,é, with eé, as base and O, as
+vertex,

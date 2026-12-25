@@ -1,0 +1,40 @@
+20б
+SCIENTIFIC THOUGHT
+non-Newtonian forces to which a particle, at rest or in
+uniform motion in a Newtonian frame, is subjected
+when referred to a non-Newtonian frame. Again, we
+saw that, in no frame composed of material axes and
+clocks, could a particle literally be under the action of
+no forces, since there would always be gravitational
+attractions between it and the axes themselves, though
+these might be negligible if it were a solitary particle
+referred to the fixed stars as axes. For these reasons
+it seems plausible to suppose that gravitation, at least,
+is something connected with the intrinsic structure of
+Nature as a sum total of events. This structure is such
+that no frame, in which the spatio-temporal separation
+takes the simple form with constant coefficients, accu-
+rately fits the whole of Nature; and the gravitational
+forces, which we find when we use a Newtonian frame,
+are an expression of the " misfit" of that frame to the
+structure of Nature. This is exactly analogous to the
+fact that the contracting and expanding forces, which
+observers on the sphere would have to assume to be
+acting on their measuring rods in the last example,
+would simply be an expression of the " misfit" between
+the intrinsic character of the surface of a sphere and
+the plane system of co-ordinates which they insisted
+on applying to it.
+As regards other kinds of Newtonian forces, which
+depend on the special properties of bodies and of the
+medium, and do not show themselves always and
+everywhere, as gravitation does, we can hardly expect
+a similar explanation to work. We may illustrate this
+difference again from the example of people living on
+the surface of a sphere and trying to measure it, on
+the assumption that the expression for the square of the
+spatial separation of two adjacent points must be reduc-
+ible to the simple form dx*+dy. Let us suppose thạt
+there were big fires burning at some parts of the surface
+of the sphere. The measurements of the observers
+would then be inconsistent with their fundamental

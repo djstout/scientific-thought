@@ -1,0 +1,35 @@
+0
+FIRST THEORY OF RELATIVITY 141
+puzzling to the student of the subject. It is clear that,
+if the Contraction and the slowing of the clocks are
+still to be recognised, they must be reinterpreted, and
+this is what is actually intended but not always clearly
+brought out. Let us then reinterpret them in purely
+Relational terms.
+We have two platforms, px and p.2, of which the
+second moves in a straight line along the Jt-axis of the
+first with a uniform measured relative velocity of v.21.
+A rod is lying on p2 along the A'-axis. The people on
+p.2 measure it and find that their unit measure goes into
+it /2 times. What measure will the people on/j ascribe
+to this rod? They cannot, of course, measure it directly
+so long as it remains on p2, so they will have to adopt the
+following expedient. Suppose that one end of the rod is
+opposite to a point B of px when the clock there marks tiB.
+Suppose that the other end is opposite to a point C of P1
+when the clock there marks he. Let tiB — tv:. Then the
+people on pi will say that the distance BC on their plat-
+form, as measured by themselves, is the length of the
+rod which is fixed in p.2. For it is the distance between
+the points in pi which were opposite the two ends of
+the rod at the same moment, as judged by the clocks
+on pY. The length, as measured by them, will therefore
+be Xic — x-iB' Now, by equation (5),
+xiC = k2i{x2c + v2i t2c)
+and x1B = ti21[x2ll + ^21*2^)
+Xlc XiB = K21\{X2c. X2ls) +^2i('2c Izb))'
+By equation (4),
++ h ( / _1_ V^X''
+and tu, = k2l(t2C + V^)
+Now /1B= tlc, by hypothesis,
+• • t2c t2B= ZzK^-ZC X2b).

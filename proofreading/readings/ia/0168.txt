@@ -1,0 +1,39 @@
+160 SCIENTIFIC THOUGHT
+We did not start by defining equality of time-lapses to
+mean the relation between the successive swings of a
+pendulum. We simply said that these two durations
+could be immediately perceived to be in fact very nearly
+equal. We admitted that this judgment might quite
+well ignore differences too small to be immediately per-
+ceived. Again, we find that, with the sense of uniformity
+which is based on the assumption that pendula are
+accurately isochronous, the first law is true within the
+limits of unaided observation. More extended and more
+delicate observations forced us either to modify the law
+itself, or to make a large number of supplementary
+physical hypotheses, or to reject the view that pendula
+are exactly isochronous. We preferred to take the last
+of these alternatives. The result is that both the law
+and the standard of uniformity contain a small leaven
+of convention and a large mass of substantial experi-
+mental fact. Uniformity is tested by a standard physical
+process, known to be nearly isochronous, but slightly
+"cooked," so as to keep the form of the first law fixed.
+The first law is known to be very nearly true, even when
+uniformity is tested by the uncorrected process ; but the
+test for uniformity is slightly changed, so as to make the
+law, in its original verbal form, quite true and yet
+compatible with all the facts.
+This mixture of convention and observation is a very
+common feature in scientific laws, and is unobjection-
+able on three conditions: (i) That, even without it,
+the law is verified very approximately over a very wide
+range; (2) that the amount of " cooking " needed is
+below the limits of possible direct observation ; and
+(3) that, with it, the law keeps its original simple form,
+and yet now accounts accurately for all the facts without
+supplementary hypotheses.
+The remaining ambiguous term in the first law
+is Force. Granted that the first law is not a definition
+of uniformity, it might still be held to be a definition
+of the absence of forces. If it is not to be this, but is to
