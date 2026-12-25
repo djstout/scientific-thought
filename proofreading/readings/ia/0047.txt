@@ -1,0 +1,39 @@
+TRADITIONAL CONCEPT OF SPACE 39
+Natural Knozv/edge, and his Concept of Nature, two
+epoch-making works. To explain it in full would take
+us into regions of mathematical logic which I do not
+propose to penetrate in the present book. But the
+problem is so important, and the method is of such
+general application in bridging the gaps between the
+crude facts of sense and the refined concepts of mathe-
+matical physics that I shall give a sketch of it.
+The first thing to notice is that it does not in the
+least matter to science what is the inner nature of a term,
+provided it will do the work that is required of it. If
+we can give a definition of points which will make
+them fulfil a certain pair of conditions, it will not matter
+though points in themselves should turn out to be
+entities of a very different kind from what we had
+supposed them to be. The two conditions are (i) that
+points must have to each other the kind of relations
+which geometry demands ; and (ii) that points must
+have to finite areas and volumes such a relation that a
+reasonable sense can be given to the statement that
+such areas and volumes can be exhaustively analysed
+into sets of points. Any entity that answers these
+conditions will do the work of a point, and may fairly
+be called a point, no matter what its other properties
+may be. This important fact, that what really matters
+to science is not the inner nature of objects but their
+mutual relations, and that any set of terms with the
+right mutual relations will answer all scientific pur-
+poses as well as any other set with the same sort of
+relations, was first recognised in pure mathematics.
+Whitehead's great merit is to have applied it to physics.
+I will first illustrate it from pure mathematics, and
+then consider its application to our present problem.
+Consider such irrational numbers as ^2 and ^3.
+Why do we call them numbers ? Simply because they
+obey the formal laws of addition and multiplication
+which integers, like 2 and 3, obey ; i.e. because they
+have to each other relations with the same formal

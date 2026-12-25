@@ -1,0 +1,42 @@
+TIME AND CHANGE
+57
+kind of geometry of events, which has to take account
+of both their spatial and their temporal characteristics.
+Geometry is the kind of mechanics which results when
+we confine ourselves to a single moment, and omit the
+temporal characteristics of events. These are, of course,
+only rough general statements; but they are perhaps
+illuminating, and they will be more fully explained
+later.
+So far, the analogy between Time and Space has
+seemed to work very well. Duration has corresponded
+to length, before and after to right and left, and
+simultaneity to complete mutual overlapping. But, if
+we reflect a little more carefully, we shall see that the
+analogy between before and after and right and left
+is not so illuminating as it seems at first sight. The
+peculiarity of a series of events in Time is that it has
+not only an intrinsic order but also an intrinsic sense.
+Three points on a straight line have an intrinsic order,
+i.e. B is between A and. C, or C is between B and
+A, or A is between Cand B. This order is independent
+of any tacit reference to something traversing the line
+in a certain direction. By difference of sense 1 mean
+the sort of difference which there is between, say,
+ABC and CBA. Now the points on a straight line
+do not have an intrinsic sense.
+A sense is only
+assigned to them by correlation with the left and right
+hands of an imaginary observer, or by thinking of a
+moving body traversing the line in such a way that
+its presence at A is earlier than its presence at B,
+and the latter is earlier than its presence at C. In
+fact, if we want a spatial analogy to Time, it is not
+enough to use a straight line; we need a straight line
+with a fixed sense, i.e. the sort of thing which we
+usually represent by a line with an arrow-head on it.
+Now the points on straight lines do not have any
+intrinsic sense, and so the meaning of the arrow-head
+is only supplied by reference to something which is at
+one point before it gets to another. Thus to attempt
+E

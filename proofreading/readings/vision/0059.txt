@@ -1,0 +1,40 @@
+TRADITIONAL CONCEPT OF SPACE
+5I
+(ii) The second question that may be asked is : "Do
+points, straight lines, etc., really exist in the same sense
+as volumes, or are they merely convenient and perhaps
+indispensable fictions?" This seems to me to be
+an important point, on which even authorities like
+Mr Russell often speak with a strangely uncertain
+voice. (Probably Mr Russell calls certain things,
+which he thinks can be defined in this kind of way,
+"fictions," from the same motives as led Mr Pope,
+according to Dr Johnson, to write the lines :—
+"Let modest FosTER, if he will, excel
+Ten metropolitans in preaching well.")
+The right answer to the question appears to me to be
+the following: Points, etc., as defined by us, are not
+fictions ; they are not made by our minds, but discovered
+by them, just as America was discovered, and not
+created, by Columbus's voyage. On the other hand,
+they do not exist in precisely the same sense in which
+finite volumes exist. They are real in their own kind,
+but it is a different kind from that of volumes. It is
+through no mere accidental limitation of our senses that
+we cannot perceive the points and straight lines of the
+geometers, whilst we cansee and feel volumes. Only
+particulars can be perceived by the senses; and points
+are
+not particulars. They are classes of series of
+volumes, or, to be more accurate, are the logical
+sums of such classes. The volumes and the series
+of volumes that define points exist quite literally,
+and the earlier and bigger terms of these series can be
+perceived. The points themselves are rather compli-
+cated logical functions of these. They exist in the
+sense that they are determinate functions of real series
+of actually existing particulars.
+Perhaps an illustration from another region will
+make their mode of being clearer to some people. The
+curve called a cycleid is traced out by a point on the
+circumference of a circle when the latter rolls along a

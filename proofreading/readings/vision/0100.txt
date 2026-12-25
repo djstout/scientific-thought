@@ -1,0 +1,41 @@
+92
+SCIENTIFIC THOUGHT
+by "moments," which shall (a) be compatible with his
+theory, and (5) compatible with the common usage of
+this word by himself and others. This duty he invari-
+ably shirks. The problem can, however, be solved by
+the Method of Extensive Abstraction. Two applications
+of it will be needed : (I) to define momentary events
+in terms of finite events and their relations of partial
+overlapping, and (2) to define moments. A moment is
+eventually defined as a class of contemporary momentary
+events. Thus the objection under discussion is not
+intrinsic to the Relative Theory of Time, but only to
+the common presentment of it.
+Let us now consider the difference between the
+Absolute and the Relational theories of Space. This
+is much the same as the difference between the two
+theories of Time. It is, I think, harder to accept a
+purely relative theory of Space, because of certain
+additional complications which turn up here. On the
+Relational Theory spatial relations directly connect bits
+of matter, e.g. the theory says that Cambridge is
+60 miles
+N.N.E. of London, and takes this to be a
+direct relation between the two towns. The Absolute
+theory would analyse the fact into three propositions,
+viz. : (I) London is at a certain point Pı of Absolute
+Space; (2) Cambridge is at a certain point Pz of
+Absolute Space; and (3) Pz is 6o miles N.N.E. of p.*
+The Absolute Theory thus assumes certain entities,
+which may be called geometrical points, in addition to
+matter; spatial relations directly connect these. They
+only indirectly connect pieces of matter in so far as
+these are at the geometrical points in question.
+Now there is an additional complication in the case
+of Space which is not present with Time. Events
+always have the same temporal relations to each other ;
+the Battle of Hastings always precedes the Battle of
+Waterloo by 749 years when the latter Battle has once
+become. But bits of matter move about; consequently
+* Iam neglecting here the motion of the earth.

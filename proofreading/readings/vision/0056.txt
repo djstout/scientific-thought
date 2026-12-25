@@ -1,0 +1,41 @@
+48
+SCIENTIFIC THOUGHT
+from the two series it is easy to see that the corre-
+sponding containing volumes form a series of Chinese
+boxes of the usual kind. Now this series of containing
+volumes is obviously of the sort that defines a straight
+line. Our two series of spheres are of the sort that
+define points ; the points that they define are what we
+commonly call the centres of the two systems. And
+it is easy to see roughly that the line defined by the
+series of containing volumes is what we call the line
+joining the two centres. Of course, for accurate mathe-
+matical treatment, many more refinements are needed ;
+but I hope that the example will suffice to show in a
+rough way how points, as defined by us, determine
+straight lines, as defined by us.
+The second condition which points had to fulfil was
+that it must be possible to give a clear meaning to the
+statement that finite volumes and areas can be completely
+analysed into sets of points. Now we can see at once
+that, whatever a point may be, it is certain that it cannot
+be part of a volume in the sense in which a little volume
+can be part of a bigger one. The latter is the funda-
+mental relation ; it holds only between finite volumes,
+and it is perceptible. In this sense points, however
+defined, could not be parts of volumes.
+Dıvıde a
+volume as long as you like and you will get nothing
+but smaller volumes. Put points together as much as
+you like (if this permission conveys anything to you) and
+you will not get any volume, however small. In fact the
+whole notion of "putting together" points is absurd,
+for it tries to apply to points a relation which can only
+hold between volumes or areas. To put together means
+to place so that the edges touch; and a point, having
+no area or volume, has no edges. We see then that,
+whatever definition we give of points, we must not
+expect them to be parts of volumes in the plain straight-
+forward sense in which the Great Court is part of the
+college buildings of Trinity. It is therefore no special
+objection to our definition of points that points, as

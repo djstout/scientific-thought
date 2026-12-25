@@ -1,0 +1,39 @@
+THE TRADITIONAL KINEMATICS in
+bodies will obey a set of rules for their movements with
+respect to it. No doubt these rules would be of perfectly
+awful complexity if we had chosen a midge instead of
+the fixed stars as our body of reference ; but what does
+this prove ? Only, so far as I can see, that we should
+probably never have discovered that all motions are
+subject to laws if we had not had the fixed stars avail-
+able as bodies of reference. When we say : " It is only
+motions relative to certain bodies (of which the fixed
+stars are typical) which obey the laws of Mechanics,"
+this is true in one sense and false in another. It is true
+that only such motions obey even approximately the
+simple and familiar laws of motion discovered by Galileo
+and Newton. It is not true that motions with respect
+to other bodies obey no laws, or that the laws which
+they obey are incompatible with or independent of
+Newton's. The laws of such motions must be just
+mathematical transformations, often of unmanageable
+complexity, of the familiar and simple laws which
+govern motions with respect to the fixed stars. This
+seems to be a necessary consequence of the two facts
+(a) that all motions with respect to the fixed stars are
+subject to Newton's laws, and {b) that the motions of
+any body with respect to any other can be compounded
+out of the motions of both with respect to the fixed
+stars.
+If this argument be sound, we can now give an
+answer to the present objection to the Relational Theory,
+which shall accept all that is true in Mach's answer
+and shall not shock our physical instincts or prejudices.
+The objection, I may once more remind the reader,
+was this: If the earth be flattened and water in a
+spinning pail depressed only through rotation with
+respect to the fixed stars, then, if there were no fixed
+stars, the earth would not be flattened nor the water
+depressed. We can now see that this consequence
+does not really follow from the Relational Theory of
+Motion. If you twisted the pail in the absence of the

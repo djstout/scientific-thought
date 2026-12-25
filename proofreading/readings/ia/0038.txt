@@ -1,0 +1,39 @@
+30 SCIENTIFIC THOUGHT
+there is the purely mathematical question as to whether
+the difference between Euclidean and certain kinds of
+non-Euclidean geometry be not merely a difference in
+the conventions for measuring a single kind of Space.
+The first kind of complication is roughly comparable
+to the possibility of a box which changes its shape
+according to the way in which we pack our clothes in
+it. If some bluff, downright person (such as an Oxford
+tutor) then asks whether your box is a trunk or a port-
+manteau, and insists on "a plain answer to a plain
+question," there is likely to be misunderstanding. It
+is not so easy to illustrate the second kind of complica-
+tion mentioned above, but perhaps the following analogy
+will be of use. The difference of temperature between
+two places might be defined either by the difference in
+length of a certain column of mercury when held at the
+two places, or by the difference in pressure of a certain
+volume of gas when it is transferred from one place to
+the other. When temperature-difference is measured
+by the first convention, two pairs of points may have
+the same temperature- difference ; when it is measured
+by the second convention the same two pairs may have
+different temperature-differences. There is no question
+of right or wrong in the matter ; we just take two
+different measures of temperature-difference, one of
+which is more convenient for one purpose and the
+second for another purpose. Substitute "distance
+between two points" for " temperature - difference
+between two places," and you have a case where two
+different systems of geometry mean, not two Spaces,
+but two alternative ways of measuring a single Space.
+So much for the distinction between the one Space
+of the natural scientist and the many Spaces of the
+mathematician. Let us now ask ourselves : What is
+the irreducible minimum of properties that the ordinary
+scientist ascribes to the Space of nature? (i) He holds
+that it is in some sense continuous, and that it has
+three dimensions. We need not go into the accurate

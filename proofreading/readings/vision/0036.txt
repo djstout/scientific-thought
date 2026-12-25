@@ -1,0 +1,41 @@
+28
+SCIENTIFIC THOUGHT
+case it is equivalent to the phrase " the Space of nature,
+of whatever kind that may be"
+; and (b) as a general
+name, in which case it connotes the property of being
+a Space, and denotes all the various wholes of that kind,
+such as Euclidean Space, Lobatchewskian Space, and
+so on. Finally, every kind of Space has parts, which
+are spaces, but not of course Spaces.
+As a matter of history the concept of Space in
+general sprang from the investigation of the Space of
+nature. Euclid certainly meant his axioms to describe
+the Space in which we live and move. But, on further
+reflection, two very important facts emerged. (i) The
+validity of Euclid's deductions does not depend in any
+way on this assumption being true. (ii) We can con-
+ceive of extended wholes which are continuous and
+have several dimensions, like the Space of nature, but
+which yet differ from the Euclidean kind of Space in
+many of their properties. We decide then to call any
+whole that sufficiently resembles the Space of nature
+a Space, but we allow that there are many possible
+wholes which agree to this extent and yet differ in
+their remaining properties. Mathematicians at first
+only made timid modifications in Euclid's axioms, but
+as boldness grew with familiarity, they gradually con-
+sidered what, from the Euclidean point of view, were
+wilder and wilder kinds of Space.
+The important thing for us to notice is that the pro-
+positions of any system of pure geometry are merely
+hypothetical. They simply state that such and such
+propositions follow from the axioms, when the terms
+employed are definedby the definitions and postulates
+of the system. We ought not to say that the angles
+of a triangle are together equal to two right angles,
+but that, if a triangle be in the Space defined by
+Euclid's axioms, this will follow. This fact is hidden
+from the beginner in mathematics, because (a) the
+Space of nature is commonly assumed to be Euclidean,
+and (b) figures are commonly used in proving pro-

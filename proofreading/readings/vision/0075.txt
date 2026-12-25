@@ -1,0 +1,40 @@
+TIME AND CHANGE
+67
+increasing, and it is this which gives the time-series a
+sense as well as an order. A moment t is later than
+a moment t if the sum total of existence at t includes
+the sum total of existence at t together with some-
+thing more.
+We are too liable to treat change from future to
+present as if it were analogous to change from present
+to past or fromthe less to the more remote past. This
+is, I believe, a profound mistake. I think that we must
+recognise that the word "change" is used in three
+distinct senses, of which the third is the most funda-
+mental. These are (i) Change in the attributes of
+things, as where the signal lamp changes from red to
+green ; (ii) Change in events with respect to pastness,
+as where a certain event ceases to be present and moves
+into the more and more remote past; and (iii) Change
+from future to present. I have already given an analysis
+of the first two kinds of change. It is clear that they
+both depend on the third kind. We analysed the
+change in colour of the signal lamp to mean that a red
+section of its history was followed by a green section of
+its history. This is sufficient analysis for a past change
+of quality, dealt with reflectively in retrospect. But,
+when we say that the red section precedes the green
+section, we mean that there was a moment when the
+sum total of existence included the red event and did
+not include the green one, and that there was another
+moment at which the sum total of existence included all
+that was included at the first moment and also the green
+event. Thus a complete analysis of the qualitative
+changes of things is found to involve the coming into
+existence of events.
+Similarly we have seen that the second kind of
+change involves the third. For the change of an event
+from present to past turned out to depend on the fact
+the sum total of existence increases beyond the limits
+which it had when our given event came into existence.
+Let us call the third kind of change Becoming. It

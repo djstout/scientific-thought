@@ -1,0 +1,39 @@
+42 SCIENTIFIC THOUGHT
+certain series of rationals. And these attempted defini-
+tions are steps in the right direction. But they are not
+ultimately satisfactory, because they leave the existence
+of points, as of irrationals, doubtful. Let me illustrate
+this with regard to points. We saw that, as we take
+smaller and smaller areas or volumes, the spatial rela-
+tions between them become simpler and more definite.
+Now we can imagine a series of areas or volumes, one
+inside the other, like a nest of Chinese boxes. Suppose,
+e.g. that it was a set of concentric spheres. As you pass
+to smaller and smaller spheres in the series you get to
+things that have more and more approximately the
+relations which points have in geometry. You might
+therefore be tempted to define a point, such as the
+common centre of the spheres, as the limit of this series
+of spheres one inside the other. But at once the old
+difficulty would arise : "Is there any reason to suppose
+that this series has a limit?" Admittedly it has no
+last term ; you can go on finding spheres within spheres
+indefinitely. But the mere fact that it does not have a
+last term is no proof that it does have a limit. The
+limit of an endless series might be described as the first
+term that comes after all the terms of the endless series.
+But this implies that the series in question forms part
+of some bigger series ; otherwise there is no beyond.
+Now it is not at all obvious that our endless series of
+concentric spheres does form part of any bigger series,
+or that there is any term that comes after every sphere
+in it. Hence there is no certainty that points, defined
+as the limits of such series, exist.
+How is such a difficulty to be overcome? It was first
+overcome for irrational numbers, and Whitehead then
+showed that it might be dealt with in the same way for
+points. The solution will at first sight strike those who
+are unfamiliar with it as a mere tour de force ; neverthe-
+less it is perfectly valid, and really does the trick.
+Instead of defining *J2 as the limit of the series of
+rational numbers whose squares are less than 2, it is

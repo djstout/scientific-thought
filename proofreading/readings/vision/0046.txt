@@ -1,0 +1,40 @@
+38
+SCIENTIFIC THOUGHT
+volumes? A point is something different in kind from
+a volume or area, however small. We know what
+we mean when we say that a big area can be cut up
+into smaller ones ; but it is not at all clear what we
+mean when we say that it can be cut up into points.
+The one thing that is certain is that the sense in which
+points are parts of volumes must be different from the
+sense in which little volumes are parts of bigger ones.
+The latter sense of part and whole is one that we find
+exemplified among perceived objects. The former is
+not, and we are bound to define it before we can feel
+comfortable in using points and instants.
+We commonly slur over this difficulty by entertain-
+ing two incompatible notions of points, and using them
+alternately as convenience requires. This expedient
+is not unfamiliar to theologians, and to business men
+returning their incomes for purposes of taxation. When
+we want to talk of an area as analysable into points we
+think of points as little volumes. If we feel qualms
+about this we usually suppress them with the excuse
+which Midshipman Easy's nurse gave for her baby,
+that "after all, it was a very little one." When we
+want to think of points as having exactiy definite
+distances we take them to have "position but no
+magnitude," as Euclid put it. Now nothing will make
+these two conceptions of points consistent with each
+other. Either points are extended or they are not.
+If they are not, how can they fit together along their
+sides and edges (which they will not possess) to make
+a finite volume or area? If they are, in what sense
+can you talk of the distance between them, or of the
+direction determined by a pair of them? To call them
+infinitesimal volumes or areas only darkens counsel;
+for the word infinitesimal here only serves to cover the
+attempt to combine these two incompatible qualities.
+The method by which such difficulties as these
+have been overcome is due to Whitehead, who has
+lately worked it out in full detail in his Principles of

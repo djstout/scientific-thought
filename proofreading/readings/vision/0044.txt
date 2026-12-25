@@ -1,0 +1,41 @@
+36
+SCIENTIFIC THOUGHT
+but cannot perceive with our senses, connected with
+the crude lumps or surfaces and their rough relations,
+which we actually do sense?"
+The real problem is this. The relations of rough finite
+volumes, such as we can perceive, are of unmanageable
+complexity. Again, the continuity and boundlessness
+of Space, as suggested to us by our sense-experiences,
+are vaguely felt, not intellectually grasped. In this
+state it is impossible to lay down their laws or to reason
+about them.
+What we want to do is to analyse
+finite figures and their fearfully complicated perceptible
+relations into sets of terms with simpler and more manage-
+able relations. If we can do this successfully we shall
+have killed two birds with one stone. We shall have
+done full justice to the spatial properties of what we
+can perceive; for our analysis is supposed to be
+exhaustive. And, on the other hand, we shall be able
+to grasp these properties and to reason about them
+in a way that was impossible while they remained in
+the crude unanalysed state in which we meet them
+in sense-awareness. I will give examples of what I
+mean, starting with very crude ones, and gradually
+working up to more refined cases.
+(i) If I want to measure an irregular piece of ground
+I first try to divide it up into triangles. Why? Because
+the triangle is a simple figure, and the areas of all
+triangles are connected with their linear dimensions
+by a single simple law. Moreover, I can exhaustively
+analyse any rectilinear figure into triangles. Thus,
+instead of having to apply a different principle of
+mensuration to every different rectilinear figure, I can
+treat them all by this analysis in accordance with one
+simple law.
+(ii) The notion of the distance between two finite
+bodies is clearly indefinite ; so too is that of the direction
+of the line joining them. For there is no one distance
+and no one direction in such a case. Yet evidently
+there is a certain relation between two such bodies,

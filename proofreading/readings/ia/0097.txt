@@ -1,0 +1,40 @@
+THE TRADITIONAL KINEMATICS 89
+We say that the Battle of Hastings precedes the Battle
+of Waterloo by a certain amount, viz., 749 years. The
+two battles are events in the world's history, and the
+Absolutist and the Relationist agree that a certain
+temporal relation subsists between them, and that it
+has a certain measure in terms of the usual units. The
+whole question between them as to Time is the follow-
+ing : Is this relation simple, direct, and unanalysable,
+connecting the two events in question and nothing else,
+or is it a complex compounded out of other relations
+which involve other terms in addition to the two events?
+The former alternative is taken by the Relationist, the
+latter by the Absolutist. On the former view there is
+not something called Time which could exist even
+though there had been no events ; Time just consists
+of the relations of before and after among events. These
+relations have various magnitudes which can be measured
+by comparison with the temporal relation between some
+standard pair of events, such as the successive occupa-
+tions of the same position on a dial by the hands of a
+suitably standardised clock.
+The Absolutist, on the other hand, holds that the
+temporal relations between events are not direct and
+unanalysable ; they are really compounded out of
+relations of two wholly different kinds. On this view
+there is something called Time which is composed of
+simple entities called moments ; and it is only moments
+which can strictly be said to be before or after each
+other. There is further a certain peculiar relation
+between events and moments which is denoted by the
+word at. At is a. many-one relation, i.e. many different
+events can be at the same moment but no momentary
+event can be at more than one moment. The Absolutist
+analyses the statement that the Battle of Hastings
+precedes the Battle of Waterloo by 749 years into
+the three following propositions: (1) The Battle of
+Hastings happened at a certain moment tv (2) The
+Battle of Waterloo happened at a certain moment t%.
+G

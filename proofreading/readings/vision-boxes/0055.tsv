@@ -1,0 +1,35 @@
+0.1733 0.0450 0.7673 0.0641	TRADITIONAL CONCEPT OF SPACE
+0.8342 0.0465 0.8762 0.0640	47
+0.0690 0.0777 0.8740 0.1025	sımply mentions a relation which the members of the
+0.0693 0.1017 0.8713 0.1221	series have to each other. There is thus no circularity
+0.0668 0.1250 0.6683 0.1454	in the definition of points by this method.
+0.1188 0.1453 0.8713 0.1658	The method which we have been sketching, by which
+0.0691 0.1676 0.8740 0.1904	the accurate concepts of science are defined in terms
+0.0691 0.1889 0.8739 0.2129	of perceptible objects and their perceptible relations, is
+0.0691 0.2112 0.8739 0.2345	called by Whitehead the Principle of Extensive Abstrac-
+0.0718 0.2353 0.8738 0.2545	tion. Our next question is: Do points, lines, etc., as
+0.0718 0.2557 0.8738 0.2777	definedby Extensive Abstraction, fulfil the conditions
+0.0718 0.2776 0.8762 0.2980	that we laid down for them at the beginning? The
+0.0718 0.3009 0.8787 0.3198	first was that they must have to each other the sort
+0.0718 0.3227 0.8762 0.3431	of relations that points, etc., are said to have to each
+0.0718 0.3444 0.8787 0.3664	other in geometry. For instance, two points must
+0.0718 0.3663 0.8787 0.3866	define a unique relation with certain logical properties,
+0.0741 0.3866 0.8789 0.4101	viz., the straight line that joins them. Intersecting
+0.0743 0.4113 0.7797 0.4318	straight lines must define planes, and so on.
+0.7743 0.4090 0.8792 0.4311	Points,
+0.0743 0.4317 0.8812 0.4535	straight lines, and planes, defined as above, do in fact
+0.0743 0.4534 0.8787 0.4724	have relations of this kind to each other. The detailed
+0.0741 0.4763 0.8813 0.4972	proof of this must here be taken on trust, but I shall
+0.0743 0.4971 0.8787 0.5189	take one example to indicate roughly the way in which
+0.0743 0.5188 0.8812 0.5379	these results come about. Take two different series
+0.0766 0.5406 0.8813 0.5636	of concentric spheres, one in one place and the other in
+0.0767 0.5640 0.8812 0.5843	another. Choose any sphere out of one set and any
+0.0764 0.5817 0.8839 0.6078	sphere out of another. There will be a certain crude
+0.0767 0.6075 0.8837 0.6295	perceptible relation between them. For instance, as
+0.0767 0.6307 0.8837 0.6512	shown in the diagram below, there will be a volume
+0.0814 0.7804 0.8965 0.8085	which connects and contains both of them, which does
+0.0840 0.8047 0.8863 0.8282	not wholly contain any pair of larger spheres in the two
+0.0839 0.8253 0.8888 0.8508	series, but more than contains any pair of smaller spheres
+0.0842 0.8517 0.3292 0.8677	in the two series.
+0.1361 0.8721 0.8886 0.8910	Let us call this the containing volume of the selected
+0.0864 0.8916 0.8888 0.9158	pair. As we take smaller and smaller pairs of spheres

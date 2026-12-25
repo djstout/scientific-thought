@@ -1,0 +1,42 @@
+THE TRADITIONAL KINEMATICS 113
+reflecting upon the actual movements of actual bodies.
+Now, all that we can observe in the way of motion is
+the change in position of one body with respect to
+others. It were strange indeed if such observations
+could lead to laws about something which is, from its
+very nature, unobservable, and stranger still if such
+laws enabled us to control and predict the movements
+of bodies in nature. Absolute Space, Time, and Motion
+have all the appearance of being mathematical devices,
+and not substantial constituents of nature, and a theory
+is to be preferred which reduces such mathematical
+scaffolding to a minimum, provided of course that it is
+adequate to all the facts with which it professes to deal.
+I think that mathematicians and writers on dynamics
+have been justified in rejecting the Relational Theory in
+the forms under which it has been commonly presented
+in the past ; but I think that this is because it has
+been badly and inadequately stated, and not because
+it is impossible to make it fit all the facts.
+This is about as far as we can go when we confine
+the discussion to ordinary mechanical phenomena. But
+the whole question arose again in recent years over
+electro-dynamics, and it has been found that reflection
+on the facts of this region of phenomena necessitates a
+still more radical overhauling of the traditional concepts
+of kinematics. This leads to the Theory of Relativity,
+which I shall deal with in the next chapter.
+The following additional works may be consulted
+with advantage :
+Leibniz, Correspondence with Clarke.
+E. Mach, Science of Mechanics, Chap. II., § vi., Appendix XX.
+and XXII.
+B. A. W. Russell, Principles of Mathematics, vol. i., Chap.
+LVIII.
+A. Muller, Das Problem des absoluten Raumes. (Vieweg.
+Braunschweig., 191 1.)
+P. Painleve, Les Axiomes de la Mecanique. (Gauthier-
+Villars, Paris, 1922.)
+H. Poincare, Science et Hypoth&se, Chap. VII. (Flammanon,
+Paris.)
+H. Poincare, Science et Methode, Part II., Chap. I.

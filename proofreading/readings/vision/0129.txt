@@ -1,0 +1,47 @@
+FIRST THEORY OF RELATIVITY
+I2I
+whence it follows that t.=2lc/(c-v2). This then is
+the total time that elapses between the emission of this
+part of the light and its return to the source after its
+double journey.
+Let us now deal with the light which travels to the
+other mirror M, and is reflected back from it to the
+source. This light must not travel out in the direction
+SM,, as marked on the platform,
+or it will never reach M,. For M2
+M°.
+M2
+M2
+will have moved to the right by
+the time such light had got to
+where it was when the light started.
+We have therefore to consider light
+which strikes the mirror at a point
+in the ether equidistant between
+the point where the source was when the light left it
+and the point where the source will be when the light
+returns to it. The diagram above will make this
+quite clear.
+The actual course of the light in the ether is the line
+S°M',S2. If T, be the time when this light gets back to
+S it is easy to see that
+4
+T
+=12+22
+2
+2
+4
+2l
+whence
+Thus the two parts of the original beam of light do not
+get back to the source at the same time; or, to put
+it in a different but equivalent way, light which gets
+back to the source at the same time from the two mirrors
+must have started from the source at different times.
+Now, under these conditions, there ought to be a
+shifting of the position of the interference bands which
+always arise when the two beams of light which have
+travelled by different paths from the same source meet
+again. And from the shift of the bands it would be
+possible to find the difference between tzand T. From
+I

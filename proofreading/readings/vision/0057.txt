@@ -1,0 +1,40 @@
+TRADITIONAL CONCEPT OF SPACE
+49
+defined by us, could not be parts of volumes in the
+plain straightforward sense.
+The sense in which a point p is contained in a
+volume v is roughly the following. We say that p is
+contained in v if, after a certain
+volume has been reached in the
+series that defines p, all sub-
+sequent volumes in this series
+are parts, in the plain straight-
+forward sense, of the volume v. The diagram illustrates
+this definition.
+The sense in which any volume can be exhaustively
+analysed into points is roughly the following: Any
+pair of volumes of which both are contained in v, but
+of which neither is wholly contained in the other, belong
+to series which define different points, both of which are
+contained in v in the sense just defined. Of course both
+these definitions need further refinements to cover all
+cases that can arise.
+Now whatprecisely hasbeen accomplished by all
+this? We have shown the exact connexion between
+what we can and do perceive, but cannot deal with
+mathematically, and what we can and do deal with
+mathematically, but cannot perceive. We perceive
+volumes and surfaces, and we perceive certain relations
+between them, viz., that they intersect, or that one is
+contained in the other, or that they are separated and
+both contained in some third volume or surface. We
+do not perceive the points without volume and the lines
+without breadth, in terms of which geometry and physics
+are stated and worked out. On the one hand, we cannot
+make geometry into a deductive science at all except
+in terms of points, etc. On the other hand, we want
+to be able to apply geometry to the actual world, and
+not to treat it as a mere mathematical fairy tale. It is
+essential therefore that the connexion between what we
+perceive, but cannot directly treat mathematically, and
+what we cannot perceive, but can treat mathematically,

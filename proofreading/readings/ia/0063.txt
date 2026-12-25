@@ -1,0 +1,57 @@
+TIME AND CHANGE 55
+merely quantitative differences as these give no good
+ground for calling one bit of history an event and
+refusing to call another bit of history by the same name.
+Now the temporal relations which we perceive among
+events are similar to the relations of partial or complete
+overlapping which we can perceive in the case of two
+extended objects, like a pair of sticks. The possible
+time-relations between two events can be completely
+represented by taking a single straight line, letting
+" left-to-right " on this stand for " earlier and later,"
+and taking two stretches on this line to represent a
+pair of finite events. Let AB and CD be two events
+of which the latter lasts the longer ; then the possible
+temporal relations between the two are represented by
+the nine figures given below.
+ y tf)
+(/) .
+C
+D
+' A B
+(2) . ?
+D
+1 ' A B
+(3) . C .
+D
+' ' A B
+(4) C ,
+D
+A B
+D
+A B
+. D
+A B
+D
+■* (6)
+-> (7)
+A 8
+D
+B
+> (8)
+► (9)
+The most general kinds of relation between finite
+events are those of partial precedence and partial
+subsequence ; the rest can be defined in terms of these.
+From these crude perceptible data and their crude
+perceptible relations the concepts of momentary events
+and moments can be obtained, and their exact relations
+determined, by the Method of Extensive Abstraction.
+I believe that, as a matter of history, one of the first
+successful applications of the method was made by
+Dr Norbert Wiener to this very problem.
+The motives that lead us to apply Extensive
+Abstraction to Time are the same as those which lead
+us to apply it to Space. As scientists our main interest
+is to discover laws connecting events of one kind with
+events of other kinds at different times. Now, just

@@ -1,0 +1,40 @@
+44
+SCIENTIFIC THOUGHT
+unimportant, because of the general principle that in
+science it is only the logical properties of the relations
+between our terms that matter, and not their internal
+logical structure. The objection is just a prejudice to
+be got over, like our feeling that the inhabitants of
+Australia must be precariously hanging on to the earth
+by suction, like tlies on a ceiling.
+Now we deal with the difficulty about points in an
+exactly similar way. We should like to say that points
+are the limits of series of smaller and smaller volumes,
+one inside the other, like Chinese boxes. But we
+cannot feel any confidence that such series have limits
+and therefore that points, so defined, exist. Now there
+is no doubt that such series themselves exist ; ordinary
+perception makes us acquainted with their earlier and
+bigger terms, and the assumption that Space is con-
+tinuous guarantees the later ones. We see, on reflection,
+that it is of the very nature of any area or volume to
+have parts that are themselves areas or volumes. We,
+therefore, boldly define points, not as the limits of such
+series, but as such series themselves. This is exactly
+like the procedure adopted in defining irrationals.
+There are certain additional difficulties of detail in
+defining points, which do not arise in defining irrationals.
+I will just indicate them and
+refer the reader to Whitehead for
+the complete solution of them,
+(i) There may be a great many
+different series of converging
+volumes which would all com-
+monly be said to converge to the
+same point. This is illustrated
+for areas in the figure above,
+where the series of circles and the series of squares
+might equally be taken to define the point which is
+their common centre. Now, of course, the point cannot
+reasonably be identified with one of these series rather
+than with another. We, therefore, define the point, not

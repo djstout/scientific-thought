@@ -1,0 +1,42 @@
+50
+SCIENTIFIC THOUGHT
+should be made clear. This is what we have tried to
+do, following the method of Extensive Abstraction laid
+down and worked outby Whitehead.
+It seems to me that the more we reflect the more
+clearly we see that something like the course that we
+have followed is necessary if the application of geometry
+(and also of rational mechanics) to the real world is to
+be justified. The world of pure mathematics with its
+points, straight lines, and planes, its particles, instants,
+and momentary configurations, has an appearance of
+unnatural smoothness and tidiness, as compared with
+the rough complexity of the perceptible world. Yet
+the laws of geometry and mechanics came out of the
+study of that world, and return to it in the form of
+applied mathematics. What I have tried to do is to
+show in rough outline how the two are connected, in
+the hope that the reader may be encouraged to consult
+the original authorities to learn how the same method
+establishes the connexion in the minutest details.
+I think that possibly two difficulties may still remain
+in the reader's mind. (i) He may say: "Men used
+geometry for thousands of years, and applied it, and
+yet they knew nothing of these definitions of points,
+straight lines, and planes."
+I answer that this is
+perfectly true, and that it perfectly illustrates
+the
+difference between the special sciences and Critical
+Philosophy. Certainly people used the concepts of
+point and straight line, and used them correctly as the
+results show. But equally certainly they had the most
+confused ideas as to what they meant by points and
+straight lines, and could not have explained why a
+geometry stated in terms of these and their relations
+should apply so accurately to a world in which nothing
+of the kind was perceptible. It is the business of Critical
+Philosophy not to rest content with the successful use
+of such concepts, but to disentangle their meaning and
+thus determine the limits within which they can safely
+be employed.

@@ -1,0 +1,41 @@
+TIME AND CHANGE
+75
+the grammatical structure of a sentence and the logical
+structure of a judgment, it is highly dangerous to sup-
+pose that what the sentence is grammatically about
+is the name of what the judgment is logically about.
+(3) When these two confusions have been set aside
+and we are quite definitely dealing with the judgment,
+and neither with the fact to which it refers nor the
+sentence which expresses it, there is still a difficulty as
+to how much is to be included under the head of what
+the judgment is about and how much is to be included
+under the head of what the judgment asserts. Take
+first a very simple characterising judgment, like "3
+is a prime." What is this about, and what does it
+assert? We should all agree that it is at any rate
+about the number 3. But is it about the characteristic
+of primeness too?
+If you say Yes, what is there left
+for it to assert? If you say No, how can you face the
+obviously equivalent judgment " Primeness is a charac-
+teristic of 3"? Exactly the same kind of difficulty
+arises over a relational proposition, like "3 is greater
+than 2." We should all at this time of day agree that
+it is at least about the numbers 2 and 3. But is it or
+is it not about the relation of greater? I think that we
+must say that the former judgment is about primeness
+as much as it is about the number 3, and that the
+latter is about the relation of greater as much as it is
+about the numbers 2 and 2. Really it is as misleading
+to say that the first asserts primeness as to say that it
+asserts 3. The minimum that it asserts is the prime-
+ness of 3. Similar remarks apply to the second. If
+we like to use the useful word tie, which Mr W. E.
+Johnson* has lately introduced into logic, we might say
+that the first judgment is about the number 3 and the
+characteristic of primeness, and asserts that they are
+connected by the characterising tie. The second is
+about the numbers 3 and 2 and the relation greater,
+and asserts that they are connected by the relational
+* Logic, vol. i.

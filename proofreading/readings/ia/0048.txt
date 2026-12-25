@@ -1,0 +1,39 @@
+40 SCIENTIFIC THOUGHT
+properties as the relations that hold between integers.
+Now numbers like *J2 and ^3 were at first defined as
+the limits of certain series of rational numbers. Thus
++J2 was defined as the limit of the series of rational
+fractions whose squares are less than 2. Similarly ^3
+was defined as the limit of the series of rational fractions
+whose squares are less than 3. Then you can define
+what you are going to mean by the addition and
+multiplication of such limits. These will be new
+senses of addition and multiplication. The sign +
+does not stand for the same relation when we talk of
+*Ji + ^3 as when we talk of 2 + 3. But addition and
+multiplication, in the new senses, have the same formal
+properties as they have when used in the old sense.
+Thus, e.g. s/~+ \/3 = \^3+ \/2 just as 2 + 3 = 3 + 2-
+We have extended the meaning of addition and
+multiplication ; but, as they have precisely the same
+logical properties in both senses, no harm is done by
+using the same name for both, and talking of the
+addition and multiplication of irrationals. Consequently
+there is no harm in calling *J '2 and ^3 numbers; for
+we agreed that any set of entities were to count as
+numbers, provided they had to each other relations with
+the same logical properties as the relations between
+familiar numbers, like 2 and 3, possess. Now all
+reasoning depends entirely on the logical or formal
+properties of the objects reasoned about, and therefore
+we can henceforth reason about irrationals as if they
+were ordinary numbers.
+In exactly the same way, if we can define objects
+which have to each other relations with the same formal
+properties as the relations between geometrical points,
+these objects will do all the work of points, and can be
+called points, whatever their internal structure may be.
+Once this is grasped an initial difficulty can be re-
+moved. We are apt to think of points as internally
+simple, because they are said to have no parts and
+no magnitude. But none of the uses to which we

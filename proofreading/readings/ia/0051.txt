@@ -1,0 +1,39 @@
+TRADITIONAL CONCEPT OF SPACE 43
+defined as this series itself. That is *J2 is defined as
+the series of all rational numbers whose squares are
+less than 2. There is no doubt that there is such a
+thing as ^2, so defined. For there certainly are rational
+numbers, like 1 and 1*2 and 2*5, and so on. And it
+is certain that the squares of some of them are less than
+2, that the squares of others of them are greater than 2,
+and that the squares of none of them are equal to 2.
+It is therefore certain that there is a definite class of
+rationals whose squares are less than 2, and that it
+has an infinite number of members. It is equally
+certain that the numbers in this class form a series,
+when arranged in order of magnitude. Thus there is
+no doubt of the existence of the series which is said to
+be the meaning of sj2.
+But the difficulty that will be felt at first will be a
+different one. The reader will be inclined to say: "I
+don't doubt that ^/2, as defined by you, exists ; what
+I very gravely doubt is whether, as defined by you, it
+is what I or anyone else mean by ^2, By 1J2 I under-
+stand a certain number of a peculiar kind ; I do not
+mean a series of numbers or of anything else." The
+answer to that difficulty is that series of this kind will
+serve every purpose for which irrationals, like ^2 and
+^3, are used in mathematics. You can define addition
+and multiplication for such series, and they have exactly
+the same logical properties as the addition and multipli-
+cation of integers or of rational fractions. Lastly, taking
+this definition of ^2, you can give a perfectly definite
+meaning to the statement that the length of the diagonal
+of a square, whose side is of unit length, is represented
+by *J2. The position is therefore this. The definition
+of irrationals defines something that certainly exists.
+And this something has all the formal properties and
+will do all the work of irrationals. The sole objection
+to it is that it is paradoxical, in so far as it assigns a
+complex internal structure to irrationals which we did
+not suspect them of having. But that objection is really

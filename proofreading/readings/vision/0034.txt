@@ -1,0 +1,33 @@
+CHAPTER I
+"When I use a word," Humpty-Dumpty said in rather
+a scornful tone, "it means just what 1 choose it to mean
+—neither more nor less.'
+"The question is," said Alice, " whether you can make
+words mean so many different things."
+"The question is,
+said Humpty-Dumpty, " which is to
+be Master-that's all."
+(LEWIS CARROLL, Through the Looking-Glass.)
+The Traditional Conception of Space, and the Principle
+of Extensive Abstraction
+It is not ultimately possible to treat Space, Time, and
+Matter, as used in physical science, in isolation from
+each other; for we shall see that they are closely
+bound together in their very natures. This is, however,
+a comparatively recent discovery ; and the traditional
+view, with which most of us still work in daily life, is
+that Space and Time, at any rate, can be adequately
+analysed in isolation from each other and from matter.
+As this is the familiar view, it seems best to start from it
+andgradually to point out and remove its imperfections.
+In any case we must start somewhere; and the fact that
+the three concepts in question have so long been treated
+as separable without serious practical error shows that,
+to a great extent, they are separable. The truth is that
+what is logically most primitive in nature is not what
+is now most familiar to us, and therefore it is better for
+didactic purposes to start with the logically derivative
+but practically familiar, and work back to the logically
+primitive but practically unfamiliar. For example, the
+immediate data of sense, like coloured patches, are
+logically prior to the notion of physical objects, which

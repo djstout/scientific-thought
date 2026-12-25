@@ -1,0 +1,39 @@
+46 SCIENTIFIC THOUGHT
+but are we not merely moving- in a circle? May not
+the theory be summed up by saying that points are
+those series of volumes that converge to points? If so,
+are we not plainly using the notion of point in order to
+define it?" This would of course be a fatal objection
+if it were well founded, but it is not. The theory may
+roughly be summed up in the statement that a point
+is a series of volumes that would commonly be said to
+converge to that point. The whole question is whether
+the common phrase "converging to the point/" really
+involves a reference to points. If it does the definition
+of points is circular and useless ; if it does not there is
+no vicious circle in the theory. Now the essence of the
+theory is that it can state the meaning of such phrases
+as "converging to a point" in terms which involve
+nothing but volumes and their relations to each other.
+We see certain series of volumes which we say "con-
+verge to a point," e.g. series of concentric spheres. We
+see other series of volumes of which we do not say this.
+Here is a perceptible difference in perceptible objects.
+This difference, which can be seen and felt, must be
+expressible in terms of volumes and their relations to
+each other. It cannot really involve a relation to some-
+thing that can neither be seen nor felt, such as a point.
+Thus a series of volumes is said to converge to a point
+simply and solely because of certain relations which
+hold between the volumes of the series. Another series
+of volumes is said not to converge to a point simply and
+solely because certain other relations exist between the
+volumes of this series. These relations, as well as their
+terms, are perceptible, and this is how we come to
+distinguish two such series. It only remains to state
+the differences of relation, which can thus be seen and
+felt, in definite terms that can be grasped by the intellect.
+This the present theory does. For example, a series
+of confocal conicoids could be defined as one whose
+members cut each other at right angles ; a definition
+which makes no mention of their common focus, but

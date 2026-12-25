@@ -1,0 +1,40 @@
+0.1658 0.0407 0.8045 0.0581	TRADITIONAL CONCEPT OF SPACE
+0.8094 0.0407 0.8713 0.0625	49
+0.0619 0.0770 0.8663 0.0960	defined by us, could not be parts of volumes in the
+0.0619 0.0973 0.4604 0.1177	plain straightforward sense.
+0.1089 0.1205 0.8639 0.1410	The sense in which a point p is contained in a
+0.0619 0.1409 0.8639 0.1629	volume v is roughly the following. We say that p is
+0.0594 0.1642 0.5347 0.1846	contained in v if, after a certain
+0.0594 0.1859 0.5371 0.2035	volume has been reached in the
+0.0594 0.2078 0.5371 0.2297	series that defines p, all sub-
+0.0591 0.2282 0.5373 0.2503	sequent volumes in this series
+0.0569 0.2529 0.5371 0.2733	are parts, in the plain straight-
+0.0569 0.2733 0.8639 0.2937	forward sense, of the volume v. The diagram illustrates
+0.0569 0.2965 0.2698 0.3141	this definition.
+0.1064 0.3182 0.8614 0.3387	The sense in which any volume can be exhaustively
+0.0569 0.3401 0.8614 0.3605	analysed into points is roughly the following: Any
+0.0569 0.3619 0.8639 0.3837	pair of volumes of which both are contained in v, but
+0.0569 0.3836 0.8614 0.4056	of which neither is wholly contained in the other, belong
+0.0545 0.4069 0.8614 0.4273	to series which define different points, both of which are
+0.0545 0.4288 0.8589 0.4477	contained in v in the sense just defined. Of course both
+0.0545 0.4506 0.8614 0.4666	these definitions need further refinements to cover all
+0.0541 0.4697 0.3422 0.4914	cases that can arise.
+0.1040 0.4942 0.8614 0.5147	Now whatprecisely hasbeen accomplished by all
+0.0545 0.5159 0.8564 0.5335	this? We have shown the exact connexion between
+0.0545 0.5392 0.8589 0.5581	what we can and do perceive, but cannot deal with
+0.0545 0.5609 0.8564 0.5814	mathematically, and what we can and do deal with
+0.0545 0.5828 0.8589 0.6033	mathematically, but cannot perceive. We perceive
+0.0545 0.6046 0.8589 0.6250	volumes and surfaces, and we perceive certain relations
+0.0545 0.6265 0.8589 0.6483	between them, viz., that they intersect, or that one is
+0.0520 0.6483 0.8564 0.6701	contained in the other, or that they are separated and
+0.0495 0.6715 0.8564 0.6875	both contained in some third volume or surface. We
+0.0520 0.6932 0.8564 0.7122	do not perceive the points without volume and the lines
+0.0520 0.7151 0.8564 0.7355	without breadth, in terms of which geometry and physics
+0.0495 0.7384 0.8564 0.7573	are stated and worked out. On the one hand, we cannot
+0.0520 0.7602 0.8564 0.7791	make geometry into a deductive science at all except
+0.0469 0.7805 0.8565 0.8027	in terms of points, etc. On the other hand, we want
+0.0495 0.8038 0.8540 0.8241	to be able to apply geometry to the actual world, and
+0.0495 0.8240 0.8540 0.8460	not to treat it as a mere mathematical fairy tale. It is
+0.0470 0.8473 0.8540 0.8635	essential therefore that the connexion between what we
+0.0495 0.8677 0.8515 0.8897	perceive, but cannot directly treat mathematically, and
+0.0470 0.8909 0.8540 0.9129	what we cannot perceive, but can treat mathematically,

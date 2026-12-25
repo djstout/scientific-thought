@@ -1,0 +1,41 @@
+THE TRADITIONAL KINEMATICS
+87
+of the Theory of Relativity. In spite of many excellent
+(and more, execrable) popular works which have
+appeared in the last few years, I think there is still
+room for a restatement of these arguments. To many
+scientific readers they will of course be perfectly familiar,
+but it will do no harm to the reader who is primarily a
+philosopher to put himself au courant with the present
+position in Physics before going further. At a con-
+siderably later stage, when we have seen what modifica-
+tions in the traditional concepts of Space and Time are
+forced on us by our criticisms of the traditional concept
+of Matter, we shall return to the present subject, and try
+to connect the physical with the philosophical doctrines.
+We have at least four general kinematic concepts
+to consider, viz., the Absolute Theory of Motion, the
+Relational Theory of Motion, the Special Theory of
+Relativity, and the General Theory of Relativity. This
+is approximately the historical order in which these
+concepts have arisen in Physics since the Renaissance.
+We must remember, however, that the controversy
+between the Absolute and the
+Relational Theories of
+Motion had a long history before ever modern Mechanics
+was founded by Galileo, Descartes, Huyghens, Newton,
+and Leibniz. This controversy was inherited by
+Mechanics, and the opposite sides were upheld by two
+such eminent contemporaries as Newton and Leibniz.
+I shall treat the concepts in their historical order, putting
+the Absolute Theory before the Relational Theory of
+Motion. But, when the various theories have been
+clearly stated and the pros and cons have been weighed,
+a further task will confront us, viz., to try to exhibit
+their logical order and interconnexions. I must confess
+that I have not seen a satisfactory account of this point
+in any work on the subject. It seems commonly to
+be assumed that the logical order has been the same
+as the historical, and that the successive kinematic
+concepts have represented a steady development of the
+doctrine that motion is purely relative. Yet some of

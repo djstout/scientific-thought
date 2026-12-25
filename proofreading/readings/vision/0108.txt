@@ -1,0 +1,41 @@
+I0O
+SCIENTIFIC THOUGHT
+is quite flat. At the second stage of the experiment,
+when, in ordinary language, we should say that the
+water had picked up the speed of rotation of the pail,
+the water has no rate of rotation with respect to the
+pail. Yet at this stage the surface of the water is
+depressed in the middle, so that it becomes a paraboloid
+of revolution. Now we all say that this depression is
+due to the rotation of the water. But, if we confine
+ourselves to relative rotation, we see that the depression
+was nil when the relative rotation was a maximum, and
+that it was a maximum when the relative rotation is nil.
+If we now pass to the next stage of the experiment,
+where, in ordinary language, the pail has been brought
+to rest and the water is still rotating, we have again a
+maximum rate of relative rotation, but this is now
+accompanied by a maximum depression in the surface
+of the water.
+Thus there seems to be no regular con-
+nexion between relative rotation and depression at all;
+for the depression can be a maximum both when there
+is no relative rotation and when the relative rotation is
+a maximum, and the depression can be nil both when
+there is maximum relative rotation—as at the beginning
+-and when there is no relative rotation — as at the
+end of the experiment.
+These are the facts which led Newton to hold that
+we must distinguish between absolute and relative
+rotation. The argument comes to this: If we take all
+rotation to be simply and solely the rotation of one body
+with respect to another we can find no general law
+connecting rotation with depression. Yet we are all
+agreed that in some sense the depression is due to
+the rotation. Newton's suggestion was that absolute
+rotation, and it alone, produces physical changes like
+the depression of the water in the pail and the flattening
+of the earth at the poles. It is true that we can observe
+only the relative rotations of bodies; but these are
+appearances of absolute rotations, and by studying and
+measuring such physical consequences as depression

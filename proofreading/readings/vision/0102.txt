@@ -1,0 +1,41 @@
+94
+SCIENTIFIC THOUGHT
+portant alleged facts which are commonly believed to
+be true of matter, and any theory must contain them
+in some form.
+On the Relational Theory of Space
+it is clear that they will need a great deal of rein-
+terpretation, since that theory believes neither in
+geometrical points, nor in moments, in the literal senses
+of those words. It follows that if the Relational Theory
+of Space is to be of the slightest use, it must give
+meanings to all these statements which (a) shall not
+imply the literal existence of points or moments, and
+(b) shall nevertheless be equivalent in practice to
+these propositions. I need scarcely say that writers of
+mechanics books, who start by telling their readers that
+Space is relative, never attempt to recast these state-
+ments in terms of their theory, and never even mention
+or apparently recognise the need of doing so.
+Now this fact, that things move about, at once
+introduces a difficulty into the notion of distance and
+relative position on the Relational Theory. We very
+often need to know the distance between one thing at
+one moment and another thing at another moment.
+When we try to measure the velocity of anything it
+is evidently necessary to know the distance between
+one piece of matter at the time of starting and another
+piece of matter at the time of arrival. Again, if we
+use a measuring rod which has to be taken up and
+laid down several times between A and B, it is clear
+that what we directly measure is neither the distance
+between A and B at t, (the moment when we begin to
+measure) nor the distance between A and B at tz (the
+moment when we cease to measure). If in certain
+cases the measured distance is held to agree with the
+momentary distance this must be a matter of inference,
+and itwill be necessary for the Relational Theory to
+state and justify the assumptions made and the conven-
+tions used in drawing these inferences.
+Now the Absolute Theory can, of course, give a
+perfectly definite meaning to the distance between a

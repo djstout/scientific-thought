@@ -1,0 +1,39 @@
+62 SCIENTIFIC THOUGHT
+general can be summed up in two closely connected
+paradoxes, (i) Every event has all these characteristics,
+and yet they are inconsistent with each other. And (ii)
+events change in course of time with respect to these
+characteristics. Now we believe ourselves to under-
+stand change in things, but to talk of events changing
+seems almost unintelligible. The connexion between
+the two paradoxes is, of course, that we get into the
+second directly we take the obvious step to avoid the
+first.
+We have plenty of experience of things which
+appear to have incompatible characteristics, such as
+redness and greenness, or greatness and smallness. As
+a rule we remove this apparent inconsistency by point-
+ing out that the facts have been stated elliptically, and
+that really a relation is involved. In the first example
+we say that what has been omitted is a relation to two
+different times. The full statement is that the thing
+is red at one time and green at another, and there is
+no inconsistency in this. In the second example we
+have no need even to bring in a relation to two different
+times. It is enough to point out that the predicates
+great and small themselves tacitly assume relations ;
+so that the full statement is that the thing is at once
+great as compared with one object and small as com-
+pared with another. In one of these two ways we
+always proceed when we have to deal with the apparent
+co-inherence of incompatible predicates in a single
+subject. We therefore naturally try one of these
+expedients to deal with the fact that every event is
+past, present, and future, and that these predicates are
+incompatible.
+It seems natural and childishly simple to treat the
+problem in the way in which we treated the thing that
+was both red and green. We say : " Of course the
+event E has futurity for a certain stretch of time, then
+it has presentness for a short subsequent stretch, and
+it has pastness at all other moments." Now the

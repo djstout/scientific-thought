@@ -1,0 +1,35 @@
+TRADITIONAL CONCEPT OF SPACE
+45
+as any one of these series of converging volumes, but as
+the class of all the volumes in any of the series that would
+commonly be said to converge to the point. (ii) Not
+all series of converging volumes converge to points;
+some converge to lines, and others to areas. An ex-
+ample of a series of areas converging to a straight
+line is illustrated below. (It should be noticed that,
+although for simplicity of drawing I have always taken
+series of areas in my diagrams, the fundamental fact
+is series of volumes, and areas need definition, like points
+and lines.)
+The general principle is, however, always the same.
+Points, straight lines and areas are all defined as series
+of converging volumes. But the series that define points
+differ in certain assignable ways from those that define
+straight lines, and these in turn differ in certain assign-
+able ways from those which define areas. Ordinary
+perception gives us examples of each kind of series,
+and the only difficulty is to state in formal logical terms
+these differences which we can all vaguely see and feel.
+To do this properly is, of course, a very hard job, but it
+can be and has been done. Many of these additional
+complications arise because Space has three dimensions,
+whilst the series of real numbers has only one. Conse-
+quently, as a matter of history, moments of Time were
+defined in this way before points of Space. Time forms
+a one-dimensional series, like the real numbers, and,
+therefore presents an easier problem than Space for this
+method.
+Before going further I want to remove a legitimate
+ground of doubt which will probably be in the minds
+of most careful readers to whom the subject is new.
+Many will say: "This is no doubt highly ingenious,

@@ -1,0 +1,40 @@
+TRADITIONAL CONCEPT OF SPACE 41
+put points in geometry or physics depend on this
+supposed internal simplicity. The usefulness of points
+depends entirely on the fact that any pair of them
+define a unique relation with very simple logical
+properties, viz., the straight line joining them. Now
+we see that any terms whatever that are related to
+each other by a relation with these properties will do
+this part of the work of points. Hence we must not be
+surprised if we should find that points are not really
+simple, but have a complex internal logical structure.
+This is what we shall find. But we shall also find
+that, in spite of the logical complexity of points, a
+clear sense can be given to the statement that they
+have no parts and no magnitude.
+We can now go a step further. I said that irrationals
+used to be defined as the limits of certain series of
+rationals. They are not so defined nowadays. Why
+is this? The answer is that, if we define them in this
+way, it is not certain that there is anything answering
+to the definition. ^2 is said to be the limit of the
+series of rationals whose squares are less than 2. But
+how do you know that this series has a limit at all ; i.e.
+roughly speaking, how do you know that there exists
+a number which the series continually approaches, but
+never reaches? The fact is that we do not know it and
+cannot prove it. It follows that, if we define irrationals
+in this way, it is not certain that there are any irra-
+tionals ; aJ '2 might be a symbol which stands for nothing
+at all, like the phrase "The present King of France,"
+which has a meaning but no application. We want
+therefore to °ret a definition that shall amount to much
+the same thing as the definition by limits, but shall not
+leave us in any doubt as to the existence of something
+answering to it.
+Now very much the same difficulty arises over points.
+I will put it in this way. We are naturally tempted to
+define points as the limits of certain series of areas or
+volumes, just as we defined irrationals as the limits of
+D

@@ -1,0 +1,40 @@
+TIME AND CHANGE
+65
+changes of things are changes in Time; but the change
+of events or of moments from future, through present,
+to past, is a change of Time. We can hardly expect to
+reduce changes of Time to changes in Time, since Time
+would then need another Time to change in, and so on
+to infinity.
+We seem, therefore, to be forced back to the other
+type of solution, viz., that the predicates, past, present,
+and future, are of their very nature relational, like large
+and small. Unfortunately we have already had occasion
+to look at some solutions of this type—the policeman's
+bull's-eye and the different cognitive relations—and the
+omens are not very favourable.
+If we reflect, we shall notice that there are two quite
+different senses in which an entity can be said to change
+its relational properties. An example of the first is
+where Tom Smith, the son of John Smith, becomes
+taller than his father. An example of the second is
+where Tom Smith ceases to be the youngest son of
+John Smith, and becomes the last son but one. What
+is the difference between these two cases? In the first
+we have two partially overlapping life-histories, T and
+J. If we cut up both into successive short sections we
+find that the earlier sections of T have the relation of
+"shorter than" to the contemporary sections of J,
+whilst the later sections of T have the relation of
+"taller than" to the contemporary sections of J. In
+the second we have quite a different state of affairs.
+When we say that T is the youngest son of J we mean
+that there is no entity in the universe of which it is true
+to say both that it is a son of J and that it is younger
+than T. When we say that T has ceased to be the
+youngest son of J we mean that the universe does
+contain an entity of whichit is true to say both that
+it is a son of J and that it is younger than T. In the
+first case then, we simply have a difference of relation
+between different corresponding sections of two existing
+long events. In the latter, the difference is that a certain

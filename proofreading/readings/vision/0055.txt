@@ -1,0 +1,35 @@
+TRADITIONAL CONCEPT OF SPACE
+47
+sımply mentions a relation which the members of the
+series have to each other. There is thus no circularity
+in the definition of points by this method.
+The method which we have been sketching, by which
+the accurate concepts of science are defined in terms
+of perceptible objects and their perceptible relations, is
+called by Whitehead the Principle of Extensive Abstrac-
+tion. Our next question is: Do points, lines, etc., as
+definedby Extensive Abstraction, fulfil the conditions
+that we laid down for them at the beginning? The
+first was that they must have to each other the sort
+of relations that points, etc., are said to have to each
+other in geometry. For instance, two points must
+define a unique relation with certain logical properties,
+viz., the straight line that joins them. Intersecting
+straight lines must define planes, and so on.
+Points,
+straight lines, and planes, defined as above, do in fact
+have relations of this kind to each other. The detailed
+proof of this must here be taken on trust, but I shall
+take one example to indicate roughly the way in which
+these results come about. Take two different series
+of concentric spheres, one in one place and the other in
+another. Choose any sphere out of one set and any
+sphere out of another. There will be a certain crude
+perceptible relation between them. For instance, as
+shown in the diagram below, there will be a volume
+which connects and contains both of them, which does
+not wholly contain any pair of larger spheres in the two
+series, but more than contains any pair of smaller spheres
+in the two series.
+Let us call this the containing volume of the selected
+pair. As we take smaller and smaller pairs of spheres

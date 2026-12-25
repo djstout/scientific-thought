@@ -1,0 +1,39 @@
+TRADITIONAL CONCEPT OF SPACE 29
+positions. But the truth is that figures in geometry
+are used only as illustrations, like statistics in the late
+Mr Chamberlain's tariff-reform speeches. They play
+no logical part in the proof, as is shown by the fact
+that a proposition about circles can be proved just as
+conclusively with a rough circle drawn in chalk on a
+blackboard as with an accurate circle drawn with a
+pair of compasses. The real premises of the proof are
+the axioms of the system, and the definitions of the
+terms which we are arguing about.
+When these facts are once grasped it is easy to
+see the connexion between the Space of physics and
+the Spaces of pure geometry. We have arrived, by
+whatever means, at the concept of one physical Space
+— the single sideless box in which all the phenomena
+of nature are kept. This has various characteristic pro-
+perties, such as continuity, three dimensions, etc.
+From this the pure mathematician generalises. He
+takes a selection of these properties as the defining
+marks of Space in general ; and then, by varying the
+remaining properties, conceives various kinds of Space
+and works out their geometry. At that stage, and not
+till then, the question can be put : " Of what kind is the
+Space of nature?" "Which of the various possible
+Spaces accords best with the Space of physics?"
+This is the question: "In what kind of a box is
+nature contained?" It turns out not to be quite so
+simple as asking whether one's clothes are in a port-
+manteau, a trunk, or a Gladstone bag. In the first
+place, the actual entanglement of physical Space with
+Time and with Matter becomes highly relevant at this
+point. For instance, our geometry and our physics
+are constructed to deal with different but intimately
+connected factors in nature, which are not met with
+in isolation. It is therefore conceivable that several
+different systems of geometry will equally fit the spatial
+side of nature provided that suitable modifications be
+made in the forms of physical laws. Apart from this,
