@@ -31,7 +31,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
 NAME = "Scientific Thought"            # build/NAME.epub
-ASSET = "The.Function.of.Reason"          # the file names on the release
+ASSET = "Scientific.Thought"          # the file names on the release
 STEPS = []                              # scripts that write committed files, run after the EPUB is built
 WORKLISTS = []                          # proofreading lists whose disagreements must be at zero
 EXTRA = []                      # further build files attached to the release, by extension
