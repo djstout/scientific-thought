@@ -687,3 +687,168 @@
 {join} slopes the telescope forward at an angle to his course,
 {join} whose tangent is $c/v$, where $c$ is the velocity of light
 {join} and $v$ is that of the observer. Now an observer on the
+
+<!-- Page 436:7-9 -->
+{join} presented by the diagram below.
+
+<!-- Page 436:14-16 -->
+{join} below.
+
+<!-- Page 469:17-21 -->
+{join} diagrams below.
+
+<!-- Page 474:27-34 -->
+{join} timeless space in the drawing given below.
+{para} In this picture $\mathrm{S}_1$ and $\mathrm{S}_2$ are two momentary sections
+{join} of such a sense-history. The dotted line $p_1q_2$ is the
+{join} straight line in the sense-history which represents the
+
+<!-- Page 475:3-31 -->
+{join} object is the momentary point $p_1$ in the momentary space
+{join} $\mathrm{S}_1$. The last section of it is the momentary point $q_2$
+{join} in the momentary space $\mathrm{S}_2$. Intermediate sections are
+{join} momentary points in intermediate momentary spaces.
+{para} The dashed line $p_1p_2$ is the point P in the timeless
+{join} space of the sense-history. The dashed line $q_1q_2$ is the
+{join} point Q in the timeless space of the history. P would
+{join} have represented the history of the punctual sense-
+{join} object if the latter had stayed in its original position.
+{join} Q would have represented the history of this object if
+{join} the latter had always been in the position which it
+{join} finally occupies. The plane $p_1q_1q_2p_2$, which is deter-
+{join} mined by the two straight lines P and Q, is the timeless
+{join} straight line in the timeless space of the history which
+{join} the moving punctual object traverses. It is uniquely
+{join} correlated with the momentary straight lines $p_1q_1$ in $\mathrm{S}_1$
+{join} and $p_2q_2$ in $\mathrm{S}_2$, which might be called the “instantane-
+{join} ous directions of motion of the moving object at the two
+{join} moments $t_1$ and $t_2$.” These are of course similar, in
+{join} the present case, since the object is moving all the time
+{join} in one direction in the timeless space.
+{para} The angle between the dotted line $p_1q_2$ and the dashed
+{join} line $p_1p_2$ depends on the velocity of the moving point-
+{join} object in the timeless space. The histories of *all* moving
+{join} points which traverse this particular line in the timeless
+{join} space will be straight lines in the plane $p_1q_1q_2p_2$, but their
+{join} directions in this plane will depend on the velocity with
+{join} which the object traverses the line. If the velocity be
+
+<!-- Page 484:6-99 -->
+{join} frame. The figure below will make this clear.
+{para} Call the two frames $\mathrm{F}_1$ and $\mathrm{F}_2$. Since they differ, they
+{join} will consist of two bundles of parallel world-lines,
+{join} inclined to each other. Since the two events are not to
+{join} be at the same place in the timeless space of $\mathrm{F}_1$, they
+{join} will be on two different world-lines of the bundle, say
+{join} $l_1$ and $m_1$. Since they are to be contemporary in $\mathrm{F}_1$,
+{join} they must both be in some one momentary space of $\mathrm{F}_1$.
+{join} This will be a section of Space-Time, normal to the time-
+{join} direction of $\mathrm{F}_1$. Call this momentary space $\mathrm{S}_{\lambda\mu}$. Then
+{join} the points $\lambda$ and $\mu$, in which the lines $l_1$ and $m_1$ cut $\mathrm{S}_{\lambda\mu}$,
+{join} will represent our two events, which are simultaneous
+{join} in the frame $\mathrm{F}_1$, but spatially separated in its timeless
+{join} space. Now let $\lambda$ lie on the line $l_2$ of the frame $\mathrm{F}_2$, and
+{join} let $\mu$ lie on the line $m_2$ of the frame $\mathrm{F}_2$. In this frame,
+{join} instead of being in a single momentary space $\mathrm{S}_{\lambda\mu}$, they
+{join} are in the two successive momentary spaces $\mathrm{S}_\lambda$ and $\mathrm{S}_\mu$.
+{join} They are therefore successive in $\mathrm{F}_2$, though simultaneous
+{join} in $\mathrm{F}_1$. Moreover, their distances apart in the two time-
+{join} less spaces are not the same. In the former, it is the
+{join} distance between $l_1$ and $m_1$; in the latter, it is the smaller
+{join} distance between $l_2$ and $m_2$.
+{para} (3) Conversely, two events which are in the same
+{join} place in the timeless space of $\mathrm{F}_1$ will not be in the same
+
+<!-- Page 485:0-99 -->
+{join} place in the timeless space of $\mathrm{F}_2$, unless they happen to
+{join} be also contemporary in $\mathrm{F}_1$. The diagram below will
+{join} show this.
+{para} The two events are on a certain line $l_1$, parallel to $t_1$,
+{join} since they are in the same place in the timeless space
+{join} of $\mathrm{F}_1$. Since they are not to be contemporary in $\mathrm{F}_1$, they
+{join} must be in different momentary spaces $\mathrm{S}_\lambda$ and $\mathrm{S}_{\lambda'}$ of $\mathrm{F}_1$.
+{join} The two events will be represented by the two points
+{join} $\lambda$ and $\lambda'$, in which the line $l_1$ cuts these two momentary
+{join} spaces respectively. In $\mathrm{F}_2$ the two events $\lambda$ and $\lambda'$ are
+{join} necessarily on two *different* lines, $l_2$ and $l'_2$, parallel to
+{join} $t_2$, the time-direction of $\mathrm{F}_2$. They are therefore at
+{join} *different* places in the timeless space of $\mathrm{F}_2$. Moreover,
+{join} their temporal separation is different in the two frames.
+{join} In $\mathrm{F}_1$ it is represented by the line $\lambda\lambda'$, in $\mathrm{F}_2$ by the shorter
+{join} line between the two dotted normals to $t_2$, which represent
+{join} the momentary spaces of $\mathrm{F}_2$, in which the two events are
+{join} respectively situated.
+{para} (4) We have still to consider some implications of
+{join} the fact that not *all* straight world-lines are permissible
+{join} time-axes, but only those whose directions lie within a
+{join} certain limited range in physical Space-Time. Take
+{join} any straight world-line $t$, which is a permissible time-
+{join} axis, and consider any other non-parallel straight world-
+{join} line $p$. There will be one and only one plane in Space-
+{join} Time which is parallel to $t$ and contains $p$. In this
+{join} plane take a line $t'$, parallel to $t$. Then $p$ and $t'$ will
+{join} cut each other at an angle. This plane will be a straight
+{join} line in the timeless space of the frame of which $t$ is the
+{join} time-axis. The line $p$ will represent a particle moving
+
+<!-- Page 487:11-99 -->
+{join} The diagram below will make this clear:
+{para} Let $\lambda$ and $\lambda'$ be two momentary point-events at the
+{join} same point $l$ of the timeless space of the frame $\mathrm{F}_1$.
+{join} Let $\mu$ be another momentary point-event at the point $m$
+{join} of the same frame, and let $\lambda$, $\lambda'$, and $\mu$, all have different
+{join} dates in this frame. Draw the straight world-lines $\lambda\mu$
+{join} and $\lambda'\mu$. If both fall within the fundamental cone, both
+{join} are permissible time-directions. If so, $\lambda$ and $\mu$ will occupy
+{join} the same place in the timeless space of the frame corre-
+{join} sponding to $\lambda\mu$, and $\lambda'$ and $\mu$ will occupy the same place
+{join} in the timeless space of the frame corresponding to $\lambda'\mu$.
+{join} But it may happen that $\lambda'\mu$ falls inside the cone, whilst
+{join} $\lambda\mu$ falls outside it. If so, $\lambda\mu$ is not parallel to a possible
+{join} time-axis, and therefore is not a point in any timeless
+{join} space. Hence the momentary point-events $\lambda$ and $\mu$ will
+{join} have an *intrinsic* spatial separation. It will be noticed
+{join} that the question whether two momentary point-events,
+{join} which occupy different places in the timeless space of a
+{join} certain frame, are intrinsically separated in space or not,
+{join} depends on whether their dates in the frame are much
+{join} or little separated. $\lambda$ and $\mu$, which are intrinsically
+
+<!-- Page 488:0-37 -->
+{join} separated in space, are much nearer together in date
+{join} than $\lambda'$ and $\mu$, which are not spatially separated in *all*
+{join} timeless spaces.
+{para} (7) Almost exactly similar remarks apply, *mutatis
+{join} mutandis*, to temporal separation. This is sometimes
+{join} intrinsic and sometimes not. The diagram below will
+{join} explain how this happens.
+{para} $\lambda$ and $\mu$ are two momentary point-events, which are
+{join} simultaneous in the frame $\mathrm{F}_1$, and occupy the two points
+{join} $l_1$ and $m_1$ respectively in the timeless space of this
+{join} frame. $\nu$ is a third point-event, which differs both in
+{join} place and in date from both $\lambda$ and $\mu$ in the frame $\mathrm{F}_1$.
+{join} Join $\lambda\nu$ and $\mu\nu$ by straight world-lines. Draw the
+{join} straight world-lines $n_2$ and $n_3$, normal to $\lambda\nu$ and $\mu\nu$
+{join} respectively. If both $n_2$ and $n_3$ be permissible time-
+{join} directions, $\lambda\nu$ and $\mu\nu$ will both represent momentary
+{join} spaces, one in the frame corresponding to $n_2$, and the
+{join} other in the frame corresponding to $n_3$. If so, $\lambda$ and
+{join} $\nu$ will be contemporary in one of these frames, and $\mu$
+{join} and $\nu$ will be contemporary in the other. Their tem-
+{join} poral separation is therefore non-intrinsic. But it may
+{join} happen that, whilst $n_2$ falls inside the fundamental cone,
+{join} and is therefore a permissible time-direction, $n_3$ falls
+{join} outside it, and therefore is not a permissible time-
+{join} direction. If so, $\lambda\nu$ will be a momentary space, and
+{join} $\mu\nu$ will not. It will follow that $\mu$ and $\nu$ are *intrinsically*
+{join} separated in time, *i.e.*, that there is no frame in which
+{join} they are simultaneous. Here, again, the difference
+{join} depends on the fact that $\lambda$ and $\nu$ are further apart in
+{join} the timeless space of $\mathrm{F}_1$ than are $\mu$ and $\nu$. Hence, two
+
+<!-- Page 492:19-21 -->
+{eq} \frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = 0
+
+<!-- Page 492:26-28 -->
+{eq} \frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2} = 4\pi\rho,
+{join} where $\rho$ is the density of the “filling” of the region.
